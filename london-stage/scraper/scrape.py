@@ -14,7 +14,7 @@ from bs4 import BeautifulSoup
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "docs"
-UA = "LondonStageBot/1.0 (daily theatre listings aggregator; contact: you@example.com)"
+UA = "LondonStageBot/1.0 (daily theatre listings aggregator; contact: lundy.fastnet.germanbight@proton.me)"
 THUMB = (96, 128)            # stored size; shown at 48x64 css px
 TODAY = dt.date.today()
 MAX_DETAIL_PAGES = 25        # event pages followed per venue
