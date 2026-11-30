@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""London professional-theatre scraper. Run daily:  python scraper/scrape.py
+"""London Theatre Listings scraper. Run daily:  python scraper/scrape.py
 
 Writes docs/shows.json, docs/coverage.json and docs/img/*.webp (thumbnails).
 Sources: (1) every venue in scraper/venues.csv that has a url (JSON-LD events,
@@ -14,7 +14,7 @@ from bs4 import BeautifulSoup
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "docs"
-UA = "LondonStageBot/1.0 (daily theatre listings aggregator; contact: you@example.com)"
+UA = "LondonTheatreListingsBot/1.0 (daily theatre listings aggregator; contact: you@example.com)"
 THUMB = (96, 128)            # stored size; shown at 48x64 css px
 TODAY = dt.date.today()
 MAX_DETAIL_PAGES = 25        # event pages followed per venue
@@ -60,6 +60,20 @@ def iso(v):
     try: return dt.date(*map(int, m.groups())) if m else None
     except ValueError: return None
 
+TIME_RE = re.compile(r"\b(\d{1,2})(?:[.:]([0-5]\d))?\s?(am|pm)\b|\b([01]?\d|2[0-3]):([0-5]\d)\b", re.I)
+
+def times_in(text):
+    """Clock times mentioned in free text, as 24h 'HH:MM' (max 4). Only used as a fallback."""
+    out = set()
+    for h, m, ap, h24, m24 in TIME_RE.findall(text or ""):
+        if ap: out.add(f"{int(h) % 12 + (12 if ap.lower() == 'pm' else 0):02d}:{m or '00'}")
+        elif h24: out.add(f"{int(h24):02d}:{m24}")
+    return sorted(out)[:4]
+
+def hhmm(v):
+    m = re.search(r"T(\d{2}):(\d{2})", str(v or ""))
+    return f"{m.group(1)}:{m.group(2)}" if m and (m.group(1), m.group(2)) != ("00", "00") else None
+
 def guess_type(s):
     for k, rx in TYPE_RX:
         if re.search(rx, (s or "").lower()): return k
@@ -92,7 +106,7 @@ def jsonld_events(soup, base):
             out.append(dict(title=clean(o["name"]), venue=loc.get("name") if isinstance(loc, dict) else None,
                             start=iso(o.get("startDate")), end=iso(o.get("endDate")),
                             url=urljoin(base, o["url"]) if o.get("url") else base,
-                            img=first_img(o.get("image"), base), desc=clean(o.get("description")), genre=""))
+                            img=first_img(o.get("image"), base), desc=clean(o.get("description")), genre="", etype=t, time=hhmm(o.get("startDate"))))
     return out
 
 def og_event(soup, base):
@@ -102,7 +116,8 @@ def og_event(soup, base):
     ds = dates_in(soup.get_text(" ")[:4000])
     if not title or not ds: return None
     return dict(title=re.split(r"\s[|–-]\s", title)[0], venue=None, start=min(ds), end=max(ds),
-                url=base, img=first_img(g("og:image"), base), desc=clean(g("og:description")), genre="")
+                url=base, img=first_img(g("og:image"), base), desc=clean(g("og:description")), genre="",
+                time=None, times=times_in(soup.get_text(" ")[:4000]))
 
 def parse_ianvisits(html, base):
     """ianVisits calendar: each show is an <h3><a>Title</a></h3> followed by image, blurb,
@@ -170,9 +185,57 @@ class Fetcher:
         return None
 
 
+# ---------- classification: show / workshop / film / other ----------
+FILM_TYPE = re.compile(r"Screening|Movie|Film", re.I)
+FILM_TXT = re.compile(r"\b(films?|screenings?|cinema|nt live|encore)\b|\((?:U|PG|12A?|15|18)\)", re.I)
+FILM_DESC = re.compile(r"\bfilm screening\b|\bscreening of\b|\bnt live\b|\bBBFC\b|\bin cinemas\b|\bcaptioned screening\b", re.I)
+WORK_TYPE = re.compile(r"Education|Course", re.I)
+WORK_TXT = re.compile(r"\b(workshops?|master ?class(es)?|boot ?camps?|classes|courses?|talks?|in conversation|panel|networking|lectures?|seminars?|training|q\s?&\s?a|symposium|webinar)\b", re.I)
+OTHER_TYPE = re.compile(r"Music|Exhibition|VisualArts", re.I)
+OTHER_TXT = re.compile(r"\b(concerts?|gigs?|recitals?|exhibitions?|orchestra|symphony|dj set|club night|guided tour|quiz)\b", re.I)
+
+def classify(e):
+    """-> (kind, reason). kind: show | workshop | film | other.
+    Looks at title, URL path, genre and schema.org type. The free-text description is only
+    checked for film-screening phrases, because stage adaptations often mention 'the film'."""
+    path = urlparse(e.get("url") or "").path.replace("-", " ").replace("/", " ")
+    head = " ".join([e["title"], path, e.get("genre", "")])
+    t = e.get("etype", "")
+    if FILM_TYPE.search(t) or FILM_TXT.search(head) or FILM_DESC.search(e.get("desc", "")): return "film", "film/screening wording"
+    if WORK_TYPE.search(t) or WORK_TXT.search(head): return "workshop", "workshop/talk wording"
+    if OTHER_TYPE.search(t) or OTHER_TXT.search(head): return "other", "music/exhibition wording"
+    return "show", ""
+
+def load_overrides():
+    """scraper/overrides.csv: title_contains,action,note  (action: show|workshop|film|other|hide)"""
+    p, out = ROOT / "scraper" / "overrides.csv", []
+    if p.exists():
+        with open(p, newline="", encoding="utf-8") as fh:
+            rows = list(csv.reader(l for l in fh if l.strip() and not l.startswith("#")))
+        out = [(norm(r[0]), r[1].strip().lower()) for r in rows[1:] if len(r) >= 2 and r[0].strip()]
+    return out
+
+def override_for(title, ovr):
+    k = norm(title)
+    return next((act for pat, act in ovr if pat in k), None)
+
+
 # ---------- crawling ----------
-async def crawl_venue(f, v, venues):
-    base, events = v["url"], []
+def assign_venue(e, group):
+    """Venues that share a website (Soho Theatre / Soho Theatre Walthamstow). Each event goes to
+    exactly ONE venue. -> (venue, certain). Uses the JSON-LD location, then distinguishing words
+    in the event's URL path or title; otherwise falls back to the first venue, flagged uncertain."""
+    if len(group) == 1: return group[0], True
+    m = match_venue(e.get("venue"), group)
+    if m: return m, True
+    common = set.intersection(*[set(v["key"].split()) for v in group])
+    hint = set(norm(urlparse(e.get("url") or "").path.replace("-", " ") + " " + e["title"]).split())
+    hits = [v for v in group if (set(v["key"].split()) - common) & hint]
+    return (hits[0], True) if len(hits) == 1 else (group[0], False)
+
+async def crawl_venue(f, group, venues):
+    """Crawl one website (shared by every venue in `group`)."""
+    base, events = group[0]["url"], []
     html = await f.get(base)
     if not html: return events, "unreachable or blocked by robots.txt"
     soup = BeautifulSoup(html, "html.parser")
@@ -194,14 +257,13 @@ async def crawl_venue(f, v, venues):
         h = await f.get(u)
         if not h: return []
         s = BeautifulSoup(h, "html.parser")
-        ev = jsonld_events(s, u) or ([og_event(s, u)] if og_event(s, u) else [])
-        return ev
+        return jsonld_events(s, u) or ([og_event(s, u)] if og_event(s, u) else [])
     for evs in await asyncio.gather(*[one(u) for u in detail[:MAX_DETAIL_PAGES]]):
         events += [e for e in evs if e["title"].lower() not in got]
-    same_site = [x for x in venues if x["url"] == v["url"]]      # e.g. Southwark Playhouse Borough vs Elephant
+    names = [v["name"] for v in group]
     for e in events:
-        m = match_venue(e.get("venue"), same_site)
-        e["venue"], e["source"] = (m or v)["name"], "venue"
+        v, certain = assign_venue(e, group)
+        e["venue"], e["source"], e["certain"], e["group"] = v["name"], "venue", certain, names
     return events, None if events else "reachable but no events parsed (needs a custom adapter)"
 
 async def crawl_ianvisits(f):
@@ -230,32 +292,85 @@ def match_venue(name, venues):
     best = difflib.get_close_matches(k, [v["key"] for v in venues], n=1, cutoff=0.85)
     return next((v for v in venues if v["key"] == best[0]), None) if best else None
 
-def merge(events, venues, today=TODAY):
-    shows, unmatched = {}, set()
+def absorb(s, e):
+    """Fold one source row into a show's schedule. A one-day row with a clock time is a performance;
+    a multi-day row with a time is a whole run, so its time is only 'typical'."""
+    st, en, tm = e.get("start"), e.get("end"), e.get("time")
+    if st and tm:
+        if en and (en - st).days > 1: s["typ"].add(tm)
+        else:
+            s["perf"].add(st); s["sched"].setdefault(st.weekday(), set()).add(tm)
+    s["typ"].update(e.get("times") or [])
+
+def _span(s):
+    return (s["start"] or s["end"] or dt.date.min), (s["end"] or s["start"] or dt.date.max)
+
+def merge(events, venues, today=TODAY, overrides=()):
+    shows, unmatched, rejected = {}, set(), []
+    # the calendar names the venue explicitly, so use it to settle shared-website venues
+    agg = {}
+    for e in events:
+        if e["source"] == "ianvisits":
+            v = match_venue(e.get("venue"), venues)
+            if v: agg.setdefault(norm(e["title"]), set()).add(v["name"])
+    for e in events:
+        if e["source"] == "venue" and not e.get("certain", True):
+            hit = [n for n in e["group"] if n in agg.get(norm(e["title"]), ())]
+            if len(hit) == 1: e["venue"] = hit[0]
     for e in sorted(events, key=lambda e: e["source"] != "venue"):    # venue-site data wins
         v = match_venue(e.get("venue"), venues)
         if v is None: unmatched.add(clean(e.get("venue")))
         if v and v["status"] == "amateur": continue
         if AMATEUR_RE.search(e["title"] + " " + e.get("desc", "")): continue
+        kind, why = classify(e)
+        ov = override_for(e["title"], overrides)
+        if ov: kind, why = ("other" if ov == "hide" else ov), "override"
         vname = v["name"] if v else clean(e.get("venue"))
+        if kind in ("film", "other"):
+            rejected.append(dict(title=e["title"], venue=vname, kind=kind, reason=why, url=e.get("url")))
+            continue
         k = (norm(e["title"]), norm(vname))
         s = shows.get(k)
         if not s:
+            gtype = "Workshop" if kind == "workshop" else (e.get("genre") or guess_type(e["title"] + " " + e.get("desc", ""))).replace(" Theatre", "")
             s = shows[k] = dict(title=e["title"], venue=vname, area=v["area"] if v else "", tier=v["tier"] if v else "UN",
-                                type=(e.get("genre") or guess_type(e["title"] + " " + e.get("desc", ""))).replace(" Theatre", ""),
-                                start=e.get("start"), end=e.get("end"), url=e.get("url"), img=e.get("img"), source=e["source"])
+                                kind=kind, type=gtype, start=e.get("start"), end=e.get("end"), perf=set(), sched={}, typ=set(),
+                                url=e.get("url"), img=e.get("img"), source=e["source"])
         else:                                   # collapse per-performance rows into one run
             for f_, fn in (("start", min), ("end", max)):
                 vals = [x for x in (s[f_], e.get(f_)) if x]
                 s[f_] = fn(vals) if vals else None
             s["img"] = s["img"] or e.get("img"); s["url"] = s["url"] or e.get("url")
+        absorb(s, e)
+    # same show on two venues that share a website, with overlapping dates = a duplicate
+    site_of = {v["name"]: v["url"] for v in venues if v["url"]}
+    rank = {v["name"]: i for i, v in enumerate(venues)}
+    best = {}
+    for key in sorted(shows, key=lambda k: rank.get(shows[k]["venue"], 9999)):
+        s = shows[key]; site = site_of.get(s["venue"])
+        if not site: continue
+        gk = (norm(s["title"]), site)
+        o = best.get(gk)
+        if o is None: best[gk] = key; continue
+        (a1, b1), (a2, b2) = _span(shows[o]), _span(s)
+        if a1 <= b2 and a2 <= b1:
+            confirmed = lambda x: shows[x]["venue"] in agg.get(norm(shows[x]["title"]), ())
+            if confirmed(key) and not confirmed(o): shows.pop(o); best[gk] = key
+            else: shows.pop(key)
     keep = []
     for s in shows.values():
+        perf, sched, typ = s.pop("perf"), s.pop("sched"), s.pop("typ")
+        if perf:
+            s["start"] = min(x for x in (s["start"], min(perf)) if x)
+            s["end"] = max(x for x in (s["end"], max(perf)) if x)
+        s["perf_dates"] = [d.isoformat() for d in sorted(perf)] if len(perf) <= 120 else []
+        s["schedule"] = {str(k): sorted(v) for k, v in sorted(sched.items())}      # 0 = Monday
+        s["typical_times"] = sorted(typ)[:4]
         last = s["end"] or s["start"]
         if last is None or last < today: continue
         if s["start"] and s["start"] > today + dt.timedelta(days=400): continue
         keep.append(s)
-    return sorted(keep, key=lambda s: s["title"].lower()), sorted(x for x in unmatched if x)
+    return sorted(keep, key=lambda s: s["title"].lower()), sorted(x for x in unmatched if x), rejected
 
 
 # ---------- thumbnails ----------
@@ -276,22 +391,20 @@ async def thumb(f, url):
 async def main():
     import httpx
     (SITE / "img").mkdir(parents=True, exist_ok=True)
-    venues = load_venues()
+    venues, overrides = load_venues(), load_overrides()
     errors, counts, events = {}, {}, []
+    groups = {}                                   # one crawl per website
+    for v in venues:
+        if v["url"] and v["status"] != "amateur": groups.setdefault(v["url"], []).append(v)
     async with httpx.AsyncClient(headers={"User-Agent": UA}) as client:
         f = Fetcher(client)
-        targets = [v for v in venues if v["url"] and v["status"] != "amateur"]
-        seen = {}                                   # venues sharing a site (e.g. Southwark Playhouse) crawl once
-        async def run(v):
-            if v["url"] in seen: return v, seen[v["url"]]
-            seen[v["url"]] = await crawl_venue(f, v, venues); return v, seen[v["url"]]
-        results = await asyncio.gather(crawl_ianvisits(f), *[run(v) for v in targets])
+        results = await asyncio.gather(crawl_ianvisits(f), *[crawl_venue(f, g, venues) for g in groups.values()])
         events += results[0]
-        for v, (evs, err) in results[1:]:
-            counts[v["name"]] = len(evs)
-            if err: errors[v["name"]] = err
+        for g, (evs, err) in zip(groups.values(), results[1:]):
+            for v in g: counts[v["name"]] = sum(1 for e in evs if e["venue"] == v["name"])
+            if err: errors[g[0]["name"]] = err
             events += evs
-        shows, unmatched = merge(events, venues)
+        shows, unmatched, rejected = merge(events, venues, overrides=overrides)
         imgs = await asyncio.gather(*[thumb(f, s["img"]) if s["img"] else asyncio.sleep(0) for s in shows])
     for s, im in zip(shows, imgs):
         s["img"] = im or None
@@ -299,15 +412,24 @@ async def main():
     used = {s["img"].split("/")[-1] for s in shows if s["img"]}
     for p in (SITE / "img").glob("*.webp"):
         if p.name not in used: p.unlink()
-    (SITE / "shows.json").write_text(json.dumps({"generated": TODAY.isoformat(), "count": len(shows), "shows": shows},
-                                                ensure_ascii=False, indent=1), encoding="utf-8")
-    (SITE / "coverage.json").write_text(json.dumps({
-        "generated": TODAY.isoformat(),
-        "venues_total": len(venues), "venues_with_url": len(targets),
+    out = lambda name, obj: (SITE / name).write_text(json.dumps(obj, ensure_ascii=False, indent=1), encoding="utf-8")
+    per_venue = {}
+    for s_ in shows: per_venue[s_["venue"]] = per_venue.get(s_["venue"], 0) + 1
+    vlist = [dict(name=v["name"], tier=v["tier"], area=v["area"], url=v["url"] or None, count=per_venue.get(v["name"], 0))
+             for v in venues if v["status"] != "amateur"]
+    vlist += [dict(name=n, tier="UN", area="", url=None, count=c) for n, c in per_venue.items()
+              if n not in {v["name"] for v in venues}]
+    out("venues.json", {"generated": TODAY.isoformat(), "venues": vlist})
+    out("shows.json", {"generated": TODAY.isoformat(), "count": len(shows), "shows": shows})
+    out("rejected.json", {"generated": TODAY.isoformat(),
+                          "note": "Items left off the site as films or non-theatre. If one is wrong, add it to scraper/overrides.csv with action 'show'.",
+                          "items": rejected})
+    out("coverage.json", {"generated": TODAY.isoformat(),
+        "venues_total": len(venues), "venues_with_url": sum(len(g) for g in groups.values()),
         "venues_without_url": sorted(v["name"] for v in venues if not v["url"] and v["status"] != "amateur"),
         "venue_errors": errors, "events_per_venue": counts,
-        "unmatched_venue_names_from_aggregator": unmatched}, indent=1), encoding="utf-8")
-    print(f"{len(shows)} shows, {len(errors)} venues with problems, {len(unmatched)} unmatched venue names")
+        "unmatched_venue_names_from_aggregator": unmatched})
+    print(f"{len(shows)} listings, {len(rejected)} rejected (films/non-theatre), {len(errors)} venues with problems")
 
 if __name__ == "__main__":
     asyncio.run(main())

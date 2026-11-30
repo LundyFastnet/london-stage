@@ -3,55 +3,76 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>London Stage – professional theatre listings</title>
+<title>London Theatre Listings</title>
+<meta name="description" content="Daily-updated listings of professional theatre in London: West End, off-West End and fringe.">
 <style>
-:root{--bg:#faf7f2;--fg:#1c1917;--mut:#6b645c;--card:#fff;--line:#e4ddd2;--acc:#9f1239;--we:#9f1239;--owe:#1d4ed8;--fr:#047857;
+:root{--bg:#faf7f2;--fg:#1c1917;--mut:#6b645c;--card:#fff;--line:#e4ddd2;--acc:#9f1239;--we:#9f1239;--owe:#1d4ed8;--fr:#047857;--on:#047857;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15110f;--fg:#f5efe6;--mut:#a39a8e;--card:#201a17;--line:#352d28;--acc:#fb7185;--we:#fb7185;--owe:#93c5fd;--fr:#6ee7b7;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#15110f;--fg:#f5efe6;--mut:#a39a8e;--card:#201a17;--line:#352d28;--acc:#fb7185;--we:#fb7185;--owe:#93c5fd;--fr:#6ee7b7;color-scheme:dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15110f;--fg:#f5efe6;--mut:#a39a8e;--card:#201a17;--line:#352d28;--acc:#fb7185;--we:#fb7185;--owe:#93c5fd;--fr:#6ee7b7;--on:#6ee7b7;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#15110f;--fg:#f5efe6;--mut:#a39a8e;--card:#201a17;--line:#352d28;--acc:#fb7185;--we:#fb7185;--owe:#93c5fd;--fr:#6ee7b7;--on:#6ee7b7;color-scheme:dark}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 Georgia,"Times New Roman",serif}
 main{max-width:860px;margin:0 auto;padding:28px 18px 48px}
 h1{font-size:2.1rem;margin:0;letter-spacing:-.02em}h1 span{color:var(--acc)}
 .sub{color:var(--mut);margin:4px 0 20px;font:.9rem system-ui,sans-serif}
-.bar,.chips{display:flex;flex-wrap:wrap;gap:8px;font-family:system-ui,sans-serif}
-.bar{margin-bottom:10px}.chips{gap:6px;margin-bottom:12px}
-input[type=search],select{padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font-size:1rem}
+.bar,.chips,.tabs{display:flex;flex-wrap:wrap;gap:8px;font-family:system-ui,sans-serif}
+.bar{margin-bottom:10px}.chips{gap:6px;margin-bottom:10px}.tabs{margin-bottom:14px}
+.tabs .chip{font-size:1rem;padding:8px 16px}
+input,select,textarea{padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:1rem system-ui,sans-serif}
 input[type=search]{flex:1 1 220px}
 .chip{border:1px solid var(--line);background:var(--card);color:var(--fg);padding:6px 12px;border-radius:999px;cursor:pointer;font-size:.85rem}
 .chip[aria-pressed=true]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
-.count{color:var(--mut);font:.85rem system-ui,sans-serif;margin-bottom:10px}
+.count{color:var(--mut);font:.85rem system-ui,sans-serif;margin:6px 0 10px}
 .show{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px 10px 10px;margin-bottom:10px;display:flex;gap:12px;align-items:flex-start}
 .th{flex:0 0 48px;width:48px;height:64px;border-radius:4px;object-fit:cover;background:var(--line)}
 .ph{display:flex;align-items:center;justify-content:center;color:#fff;font:700 1.3rem Georgia,serif}
 .body{flex:1;min-width:0}
 .show h2{font-size:1.1rem;margin:0 0 2px;line-height:1.3}
-.venue{color:var(--mut);font:.88rem system-ui,sans-serif}
+.venue,.dates,.times{font:.88rem system-ui,sans-serif;color:var(--mut)}
+.dates{color:var(--fg);margin-top:4px}.times{margin-top:1px}
+.badge{display:inline-block;margin-left:8px;padding:1px 8px;border-radius:999px;font:600 .72rem system-ui,sans-serif;vertical-align:middle;white-space:nowrap}
+.badge.on{background:var(--on);color:var(--bg)}.badge.maybe{border:1px solid var(--on);color:var(--on)}
 .tags{margin-top:6px;display:flex;flex-wrap:wrap;gap:6px;font:.7rem system-ui,sans-serif;text-transform:uppercase;letter-spacing:.05em}
 .tag{padding:1px 7px;border-radius:4px;border:1px solid currentColor}
 .t-WE{color:var(--we)}.t-OWE{color:var(--owe)}.t-FR{color:var(--fr)}.t-UN,.t-x{color:var(--mut)}
-.right{text-align:right;font:.85rem system-ui,sans-serif;color:var(--mut);white-space:nowrap}
-.right a{display:inline-block;margin-top:6px;color:var(--acc);text-decoration:none;border-bottom:1px solid currentColor}
+.right{font:.85rem system-ui,sans-serif;white-space:nowrap}
+.right a,.vgrid a{color:var(--acc);text-decoration:none;border-bottom:1px solid currentColor}
 .soon{color:var(--acc);font-weight:600}
+.panel h2{font-size:1.15rem;margin:22px 0 8px}
+.vgrid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:6px 18px;font:.9rem system-ui,sans-serif}
+.vgrid li{padding:5px 0;border-bottom:1px solid var(--line)}.vgrid small{color:var(--mut)}
+.suggest{margin-top:30px;padding:16px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-family:system-ui,sans-serif}
+.suggest h2{margin:0 0 4px!important}.suggest p{margin:0 0 12px;color:var(--mut);font-size:.9rem}
+.suggest form{display:grid;gap:10px}.suggest button{justify-self:start;padding:10px 18px;border:0;border-radius:8px;background:var(--fg);color:var(--bg);font:600 1rem system-ui,sans-serif;cursor:pointer}
+.hp{position:absolute;left:-9999px}
 .note{margin-top:28px;padding:14px 16px;border:1px dashed var(--line);border-radius:10px;color:var(--mut);font:.85rem/1.55 system-ui,sans-serif}
-@media(max-width:520px){.show{flex-wrap:wrap}.right{text-align:left;flex-basis:100%;padding-left:60px}}
+@media(max-width:520px){.show{flex-wrap:wrap}.right{flex-basis:100%;padding-left:60px}}
 </style>
 </head>
 <body>
 <main>
-<h1>London <span>Stage</span></h1>
+<h1>London <span>Theatre</span> Listings</h1>
 <p class="sub">Professional theatre across the West End, off-West End and fringe. Updated each morning; shows drop off when their run ends.</p>
-<div class="bar">
-  <input type="search" id="q" placeholder="Search title or venue…" aria-label="Search">
-  <select id="sort" aria-label="Sort"><option value="end">Ending soonest</option><option value="az">A–Z</option><option value="venue">Venue</option></select>
+<div class="tabs" id="tabs"></div>
+<div id="shows-panel">
+  <div class="bar">
+    <input type="search" id="q" placeholder="Search title or venue…" aria-label="Search">
+    <select id="sort" aria-label="Sort"><option value="end">Ending soonest</option><option value="az">A–Z</option><option value="venue">Venue</option></select>
+  </div>
+  <div class="chips" id="whens"></div>
+  <div class="chips" id="tiers"></div>
+  <div class="chips" id="types"></div>
+  <div class="count" id="count"></div>
+  <div id="list"></div>
 </div>
-<div class="chips" id="tiers"></div>
-<div class="chips" id="types"></div>
-<div class="count" id="count"></div>
-<div id="list"></div>
+<div id="venues-panel" class="panel" hidden></div>
 <div class="note" id="note"></div>
 </main>
 <script>
+// To switch on the venue suggestion box: create a free form at formspree.io and paste its URL here,
+// e.g. "https://formspree.io/f/abcdwxyz". While this is empty the box stays hidden.
+const SUGGEST_URL="";
+
 const TIER={WE:"West End",OWE:"Off-West End",FR:"Fringe",UN:"Other"};
 // Sample data, used only until the first daily scrape has produced shows.json
 const SAMPLE=[
@@ -69,47 +90,106 @@ const SAMPLE=[
 ["Cinderella","Rose Theatre Kingston","OWE","Panto","2027-01-03"],["High School Musical","Troubadour Wembley Park Theatre","OWE","Musical","2027-01-03"],
 ["Relative Motion","Southwark Playhouse Borough","FR","Play","2026-12-05"],["Nero","Southwark Playhouse Elephant","FR","Other","2026-12-05"],
 ["Sophie’s Surprise Christmas Party","Underbelly Boulevard Soho","FR","Immersive","2027-01-10"]
-].map(([title,venue,tier,type,end])=>({title,venue,tier,type,end,start:null,url:null,img:null,area:""}));
+].map(([title,venue,tier,type,end])=>({title,venue,tier,type,end,kind:"show",start:null,url:null,img:null,area:""}));
 
+const DOW=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];   // 0 = Monday, as the scraper writes it
 const today=new Date();today.setHours(0,0,0,0);
+const pad=n=>String(n).padStart(2,"0");
+const isoD=d=>d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());
+const TODAY=isoD(today), WD=(today.getDay()+6)%7;
 const days=e=>e?Math.round((new Date(e+"T00:00:00")-today)/864e5):null;
-const st={tier:"all",type:"all"};let live=[];
+const st={tab:"show",tier:"all",type:"all",when:"all"};let live=[],venues=[];
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const fmt=e=>new Date(e+"T00:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"});
+const t12=t=>{const[h,m]=t.split(":").map(Number);return (h%12||12)+(m?":"+pad(m):"")+(h>=12?"pm":"am")};
+const kindOf=s=>s.kind||"show";
+
 function ph(t){let h=0;for(const c of t)h=(h*31+c.charCodeAt(0))%360;
   return '<div class="th ph" style="background:hsl('+h+' 38% 34%)">'+esc(t.replace(/^(the|a)\s+/i,"").charAt(0).toUpperCase())+'</div>';}
+
+function dayRange(ds){const out=[];let i=0;while(i<ds.length){let j=i;while(j+1<ds.length&&ds[j+1]===ds[j]+1)j++;
+  out.push(j>i?DOW[ds[i]]+"–"+DOW[ds[j]]:DOW[ds[i]]);i=j+1}return out.join(", ")}
+function timesText(s){
+  const e=Object.entries(s.schedule||{});
+  if(e.length){const g={};e.forEach(([d,ts])=>(g[ts.join(",")]=g[ts.join(",")]||[]).push(+d));
+    return Object.entries(g).map(([k,ds])=>dayRange(ds.sort((a,b)=>a-b))+" "+k.split(",").map(t12).join(", ")).join(" · ")}
+  if((s.typical_times||[]).length)return "Usually "+s.typical_times.map(t12).join(", ");
+  return "";}
+function datesText(s){
+  if(s.start&&s.end&&s.start!==s.end)return fmt(s.start)+" – "+fmt(s.end);
+  if(s.start&&s.end)return fmt(s.start);
+  if(s.end)return "Until "+fmt(s.end)+' <span class="venue">(start date not listed)</span>';
+  if(s.start)return "From "+fmt(s.start);
+  return "Dates: see venue";}
+
+// null = not on today; {sure:true} = a performance is listed for today; {sure:false} = within the run, performance not confirmed
+function todayInfo(s){
+  if((s.start&&TODAY<s.start)||(s.end&&TODAY>s.end))return null;
+  const pd=s.perf_dates||[],sc=s.schedule||{};
+  if(pd.length&&TODAY>=pd[0]&&TODAY<=pd[pd.length-1])return pd.includes(TODAY)?{sure:true,times:sc[WD]||[]}:null;
+  if(Object.keys(sc).length)return sc[WD]?{sure:false,times:sc[WD]}:null;
+  return {sure:false,times:[]};}
 
 function chips(el,key,opts){el.innerHTML="";opts.forEach(([val,label])=>{
   const b=document.createElement("button");b.className="chip";b.textContent=label;b.setAttribute("aria-pressed",st[key]===val);
   b.onclick=()=>{st[key]=val;draw()};el.appendChild(b);});}
 
 function draw(){
-  const types=[...new Set(live.map(s=>s.type))].sort();
-  chips($("tiers"),"tier",[["all","All scales"],...Object.entries(TIER).filter(([k])=>live.some(s=>s.tier===k))]);
-  chips($("types"),"type",[["all","All types"],...types.map(t=>[t,t])]);
+  const n=k=>live.filter(s=>kindOf(s)===k).length;
+  chips($("tabs"),"tab",[["show","Shows ("+n("show")+")"],["workshop","Workshops & Talks ("+n("workshop")+")"],["venue","Venues ("+venues.length+")"]]);
+  $("shows-panel").hidden=st.tab==="venue";$("venues-panel").hidden=st.tab!=="venue";
+  if(st.tab==="venue")return drawVenues();
+  const pool=live.filter(s=>kindOf(s)===st.tab);
+  if(st.tier!=="all"&&!pool.some(s=>s.tier===st.tier))st.tier="all";
+  if(st.type!=="all"&&!pool.some(s=>s.type===st.type))st.type="all";
+  const onToday=pool.filter(todayInfo).length;
+  chips($("whens"),"when",[["all","Any date"],["today","On today ("+onToday+")"]]);
+  chips($("tiers"),"tier",[["all","All scales"],...Object.entries(TIER).filter(([k])=>pool.some(s=>s.tier===k))]);
+  chips($("types"),"type",[["all","All types"],...[...new Set(pool.map(s=>s.type))].sort().map(t=>[t,t])]);
   const q=$("q").value.trim().toLowerCase(),sort=$("sort").value;
-  const r=live.filter(s=>(st.tier==="all"||s.tier===st.tier)&&(st.type==="all"||s.type===st.type)&&(!q||(s.title+" "+s.venue).toLowerCase().includes(q)));
+  const r=pool.filter(s=>(st.tier==="all"||s.tier===st.tier)&&(st.type==="all"||s.type===st.type)&&(st.when==="all"||todayInfo(s))&&(!q||(s.title+" "+s.venue).toLowerCase().includes(q)));
   r.sort((a,b)=>sort==="az"?a.title.localeCompare(b.title):sort==="venue"?a.venue.localeCompare(b.venue):(a.end?days(a.end):9e9)-(b.end?days(b.end):9e9));
-  $("count").textContent=r.length+" show"+(r.length===1?"":"s");
+  $("count").textContent=r.length+(st.tab==="show"?" show":" event")+(r.length===1?"":"s");
   $("list").innerHTML=r.map(s=>{
-    const d=days(s.end),soon=d!==null&&d<=14;
-    const when=s.end?(soon?'<span class="soon">Ends '+fmt(s.end)+'</span>':'Until '+fmt(s.end)):'Check venue for dates';
+    const ti=todayInfo(s),tt=timesText(s),d=days(s.end);
+    const tonight=ti&&ti.times&&ti.times.length?" · "+ti.times.map(t12).join(", "):"";
+    const badge=ti?(ti.sure?'<span class="badge on">On today'+tonight+'</span>':'<span class="badge maybe" title="Within the run dates; check the venue for today\'s performance">Probably on today'+tonight+'</span>'):"";
     const link=s.url||"https://www.google.com/search?q="+encodeURIComponent(s.title+" "+s.venue+" London tickets");
     const img=s.img?'<img class="th" src="'+esc(s.img)+'" alt="" loading="lazy" width="48" height="64">':ph(s.title);
-    return '<div class="show" data-t="'+esc(s.title)+'">'+img+'<div class="body"><h2>'+esc(s.title)+'</h2><div class="venue">'+esc(s.venue)+(s.area?' · '+esc(s.area):'')+
-      '</div><div class="tags"><span class="tag t-'+s.tier+'">'+(TIER[s.tier]||"Other")+'</span><span class="tag t-x">'+esc(s.type)+'</span></div></div>'+
-      '<div class="right">'+when+'<br><a href="'+esc(link)+'" target="_blank" rel="noopener">Details</a></div></div>';
-  }).join("")||'<p class="venue">No shows match those filters.</p>';
+    return '<div class="show" data-t="'+esc(s.title)+'">'+img+'<div class="body"><h2>'+esc(s.title)+badge+'</h2><div class="venue">'+esc(s.venue)+(s.area?' · '+esc(s.area):'')+'</div>'+
+      '<div class="dates">'+datesText(s)+(d!==null&&d<=14?' <span class="soon">· ending soon</span>':'')+'</div>'+
+      '<div class="times">'+(tt?esc(tt):"Performance times: see venue")+'</div>'+
+      '<div class="tags"><span class="tag t-'+s.tier+'">'+(TIER[s.tier]||"Other")+'</span><span class="tag t-x">'+esc(s.type)+'</span></div></div>'+
+      '<div class="right"><a href="'+esc(link)+'" target="_blank" rel="noopener">Details</a></div></div>';
+  }).join("")||'<p class="venue">No matches for those filters.</p>';
   document.querySelectorAll("img.th").forEach(i=>i.addEventListener("error",()=>{i.outerHTML=ph(i.closest(".show").dataset.t)},{once:true}));
+}
+
+function drawVenues(){
+  const by={};venues.forEach(v=>(by[v.tier in TIER?v.tier:"UN"]=by[v.tier in TIER?v.tier:"UN"]||[]).push(v));
+  let h='<p class="venue">Every venue this site checks. Amateur theatres are not included. “Listings” is how many shows and events we currently have for the venue.</p>';
+  Object.keys(TIER).filter(k=>by[k]).forEach(k=>{
+    h+='<h2>'+TIER[k]+' ('+by[k].length+')</h2><ul class="vgrid">'+by[k].sort((a,b)=>a.name.localeCompare(b.name)).map(v=>
+      '<li>'+(v.url?'<a href="'+esc(v.url)+'" target="_blank" rel="noopener">'+esc(v.name)+'</a>':esc(v.name))+'<br><small>'+(v.area?esc(v.area)+' · ':'')+v.count+' listing'+(v.count===1?'':'s')+'</small></li>').join("")+'</ul>';});
+  if(SUGGEST_URL)h+='<div class="suggest"><h2>Suggest a venue</h2><p>Know a professional London theatre we’re missing? Tell us.</p>'+
+    '<form id="sform"><input name="venue" placeholder="Venue name" required><input name="website" placeholder="Website (optional)"><textarea name="notes" rows="3" placeholder="Anything else (optional)"></textarea>'+
+    '<input name="email" type="email" placeholder="Your email (optional)"><input class="hp" name="_gotcha" tabindex="-1" autocomplete="off"><input type="hidden" name="_subject" value="London Theatre Listings: venue suggestion">'+
+    '<button type="submit">Send suggestion</button><div id="smsg" class="venue"></div></form></div>';
+  $("venues-panel").innerHTML=h;
+  const f=$("sform");if(f)f.onsubmit=async e=>{e.preventDefault();const m=$("smsg");m.textContent="Sending…";
+    try{const r=await fetch(SUGGEST_URL,{method:"POST",body:new FormData(f),headers:{Accept:"application/json"}});
+      if(!r.ok)throw 0;f.reset();m.textContent="Thanks! Your suggestion has been sent.";}catch(x){m.textContent="Sorry, that didn’t send. Please try again later.";}};
 }
 
 async function load(){
   let shows=SAMPLE,gen="30 Nov 2026",isLive=false;
   try{const r=await fetch("shows.json",{cache:"no-cache"});if(!r.ok)throw 0;const j=await r.json();shows=j.shows;gen=fmt(j.generated);isLive=true;}catch(e){}
   live=shows.filter(s=>{const e=s.end||s.start;return !e||days(e)>=0;});
-  $("note").innerHTML=isLive?'Last updated '+gen+'. Listings are gathered automatically from venue websites and public calendars (including <a href="https://www.ianvisits.co.uk/calendar/theatre/">ianVisits</a>); dates are last booking dates and can change.'
-    :'<strong>Sample data.</strong> This is a hand-gathered snapshot of '+live.length+' shows from 30 November 2026. The live version replaces it once the daily scraper has run.';
+  try{const r=await fetch("venues.json",{cache:"no-cache"});if(!r.ok)throw 0;venues=(await r.json()).venues;}
+  catch(e){const m={};live.forEach(s=>{m[s.venue]=m[s.venue]||{name:s.venue,tier:s.tier,area:s.area||"",url:null,count:0};m[s.venue].count++});venues=Object.values(m);}
+  $("note").innerHTML=isLive?'Last updated '+gen+'. Listings are gathered automatically from venue websites and public calendars (including <a href="https://www.ianvisits.co.uk/calendar/theatre/">ianVisits</a>). Dates and times come from those sources and can change, so check with the venue before you go. Films and non-theatre events are left out. Scale (West End, Off-West End, Fringe) is set per venue, not per show.'
+    :'<strong>Sample data.</strong> A hand-gathered snapshot of '+live.length+' shows from 30 November 2026. The live version replaces it once the daily scraper has run.';
   $("q").oninput=draw;$("sort").onchange=draw;draw();
 }
 load();
