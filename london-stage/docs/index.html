@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>London Stage – professional theatre listings</title>
+<style>
+:root{--bg:#faf7f2;--fg:#1c1917;--mut:#6b645c;--card:#fff;--line:#e4ddd2;--acc:#9f1239;--we:#9f1239;--owe:#1d4ed8;--fr:#047857;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15110f;--fg:#f5efe6;--mut:#a39a8e;--card:#201a17;--line:#352d28;--acc:#fb7185;--we:#fb7185;--owe:#93c5fd;--fr:#6ee7b7;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#15110f;--fg:#f5efe6;--mut:#a39a8e;--card:#201a17;--line:#352d28;--acc:#fb7185;--we:#fb7185;--owe:#93c5fd;--fr:#6ee7b7;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 Georgia,"Times New Roman",serif}
+main{max-width:860px;margin:0 auto;padding:28px 18px 48px}
+h1{font-size:2.1rem;margin:0;letter-spacing:-.02em}h1 span{color:var(--acc)}
+.sub{color:var(--mut);margin:4px 0 20px;font:.9rem system-ui,sans-serif}
+.bar,.chips{display:flex;flex-wrap:wrap;gap:8px;font-family:system-ui,sans-serif}
+.bar{margin-bottom:10px}.chips{gap:6px;margin-bottom:12px}
+input[type=search],select{padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font-size:1rem}
+input[type=search]{flex:1 1 220px}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--fg);padding:6px 12px;border-radius:999px;cursor:pointer;font-size:.85rem}
+.chip[aria-pressed=true]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.count{color:var(--mut);font:.85rem system-ui,sans-serif;margin-bottom:10px}
+.show{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px 10px 10px;margin-bottom:10px;display:flex;gap:12px;align-items:flex-start}
+.th{flex:0 0 48px;width:48px;height:64px;border-radius:4px;object-fit:cover;background:var(--line)}
+.ph{display:flex;align-items:center;justify-content:center;color:#fff;font:700 1.3rem Georgia,serif}
+.body{flex:1;min-width:0}
+.show h2{font-size:1.1rem;margin:0 0 2px;line-height:1.3}
+.venue{color:var(--mut);font:.88rem system-ui,sans-serif}
+.tags{margin-top:6px;display:flex;flex-wrap:wrap;gap:6px;font:.7rem system-ui,sans-serif;text-transform:uppercase;letter-spacing:.05em}
+.tag{padding:1px 7px;border-radius:4px;border:1px solid currentColor}
+.t-WE{color:var(--we)}.t-OWE{color:var(--owe)}.t-FR{color:var(--fr)}.t-UN,.t-x{color:var(--mut)}
+.right{text-align:right;font:.85rem system-ui,sans-serif;color:var(--mut);white-space:nowrap}
+.right a{display:inline-block;margin-top:6px;color:var(--acc);text-decoration:none;border-bottom:1px solid currentColor}
+.soon{color:var(--acc);font-weight:600}
+.note{margin-top:28px;padding:14px 16px;border:1px dashed var(--line);border-radius:10px;color:var(--mut);font:.85rem/1.55 system-ui,sans-serif}
+@media(max-width:520px){.show{flex-wrap:wrap}.right{text-align:left;flex-basis:100%;padding-left:60px}}
+</style>
+</head>
+<body>
+<main>
+<h1>London <span>Stage</span></h1>
+<p class="sub">Professional theatre across the West End, off-West End and fringe. Updated each morning; shows drop off when their run ends.</p>
+<div class="bar">
+  <input type="search" id="q" placeholder="Search title or venue…" aria-label="Search">
+  <select id="sort" aria-label="Sort"><option value="end">Ending soonest</option><option value="az">A–Z</option><option value="venue">Venue</option></select>
+</div>
+<div class="chips" id="tiers"></div>
+<div class="chips" id="types"></div>
+<div class="count" id="count"></div>
+<div id="list"></div>
+<div class="note" id="note"></div>
+</main>
+<script>
+const TIER={WE:"West End",OWE:"Off-West End",FR:"Fringe",UN:"Other"};
+// Sample data, used only until the first daily scrape has produced shows.json
+const SAMPLE=[
+["Hadestown","Lyric Theatre","WE","Musical","2026-12-13"],["Wicked","Apollo Victoria Theatre","WE","Musical","2027-01-03"],
+["Cabaret","Playhouse Theatre","WE","Musical",null],["Stranger Things: The First Shadow","Phoenix Theatre","WE","Play","2026-12-23"],
+["Moulin Rouge! The Musical","Piccadilly Theatre","WE","Musical","2026-12-19"],["The Elvis Years","Dominion Theatre","WE","Musical","2026-12-20"],
+["Showstopper! The Improvised Musical","Cambridge Theatre","WE","Comedy","2026-12-21"],["The Mousetrap","St Martin’s Theatre","WE","Play","2027-01-02"],
+["Titanique","Criterion Theatre","WE","Musical","2027-01-03"],["Avenue Q","Shaftesbury Theatre","WE","Musical","2027-01-03"],
+["Jesus Christ Superstar","Theatre Royal Drury Lane","WE","Musical","2027-01-09"],["Into the Woods","Bridge Theatre","WE","Musical","2027-01-09"],
+["Rent","Duke of York’s Theatre","WE","Musical","2027-02-13"],["The Choir of Man","Arts Theatre","WE","Musical","2027-02-14"],
+["Operation Mincemeat","Fortune Theatre","WE","Musical","2027-02-20"],["Oh, Mary!","Trafalgar Theatre","WE","Play","2027-01-02"],
+["The Book of Mormon","Prince of Wales Theatre","WE","Musical","2027-03-20"],["A Christmas Carol","Old Vic","OWE","Play","2027-01-09"],
+["Desire Under the Elms","Almeida Theatre","OWE","Play","2026-12-23"],["The King’s Ransom","Donmar Warehouse","OWE","Play","2027-02-06"],
+["Attention","Bush Theatre","OWE","Play","2026-12-23"],["Cinderella","Lyric Hammersmith","OWE","Panto","2027-01-03"],
+["Cinderella","Rose Theatre Kingston","OWE","Panto","2027-01-03"],["High School Musical","Troubadour Wembley Park Theatre","OWE","Musical","2027-01-03"],
+["Relative Motion","Southwark Playhouse Borough","FR","Play","2026-12-05"],["Nero","Southwark Playhouse Elephant","FR","Other","2026-12-05"],
+["Sophie’s Surprise Christmas Party","Underbelly Boulevard Soho","FR","Immersive","2027-01-10"]
+].map(([title,venue,tier,type,end])=>({title,venue,tier,type,end,start:null,url:null,img:null,area:""}));
+
+const today=new Date();today.setHours(0,0,0,0);
+const days=e=>e?Math.round((new Date(e+"T00:00:00")-today)/864e5):null;
+const st={tier:"all",type:"all"};let live=[];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const fmt=e=>new Date(e+"T00:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"});
+function ph(t){let h=0;for(const c of t)h=(h*31+c.charCodeAt(0))%360;
+  return '<div class="th ph" style="background:hsl('+h+' 38% 34%)">'+esc(t.replace(/^(the|a)\s+/i,"").charAt(0).toUpperCase())+'</div>';}
+
+function chips(el,key,opts){el.innerHTML="";opts.forEach(([val,label])=>{
+  const b=document.createElement("button");b.className="chip";b.textContent=label;b.setAttribute("aria-pressed",st[key]===val);
+  b.onclick=()=>{st[key]=val;draw()};el.appendChild(b);});}
+
+function draw(){
+  const types=[...new Set(live.map(s=>s.type))].sort();
+  chips($("tiers"),"tier",[["all","All scales"],...Object.entries(TIER).filter(([k])=>live.some(s=>s.tier===k))]);
+  chips($("types"),"type",[["all","All types"],...types.map(t=>[t,t])]);
+  const q=$("q").value.trim().toLowerCase(),sort=$("sort").value;
+  const r=live.filter(s=>(st.tier==="all"||s.tier===st.tier)&&(st.type==="all"||s.type===st.type)&&(!q||(s.title+" "+s.venue).toLowerCase().includes(q)));
+  r.sort((a,b)=>sort==="az"?a.title.localeCompare(b.title):sort==="venue"?a.venue.localeCompare(b.venue):(a.end?days(a.end):9e9)-(b.end?days(b.end):9e9));
+  $("count").textContent=r.length+" show"+(r.length===1?"":"s");
+  $("list").innerHTML=r.map(s=>{
+    const d=days(s.end),soon=d!==null&&d<=14;
+    const when=s.end?(soon?'<span class="soon">Ends '+fmt(s.end)+'</span>':'Until '+fmt(s.end)):'Check venue for dates';
+    const link=s.url||"https://www.google.com/search?q="+encodeURIComponent(s.title+" "+s.venue+" London tickets");
+    const img=s.img?'<img class="th" src="'+esc(s.img)+'" alt="" loading="lazy" width="48" height="64">':ph(s.title);
+    return '<div class="show" data-t="'+esc(s.title)+'">'+img+'<div class="body"><h2>'+esc(s.title)+'</h2><div class="venue">'+esc(s.venue)+(s.area?' · '+esc(s.area):'')+
+      '</div><div class="tags"><span class="tag t-'+s.tier+'">'+(TIER[s.tier]||"Other")+'</span><span class="tag t-x">'+esc(s.type)+'</span></div></div>'+
+      '<div class="right">'+when+'<br><a href="'+esc(link)+'" target="_blank" rel="noopener">Details</a></div></div>';
+  }).join("")||'<p class="venue">No shows match those filters.</p>';
+  document.querySelectorAll("img.th").forEach(i=>i.addEventListener("error",()=>{i.outerHTML=ph(i.closest(".show").dataset.t)},{once:true}));
+}
+
+async function load(){
+  let shows=SAMPLE,gen="30 Nov 2026",isLive=false;
+  try{const r=await fetch("shows.json",{cache:"no-cache"});if(!r.ok)throw 0;const j=await r.json();shows=j.shows;gen=fmt(j.generated);isLive=true;}catch(e){}
+  live=shows.filter(s=>{const e=s.end||s.start;return !e||days(e)>=0;});
+  $("note").innerHTML=isLive?'Last updated '+gen+'. Listings are gathered automatically from venue websites and public calendars (including <a href="https://www.ianvisits.co.uk/calendar/theatre/">ianVisits</a>); dates are last booking dates and can change.'
+    :'<strong>Sample data.</strong> This is a hand-gathered snapshot of '+live.length+' shows from 30 November 2026. The live version replaces it once the daily scraper has run.';
+  $("q").oninput=draw;$("sort").onchange=draw;draw();
+}
+load();
+</script>
+</body>
+</html>

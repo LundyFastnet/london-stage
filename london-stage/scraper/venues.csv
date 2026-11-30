@@ -1,0 +1,132 @@
+name,tier,area,url,status
+Adelphi Theatre,WE,Strand,,pro
+Aldwych Theatre,WE,Aldwych,,pro
+Ambassadors Theatre,WE,West Street,,pro
+Apollo Theatre,WE,Shaftesbury Avenue,,pro
+Apollo Victoria Theatre,WE,Victoria,,pro
+Arts Theatre,WE,Leicester Square,,pro
+Cambridge Theatre,WE,Seven Dials,,pro
+Criterion Theatre,WE,Piccadilly Circus,,pro
+Dominion Theatre,WE,Tottenham Court Road,,pro
+Duchess Theatre,WE,Aldwych,,pro
+Duke of York's Theatre,WE,St Martin's Lane,,pro
+Fortune Theatre,WE,Russell Street,,pro
+Garrick Theatre,WE,Charing Cross Road,,pro
+Gielgud Theatre,WE,Shaftesbury Avenue,,pro
+Gillian Lynne Theatre,WE,Drury Lane,,pro
+Harold Pinter Theatre,WE,Panton Street,,pro
+Theatre Royal Haymarket,WE,Haymarket,,pro
+His Majesty's Theatre,WE,Haymarket,,pro
+London Palladium,WE,Argyll Street,,pro
+Lyceum Theatre,WE,Wellington Street,,pro
+Lyric Theatre,WE,Shaftesbury Avenue,,pro
+Noel Coward Theatre,WE,St Martin's Lane,,pro
+Novello Theatre,WE,Aldwych,,pro
+Palace Theatre,WE,Cambridge Circus,,pro
+Phoenix Theatre,WE,Charing Cross Road,,pro
+Piccadilly Theatre,WE,Denman Street,,pro
+Playhouse Theatre,WE,Northumberland Avenue,,pro
+Prince Edward Theatre,WE,Old Compton Street,,pro
+Prince of Wales Theatre,WE,Coventry Street,,pro
+Savoy Theatre,WE,Strand,,pro
+Shaftesbury Theatre,WE,Shaftesbury Avenue,,pro
+@sohoplace,WE,Oxford Street,,pro
+Sondheim Theatre,WE,Shaftesbury Avenue,,pro
+St Martin's Theatre,WE,West Street,,pro
+Theatre Royal Drury Lane,WE,Covent Garden,,pro
+Trafalgar Theatre,WE,Whitehall,,pro
+Vaudeville Theatre,WE,Strand,,pro
+Victoria Palace Theatre,WE,Victoria,,pro
+Wyndham's Theatre,WE,Charing Cross Road,,pro
+Peacock Theatre,WE,Holborn,,pro
+London Coliseum,WE,St Martin's Lane,,pro
+Royal Opera House,WE,Covent Garden,,pro
+Kit Kat Club,WE,Trafalgar Square,,pro
+Hippodrome Casino,WE,Leicester Square,,pro
+The Arts at Marble Arch,WE,Marylebone,,pro
+Abba Arena,WE,Stratford,,pro
+Almeida Theatre,OWE,Islington,https://almeida.co.uk,pro
+Arcola Theatre,OWE,Dalston,https://www.arcolatheatre.com,pro
+Bush Theatre,OWE,Shepherd's Bush,https://www.bushtheatre.co.uk,pro
+Hampstead Theatre,OWE,Hampstead,https://www.hampsteadtheatre.com,pro
+Kiln Theatre,OWE,Kilburn,https://kilntheatre.com,pro
+Donmar Warehouse,OWE,Covent Garden,https://www.donmarwarehouse.com,pro
+Royal Court Theatre,OWE,Sloane Square,https://royalcourttheatre.com,pro
+Young Vic,OWE,Waterloo,https://www.youngvic.org,pro
+Old Vic,OWE,Waterloo,https://www.oldvictheatre.com,pro
+National Theatre,OWE,South Bank,https://www.nationaltheatre.org.uk,pro
+Barbican Theatre,OWE,Barbican,https://www.barbican.org.uk,pro
+The Pit,OWE,Barbican,https://www.barbican.org.uk,pro
+Shakespeare's Globe,OWE,Bankside,https://www.shakespearesglobe.com,pro
+Bridge Theatre,OWE,London Bridge,https://bridgetheatre.co.uk,pro
+Park Theatre,OWE,Finsbury Park,https://www.parktheatre.co.uk,pro
+Orange Tree Theatre,OWE,Richmond,https://www.orangetreetheatre.co.uk,pro
+Lyric Hammersmith,OWE,Hammersmith,https://lyric.co.uk,pro
+Menier Chocolate Factory,OWE,Southwark,https://www.menierchocolatefactory.com,pro
+Theatre Royal Stratford East,OWE,Stratford,https://www.stratfordeast.com,pro
+Hackney Empire,OWE,Hackney,https://www.hackneyempire.co.uk,pro
+Riverside Studios,OWE,Hammersmith,https://www.riversidestudios.co.uk,pro
+Charing Cross Theatre,OWE,Charing Cross,https://www.charingcrosstheatre.co.uk,pro
+Other Palace,OWE,Victoria,https://www.theotherpalace.co.uk,pro
+Soho Theatre,OWE,Soho,https://sohotheatre.com,pro
+Soho Theatre Walthamstow,OWE,Walthamstow,https://sohotheatre.com,pro
+Sadler's Wells,OWE,Islington,https://www.sadlerswells.com,pro
+Rose Theatre Kingston,OWE,Kingston,https://www.rosetheatre.co.uk,pro
+Troubadour Wembley Park Theatre,OWE,Wembley,,pro
+Capital Theatre,OWE,Shepherd's Bush,,pro
+London County Hall,OWE,Southbank,,pro
+Wilton's Music Hall,OWE,Shadwell,https://www.wiltons.org.uk,pro
+Unicorn Theatre,OWE,Southwark,https://www.unicorntheatre.com,pro
+Polka Theatre,OWE,Wimbledon,https://www.polkatheatre.com,pro
+Battersea Arts Centre,OWE,Battersea,https://bac.org.uk,pro
+Greenwich Theatre,OWE,Greenwich,https://www.greenwichtheatre.org.uk,pro
+Southbank Centre,OWE,South Bank,https://www.southbankcentre.co.uk,pro
+Brick Lane Music Hall,OWE,Silvertown,,pro
+Roundhouse,OWE,Chalk Farm,,pro
+Shoreditch Town Hall,OWE,Shoreditch,,pro
+Hoxton Hall,OWE,Hoxton,https://www.hoxtonhall.co.uk,pro
+Jacksons Lane,FR,Highgate,https://www.jacksonslane.org.uk,pro
+Southwark Playhouse Borough,FR,Borough,https://www.southwarkplayhouse.co.uk,pro
+Southwark Playhouse Elephant,FR,Elephant and Castle,https://www.southwarkplayhouse.co.uk,pro
+King's Head Theatre,FR,Islington,https://kingsheadtheatre.com,pro
+Finborough Theatre,FR,Earl's Court,https://www.finboroughtheatre.co.uk,pro
+Theatre503,FR,Battersea,https://theatre503.com,pro
+New Diorama Theatre,FR,Regent's Park,https://newdiorama.com,pro
+Old Red Lion Theatre,FR,Islington,https://www.oldredliontheatre.co.uk,pro
+The Hope Theatre,FR,Islington,https://www.thehopetheatre.com,pro
+Jermyn Street Theatre,FR,St James's,https://www.jermynstreettheatre.co.uk,pro
+Gate Theatre,FR,Notting Hill,https://www.gatetheatre.co.uk,pro
+Union Theatre,FR,Southwark,https://www.uniontheatre.biz,pro
+Camden People's Theatre,FR,Euston,https://www.cptheatre.co.uk,pro
+Pleasance Theatre,FR,Caledonian Road,https://www.pleasance.co.uk,pro
+Tabard Theatre,FR,Chiswick,https://www.tabardtheatre.co.uk,pro
+The Yard Theatre,FR,Hackney Wick,https://www.theyardtheatre.co.uk,pro
+Brockley Jack Studio Theatre,FR,Brockley,https://www.brockleyjack.co.uk,pro
+Above the Stag Theatre,FR,Vauxhall,https://www.abovethestag.org,pro
+Landor Theatre,FR,Clapham,https://www.landortheatre.co.uk,pro
+Blue Elephant Theatre,FR,Camberwell,https://www.blueelephanttheatre.org.uk,pro
+Theatre Delicatessen,FR,Farringdon,https://www.theatredelicatessen.co.uk,pro
+Underbelly Boulevard Soho,FR,Soho,,pro
+Udderbelly Boulevard Soho,FR,Soho,,pro
+Canal Cafe Theatre,FR,Maida Vale,,pro
+Etcetera Theatre,FR,Camden Town,,pro
+Hen and Chickens Theatre,FR,Highbury,,pro
+Rosemary Branch Theatre,FR,Shoreditch,,pro
+White Bear Theatre,FR,Kennington,,pro
+Drayton Arms Theatre,FR,Kensington,,pro
+Barons Court Theatre,FR,Barons Court,,pro
+Lion and Unicorn Theatre,FR,Kentish Town,,pro
+Pentameters Theatre,FR,Hampstead,,pro
+Upstairs at the Gatehouse,FR,Highgate,,pro
+Theatre N16,FR,Balham,,pro
+The Cockpit,FR,Marylebone,,pro
+Courtyard Theatre,FR,Shoreditch,,pro
+Network Theatre,FR,Waterloo,,pro
+The Space,FR,Millwall,,pro
+Bridewell Theatre,FR,Blackfriars,,pro
+Charles Cryer Theatre,FR,Carshalton,,pro
+Questors Theatre,OWE,Ealing,,amateur
+South London Theatre,FR,South Norwood,,amateur
+Erith Playhouse,FR,Erith,,amateur
+Compass Theatre,FR,Ickenham,,amateur
+The Bob Hope Theatre,FR,Eltham,,amateur
