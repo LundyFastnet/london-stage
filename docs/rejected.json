@@ -1,0 +1,55 @@
+{
+ "generated": "2026-12-01",
+ "note": "Items left off the site as films or non-theatre. If one is wrong, add it to scraper/overrides.csv with action 'show'.",
+ "items": [
+  {
+   "title": "Primetime",
+   "venue": "Kiln Theatre",
+   "kind": "film",
+   "reason": "override",
+   "url": "https://kilntheatre.com/whats-on/primetime/"
+  },
+  {
+   "title": "Primetime",
+   "venue": "Kiln Theatre",
+   "kind": "film",
+   "reason": "override",
+   "url": "https://kilntheatre.com/whats-on/primetime/"
+  },
+  {
+   "title": "Primetime",
+   "venue": "Kiln Theatre",
+   "kind": "film",
+   "reason": "override",
+   "url": "https://kilntheatre.com/whats-on/primetime/"
+  },
+  {
+   "title": "Globe Theatre Guided Tour",
+   "venue": "Shakespeare's Globe",
+   "kind": "other",
+   "reason": "music/exhibition wording",
+   "url": "https://www.shakespearesglobe.com/whats-on/globe-theatre-guided-tour/"
+  },
+  {
+   "title": "Premium Globe Tour",
+   "venue": "Shakespeare's Globe",
+   "kind": "other",
+   "reason": "music/exhibition wording",
+   "url": "https://www.shakespearesglobe.com/whats-on/premium-globe-guided-tour/"
+  },
+  {
+   "title": "Pride Guided Tour",
+   "venue": "Shakespeare's Globe",
+   "kind": "other",
+   "reason": "music/exhibition wording",
+   "url": "https://www.shakespearesglobe.com/whats-on/guided-tour-pride/"
+  },
+  {
+   "title": "Family Concert",
+   "venue": "Battersea Arts Centre",
+   "kind": "other",
+   "reason": "music/exhibition wording",
+   "url": "https://bac.org.uk/whats-on/chromatica-family-concert/"
+  }
+ ]
+}

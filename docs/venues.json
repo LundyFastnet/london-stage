@@ -1,0 +1,887 @@
+{
+ "generated": "2026-12-01",
+ "venues": [
+  {
+   "name": "Adelphi Theatre",
+   "tier": "WE",
+   "area": "Strand",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Aldwych Theatre",
+   "tier": "WE",
+   "area": "Aldwych",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Ambassadors Theatre",
+   "tier": "WE",
+   "area": "West Street",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Apollo Theatre",
+   "tier": "WE",
+   "area": "Shaftesbury Avenue",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Apollo Victoria Theatre",
+   "tier": "WE",
+   "area": "Victoria",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Arts Theatre",
+   "tier": "WE",
+   "area": "Leicester Square",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Cambridge Theatre",
+   "tier": "WE",
+   "area": "Seven Dials",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Criterion Theatre",
+   "tier": "WE",
+   "area": "Piccadilly Circus",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Dominion Theatre",
+   "tier": "WE",
+   "area": "Tottenham Court Road",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Duchess Theatre",
+   "tier": "WE",
+   "area": "Aldwych",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Duke of York's Theatre",
+   "tier": "WE",
+   "area": "St Martin's Lane",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Fortune Theatre",
+   "tier": "WE",
+   "area": "Russell Street",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Garrick Theatre",
+   "tier": "WE",
+   "area": "Charing Cross Road",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Gielgud Theatre",
+   "tier": "WE",
+   "area": "Shaftesbury Avenue",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Gillian Lynne Theatre",
+   "tier": "WE",
+   "area": "Drury Lane",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Harold Pinter Theatre",
+   "tier": "WE",
+   "area": "Panton Street",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Theatre Royal Haymarket",
+   "tier": "WE",
+   "area": "Haymarket",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "His Majesty's Theatre",
+   "tier": "WE",
+   "area": "Haymarket",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "London Palladium",
+   "tier": "WE",
+   "area": "Argyll Street",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Lyceum Theatre",
+   "tier": "WE",
+   "area": "Wellington Street",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Lyric Theatre",
+   "tier": "WE",
+   "area": "Shaftesbury Avenue",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Noel Coward Theatre",
+   "tier": "WE",
+   "area": "St Martin's Lane",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Novello Theatre",
+   "tier": "WE",
+   "area": "Aldwych",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Palace Theatre",
+   "tier": "WE",
+   "area": "Cambridge Circus",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Phoenix Theatre",
+   "tier": "WE",
+   "area": "Charing Cross Road",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Piccadilly Theatre",
+   "tier": "WE",
+   "area": "Denman Street",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Playhouse Theatre",
+   "tier": "WE",
+   "area": "Northumberland Avenue",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Prince Edward Theatre",
+   "tier": "WE",
+   "area": "Old Compton Street",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Prince of Wales Theatre",
+   "tier": "WE",
+   "area": "Coventry Street",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Savoy Theatre",
+   "tier": "WE",
+   "area": "Strand",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Shaftesbury Theatre",
+   "tier": "WE",
+   "area": "Shaftesbury Avenue",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "@sohoplace",
+   "tier": "WE",
+   "area": "Oxford Street",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Sondheim Theatre",
+   "tier": "WE",
+   "area": "Shaftesbury Avenue",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "St Martin's Theatre",
+   "tier": "WE",
+   "area": "West Street",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Theatre Royal Drury Lane",
+   "tier": "WE",
+   "area": "Covent Garden",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Trafalgar Theatre",
+   "tier": "WE",
+   "area": "Whitehall",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Vaudeville Theatre",
+   "tier": "WE",
+   "area": "Strand",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Victoria Palace Theatre",
+   "tier": "WE",
+   "area": "Victoria",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Wyndham's Theatre",
+   "tier": "WE",
+   "area": "Charing Cross Road",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Peacock Theatre",
+   "tier": "WE",
+   "area": "Holborn",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "London Coliseum",
+   "tier": "WE",
+   "area": "St Martin's Lane",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Royal Opera House",
+   "tier": "WE",
+   "area": "Covent Garden",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Kit Kat Club",
+   "tier": "WE",
+   "area": "Trafalgar Square",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Hippodrome Casino",
+   "tier": "WE",
+   "area": "Leicester Square",
+   "url": null,
+   "count": 1
+  },
+  {
+   "name": "The Arts at Marble Arch",
+   "tier": "WE",
+   "area": "Marylebone",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Abba Arena",
+   "tier": "WE",
+   "area": "Stratford",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Almeida Theatre",
+   "tier": "OWE",
+   "area": "Islington",
+   "url": "https://almeida.co.uk",
+   "count": 13
+  },
+  {
+   "name": "Arcola Theatre",
+   "tier": "OWE",
+   "area": "Dalston",
+   "url": "https://www.arcolatheatre.com",
+   "count": 565
+  },
+  {
+   "name": "Bush Theatre",
+   "tier": "OWE",
+   "area": "Shepherd's Bush",
+   "url": "https://www.bushtheatre.co.uk",
+   "count": 2
+  },
+  {
+   "name": "Hampstead Theatre",
+   "tier": "OWE",
+   "area": "Hampstead",
+   "url": "https://www.hampsteadtheatre.com",
+   "count": 8
+  },
+  {
+   "name": "Kiln Theatre",
+   "tier": "OWE",
+   "area": "Kilburn",
+   "url": "https://kilntheatre.com",
+   "count": 5
+  },
+  {
+   "name": "Donmar Warehouse",
+   "tier": "OWE",
+   "area": "Covent Garden",
+   "url": "https://www.donmarwarehouse.com",
+   "count": 0
+  },
+  {
+   "name": "Royal Court Theatre",
+   "tier": "OWE",
+   "area": "Sloane Square",
+   "url": "https://royalcourttheatre.com",
+   "count": 22
+  },
+  {
+   "name": "Young Vic",
+   "tier": "OWE",
+   "area": "Waterloo",
+   "url": "https://www.youngvic.org",
+   "count": 0
+  },
+  {
+   "name": "Old Vic",
+   "tier": "OWE",
+   "area": "Waterloo",
+   "url": "https://www.oldvictheatre.com",
+   "count": 0
+  },
+  {
+   "name": "National Theatre",
+   "tier": "OWE",
+   "area": "South Bank",
+   "url": "https://www.nationaltheatre.org.uk",
+   "count": 0
+  },
+  {
+   "name": "Barbican Theatre",
+   "tier": "OWE",
+   "area": "Barbican",
+   "url": "https://www.barbican.org.uk",
+   "count": 0
+  },
+  {
+   "name": "The Pit",
+   "tier": "OWE",
+   "area": "Barbican",
+   "url": "https://www.barbican.org.uk",
+   "count": 0
+  },
+  {
+   "name": "Shakespeare's Globe",
+   "tier": "OWE",
+   "area": "Bankside",
+   "url": "https://www.shakespearesglobe.com",
+   "count": 22
+  },
+  {
+   "name": "Bridge Theatre",
+   "tier": "OWE",
+   "area": "London Bridge",
+   "url": "https://bridgetheatre.co.uk",
+   "count": 2
+  },
+  {
+   "name": "Park Theatre",
+   "tier": "OWE",
+   "area": "Finsbury Park",
+   "url": "https://www.parktheatre.co.uk",
+   "count": 0
+  },
+  {
+   "name": "Orange Tree Theatre",
+   "tier": "OWE",
+   "area": "Richmond",
+   "url": "https://www.orangetreetheatre.co.uk",
+   "count": 0
+  },
+  {
+   "name": "Lyric Hammersmith",
+   "tier": "OWE",
+   "area": "Hammersmith",
+   "url": "https://lyric.co.uk",
+   "count": 0
+  },
+  {
+   "name": "Menier Chocolate Factory",
+   "tier": "OWE",
+   "area": "Southwark",
+   "url": "https://www.menierchocolatefactory.com",
+   "count": 1
+  },
+  {
+   "name": "Theatre Royal Stratford East",
+   "tier": "OWE",
+   "area": "Stratford",
+   "url": "https://www.stratfordeast.com",
+   "count": 10
+  },
+  {
+   "name": "Hackney Empire",
+   "tier": "OWE",
+   "area": "Hackney",
+   "url": "https://www.hackneyempire.co.uk",
+   "count": 25
+  },
+  {
+   "name": "Riverside Studios",
+   "tier": "OWE",
+   "area": "Hammersmith",
+   "url": "https://www.riversidestudios.co.uk",
+   "count": 0
+  },
+  {
+   "name": "Charing Cross Theatre",
+   "tier": "OWE",
+   "area": "Charing Cross",
+   "url": "https://www.charingcrosstheatre.co.uk",
+   "count": 0
+  },
+  {
+   "name": "Other Palace",
+   "tier": "OWE",
+   "area": "Victoria",
+   "url": "https://www.theotherpalace.co.uk",
+   "count": 0
+  },
+  {
+   "name": "Soho Theatre",
+   "tier": "OWE",
+   "area": "Soho",
+   "url": "https://sohotheatre.com",
+   "count": 21
+  },
+  {
+   "name": "Soho Theatre Walthamstow",
+   "tier": "OWE",
+   "area": "Walthamstow",
+   "url": "https://sohotheatre.com",
+   "count": 0
+  },
+  {
+   "name": "Sadler's Wells",
+   "tier": "OWE",
+   "area": "Islington",
+   "url": "https://www.sadlerswells.com",
+   "count": 19
+  },
+  {
+   "name": "Rose Theatre Kingston",
+   "tier": "OWE",
+   "area": "Kingston",
+   "url": "https://www.rosetheatre.co.uk",
+   "count": 0
+  },
+  {
+   "name": "Troubadour Wembley Park Theatre",
+   "tier": "OWE",
+   "area": "Wembley",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Capital Theatre",
+   "tier": "OWE",
+   "area": "Shepherd's Bush",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "London County Hall",
+   "tier": "OWE",
+   "area": "Southbank",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Wilton's Music Hall",
+   "tier": "OWE",
+   "area": "Shadwell",
+   "url": "https://www.wiltons.org.uk",
+   "count": 0
+  },
+  {
+   "name": "Unicorn Theatre",
+   "tier": "OWE",
+   "area": "Southwark",
+   "url": "https://www.unicorntheatre.com",
+   "count": 0
+  },
+  {
+   "name": "Polka Theatre",
+   "tier": "OWE",
+   "area": "Wimbledon",
+   "url": "https://www.polkatheatre.com",
+   "count": 0
+  },
+  {
+   "name": "Battersea Arts Centre",
+   "tier": "OWE",
+   "area": "Battersea",
+   "url": "https://bac.org.uk",
+   "count": 4
+  },
+  {
+   "name": "Greenwich Theatre",
+   "tier": "OWE",
+   "area": "Greenwich",
+   "url": "https://www.greenwichtheatre.org.uk",
+   "count": 0
+  },
+  {
+   "name": "Southbank Centre",
+   "tier": "OWE",
+   "area": "South Bank",
+   "url": "https://www.southbankcentre.co.uk",
+   "count": 0
+  },
+  {
+   "name": "Brick Lane Music Hall",
+   "tier": "OWE",
+   "area": "Silvertown",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Roundhouse",
+   "tier": "OWE",
+   "area": "Chalk Farm",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Shoreditch Town Hall",
+   "tier": "OWE",
+   "area": "Shoreditch",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Hoxton Hall",
+   "tier": "OWE",
+   "area": "Hoxton",
+   "url": "https://www.hoxtonhall.co.uk",
+   "count": 0
+  },
+  {
+   "name": "Jacksons Lane",
+   "tier": "FR",
+   "area": "Highgate",
+   "url": "https://www.jacksonslane.org.uk",
+   "count": 8
+  },
+  {
+   "name": "Southwark Playhouse Borough",
+   "tier": "FR",
+   "area": "Borough",
+   "url": "https://www.southwarkplayhouse.co.uk",
+   "count": 0
+  },
+  {
+   "name": "Southwark Playhouse Elephant",
+   "tier": "FR",
+   "area": "Elephant and Castle",
+   "url": "https://www.southwarkplayhouse.co.uk",
+   "count": 0
+  },
+  {
+   "name": "King's Head Theatre",
+   "tier": "FR",
+   "area": "Islington",
+   "url": "https://kingsheadtheatre.com",
+   "count": 9
+  },
+  {
+   "name": "Finborough Theatre",
+   "tier": "FR",
+   "area": "Earl's Court",
+   "url": "https://www.finboroughtheatre.co.uk",
+   "count": 0
+  },
+  {
+   "name": "Theatre503",
+   "tier": "FR",
+   "area": "Battersea",
+   "url": "https://theatre503.com",
+   "count": 0
+  },
+  {
+   "name": "New Diorama Theatre",
+   "tier": "FR",
+   "area": "Regent's Park",
+   "url": "https://newdiorama.com",
+   "count": 1
+  },
+  {
+   "name": "Old Red Lion Theatre",
+   "tier": "FR",
+   "area": "Islington",
+   "url": "https://www.oldredliontheatre.co.uk",
+   "count": 0
+  },
+  {
+   "name": "The Hope Theatre",
+   "tier": "FR",
+   "area": "Islington",
+   "url": "https://www.thehopetheatre.com",
+   "count": 0
+  },
+  {
+   "name": "Jermyn Street Theatre",
+   "tier": "FR",
+   "area": "St James's",
+   "url": "https://www.jermynstreettheatre.co.uk",
+   "count": 3
+  },
+  {
+   "name": "Gate Theatre",
+   "tier": "FR",
+   "area": "Notting Hill",
+   "url": "https://www.gatetheatre.co.uk",
+   "count": 0
+  },
+  {
+   "name": "Union Theatre",
+   "tier": "FR",
+   "area": "Southwark",
+   "url": "https://www.uniontheatre.biz",
+   "count": 0
+  },
+  {
+   "name": "Camden People's Theatre",
+   "tier": "FR",
+   "area": "Euston",
+   "url": "https://www.cptheatre.co.uk",
+   "count": 2
+  },
+  {
+   "name": "Pleasance Theatre",
+   "tier": "FR",
+   "area": "Caledonian Road",
+   "url": "https://www.pleasance.co.uk",
+   "count": 20
+  },
+  {
+   "name": "Tabard Theatre",
+   "tier": "FR",
+   "area": "Chiswick",
+   "url": "https://www.tabardtheatre.co.uk",
+   "count": 0
+  },
+  {
+   "name": "The Yard Theatre",
+   "tier": "FR",
+   "area": "Hackney Wick",
+   "url": "https://www.theyardtheatre.co.uk",
+   "count": 3
+  },
+  {
+   "name": "Brockley Jack Studio Theatre",
+   "tier": "FR",
+   "area": "Brockley",
+   "url": "https://www.brockleyjack.co.uk",
+   "count": 0
+  },
+  {
+   "name": "Above the Stag Theatre",
+   "tier": "FR",
+   "area": "Vauxhall",
+   "url": "https://www.abovethestag.org",
+   "count": 0
+  },
+  {
+   "name": "Landor Theatre",
+   "tier": "FR",
+   "area": "Clapham",
+   "url": "https://www.landortheatre.co.uk",
+   "count": 0
+  },
+  {
+   "name": "Blue Elephant Theatre",
+   "tier": "FR",
+   "area": "Camberwell",
+   "url": "https://www.blueelephanttheatre.org.uk",
+   "count": 0
+  },
+  {
+   "name": "Theatre Delicatessen",
+   "tier": "FR",
+   "area": "Farringdon",
+   "url": "https://www.theatredelicatessen.co.uk",
+   "count": 0
+  },
+  {
+   "name": "Underbelly Boulevard Soho",
+   "tier": "FR",
+   "area": "Soho",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Udderbelly Boulevard Soho",
+   "tier": "FR",
+   "area": "Soho",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Canal Cafe Theatre",
+   "tier": "FR",
+   "area": "Maida Vale",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Etcetera Theatre",
+   "tier": "FR",
+   "area": "Camden Town",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Hen and Chickens Theatre",
+   "tier": "FR",
+   "area": "Highbury",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Rosemary Branch Theatre",
+   "tier": "FR",
+   "area": "Shoreditch",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "White Bear Theatre",
+   "tier": "FR",
+   "area": "Kennington",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Drayton Arms Theatre",
+   "tier": "FR",
+   "area": "Kensington",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Barons Court Theatre",
+   "tier": "FR",
+   "area": "Barons Court",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Lion and Unicorn Theatre",
+   "tier": "FR",
+   "area": "Kentish Town",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Pentameters Theatre",
+   "tier": "FR",
+   "area": "Hampstead",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Upstairs at the Gatehouse",
+   "tier": "FR",
+   "area": "Highgate",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Theatre N16",
+   "tier": "FR",
+   "area": "Balham",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "The Cockpit",
+   "tier": "FR",
+   "area": "Marylebone",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Courtyard Theatre",
+   "tier": "FR",
+   "area": "Shoreditch",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Network Theatre",
+   "tier": "FR",
+   "area": "Waterloo",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "The Space",
+   "tier": "FR",
+   "area": "Millwall",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Bridewell Theatre",
+   "tier": "FR",
+   "area": "Blackfriars",
+   "url": null,
+   "count": 0
+  },
+  {
+   "name": "Charles Cryer Theatre",
+   "tier": "FR",
+   "area": "Carshalton",
+   "url": null,
+   "count": 0
+  }
+ ]
+}
