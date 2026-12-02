@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01",
+ "generated": "2026-12-02",
  "venues": [
   {
    "name": "Adelphi Theatre",
@@ -335,7 +335,7 @@
    "tier": "OWE",
    "area": "Dalston",
    "url": "https://www.arcolatheatre.com",
-   "count": 565
+   "count": 564
   },
   {
    "name": "Bush Theatre",
@@ -356,7 +356,7 @@
    "tier": "OWE",
    "area": "Kilburn",
    "url": "https://kilntheatre.com",
-   "count": 5
+   "count": 7
   },
   {
    "name": "Donmar Warehouse",
@@ -447,7 +447,7 @@
    "tier": "OWE",
    "area": "Southwark",
    "url": "https://www.menierchocolatefactory.com",
-   "count": 1
+   "count": 2
   },
   {
    "name": "Theatre Royal Stratford East",
@@ -629,7 +629,7 @@
    "tier": "FR",
    "area": "Islington",
    "url": "https://kingsheadtheatre.com",
-   "count": 9
+   "count": 10
   },
   {
    "name": "Finborough Theatre",
@@ -692,7 +692,7 @@
    "tier": "FR",
    "area": "Euston",
    "url": "https://www.cptheatre.co.uk",
-   "count": 2
+   "count": 3
   },
   {
    "name": "Pleasance Theatre",

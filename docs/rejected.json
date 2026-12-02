@@ -1,28 +1,7 @@
 {
- "generated": "2026-12-01",
+ "generated": "2026-12-02",
  "note": "Items left off the site as films or non-theatre. If one is wrong, add it to scraper/overrides.csv with action 'show'.",
  "items": [
-  {
-   "title": "Primetime",
-   "venue": "Kiln Theatre",
-   "kind": "film",
-   "reason": "override",
-   "url": "https://kilntheatre.com/whats-on/primetime/"
-  },
-  {
-   "title": "Primetime",
-   "venue": "Kiln Theatre",
-   "kind": "film",
-   "reason": "override",
-   "url": "https://kilntheatre.com/whats-on/primetime/"
-  },
-  {
-   "title": "Primetime",
-   "venue": "Kiln Theatre",
-   "kind": "film",
-   "reason": "override",
-   "url": "https://kilntheatre.com/whats-on/primetime/"
-  },
   {
    "title": "Globe Theatre Guided Tour",
    "venue": "Shakespeare's Globe",
