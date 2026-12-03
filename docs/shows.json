@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-02",
- "count": 770,
+ "generated": "2026-12-03",
+ "count": 769,
  "shows": [
   {
    "title": "32 Peak Street",
@@ -909,8 +909,8 @@
    "tier": "FR",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-02",
-   "end": "2027-01-31",
+   "start": "2026-12-03",
+   "end": "2027-02-05",
    "url": "https://www.jacksonslane.org.uk/whats-on/all-performances/",
    "img": "img/c97a8329c4f5.webp",
    "source": "venue",
@@ -1030,7 +1030,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-11-10",
+   "start": "2027-03-22",
    "end": "2027-03-22",
    "url": "https://almeida.co.uk/whats-on/american-psycho-marble-arch/",
    "img": "img/b3b7ba87f83b.webp",
@@ -1104,9 +1104,9 @@
    "kind": "show",
    "type": "Play",
    "start": "2027-01-03",
-   "end": "2027-12-12",
+   "end": "2027-12-17",
    "url": "https://www.sadlerswells.com/whats-on/arturo-brachetti-solo/",
-   "img": "img/934634d14a54.webp",
+   "img": "img/2cc67d1056e6.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -1906,8 +1906,8 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
+   "start": "2026-12-03",
+   "end": "2026-12-03",
    "url": "https://royalcourttheatre.com/whats-on/calendar",
    "img": "img/0105a856dcc0.webp",
    "source": "venue",
@@ -1922,8 +1922,8 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
+   "start": "2026-12-03",
+   "end": "2026-12-03",
    "url": "https://www.hackneyempire.co.uk/whats-on/calendar",
    "img": "img/e211f476cdaa.webp",
    "source": "venue",
@@ -1932,22 +1932,23 @@
    "typical_times": []
   },
   {
-   "title": "Calendar, 2 Dec 2026",
+   "title": "Calendar, 3 Dec 2026",
    "venue": "Theatre Royal Stratford East",
    "area": "Stratford",
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
+   "start": "2026-12-03",
+   "end": "2026-12-03",
    "url": "https://www.stratfordeast.com/whats-on/calendar/",
    "img": "img/cb18bff3ba18.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
    "typical_times": [
-    "10:30",
-    "19:00"
+    "10:00",
+    "14:00",
+    "20:00"
    ]
   },
   {
@@ -1974,9 +1975,9 @@
    "kind": "show",
    "type": "Play",
    "start": "2027-01-03",
-   "end": "2027-12-12",
+   "end": "2027-12-17",
    "url": "https://www.sadlerswells.com/whats-on/chara-kotsali-amusement-phase/",
-   "img": "img/934634d14a54.webp",
+   "img": "img/2cc67d1056e6.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -2113,9 +2114,9 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-01-08",
-   "end": "2027-12-12",
+   "end": "2027-12-17",
    "url": "https://www.sadlerswells.com/whats-on/culture-club-2026/",
-   "img": "img/934634d14a54.webp",
+   "img": "img/2cc67d1056e6.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -2150,9 +2151,9 @@
    "kind": "show",
    "type": "Play",
    "start": "2027-01-03",
-   "end": "2027-12-12",
+   "end": "2027-12-17",
    "url": "https://www.sadlerswells.com/whats-on/pontes-ferreira-repertorio-n3/",
-   "img": "img/934634d14a54.webp",
+   "img": "img/2cc67d1056e6.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -2276,13 +2277,12 @@
    "tier": "FR",
    "kind": "show",
    "type": "Panto",
-   "start": "2026-12-02",
+   "start": "2026-12-05",
    "end": "2027-01-03",
    "url": "https://kingsheadtheatre.com/whats-on/dick-whittington-and-his-cat-x9y6",
    "img": "img/ccdf30ded5a6.webp",
    "source": "venue",
    "perf_dates": [
-    "2026-12-02",
     "2026-12-05",
     "2026-12-06",
     "2026-12-08",
@@ -3948,7 +3948,7 @@
    "start": "2026-01-03",
    "end": "2026-12-17",
    "url": "https://www.sadlerswells.com/whats-on/family-freestyle-sadlers-wells-east-2027/",
-   "img": "img/934634d14a54.webp",
+   "img": "img/2cc67d1056e6.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -4185,9 +4185,9 @@
    "kind": "show",
    "type": "Play",
    "start": "2027-01-03",
-   "end": "2027-12-12",
+   "end": "2027-12-17",
    "url": "https://www.sadlerswells.com/whats-on/gecko-kin/",
-   "img": "img/934634d14a54.webp",
+   "img": "img/2cc67d1056e6.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -4273,9 +4273,9 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-01-03",
-   "end": "2026-12-12",
+   "end": "2026-12-17",
    "url": "https://www.sadlerswells.com/whats-on/graham-technique-class-l-d-smith/",
-   "img": "img/934634d14a54.webp",
+   "img": "img/2cc67d1056e6.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -4403,21 +4403,15 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-02",
+   "start": "2026-12-03",
    "end": "2026-12-03",
    "url": "https://kilntheatre.com/whats-on/i-play-rocky/",
    "img": "img/28401106ad04.webp",
    "source": "venue",
    "perf_dates": [
-    "2026-12-02",
     "2026-12-03"
    ],
    "schedule": {
-    "2": [
-     "10:50",
-     "15:45",
-     "20:35"
-    ],
     "3": [
      "17:45"
     ]
@@ -5390,7 +5384,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-11-19",
-   "end": "2027-01-03",
+   "end": "2027-01-10",
    "url": "https://www.jermynstreettheatre.co.uk/show/its-a-wonderful-life/",
    "img": null,
    "source": "venue",
@@ -5435,24 +5429,6 @@
     "13:00",
     "13:30",
     "18:00"
-   ]
-  },
-  {
-   "title": "Jacksons Jingles",
-   "venue": "Jacksons Lane",
-   "area": "Highgate",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "url": "https://www.jacksonslane.org.uk/events/jacksons-jingles/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "19:00"
    ]
   },
   {
@@ -5518,9 +5494,9 @@
    "kind": "show",
    "type": "Dance",
    "start": "2027-01-03",
-   "end": "2027-12-12",
+   "end": "2027-12-17",
    "url": "https://www.sadlerswells.com/whats-on/joss-arnott-meet-the-hatter/",
-   "img": "img/934634d14a54.webp",
+   "img": "img/2cc67d1056e6.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -5605,9 +5581,9 @@
    "kind": "show",
    "type": "Dance",
    "start": "2026-01-03",
-   "end": "2026-12-12",
+   "end": "2026-12-17",
    "url": "https://www.sadlerswells.com/whats-on/lecole-de-ballet-classique/",
-   "img": "img/934634d14a54.webp",
+   "img": "img/2cc67d1056e6.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -7323,9 +7299,9 @@
    "kind": "show",
    "type": "Dance",
    "start": "2026-01-20",
-   "end": "2027-12-12",
+   "end": "2027-12-17",
    "url": "https://www.sadlerswells.com/whats-on/martha-graham-dance-programme-a/",
-   "img": "img/934634d14a54.webp",
+   "img": "img/2cc67d1056e6.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -7339,9 +7315,9 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-01-09",
-   "end": "2027-12-12",
+   "end": "2027-12-17",
    "url": "https://www.sadlerswells.com/whats-on/matthew-bournes-new-adventures-cinderella/",
-   "img": "img/934634d14a54.webp",
+   "img": "img/2cc67d1056e6.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -7558,13 +7534,12 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-02",
+   "start": "2026-12-03",
    "end": "2027-01-09",
    "url": "https://kilntheatre.com/whats-on/nine-night/",
    "img": "img/51ea262e3781.webp",
    "source": "venue",
    "perf_dates": [
-    "2026-12-02",
     "2026-12-03",
     "2026-12-04",
     "2026-12-05",
@@ -7663,7 +7638,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-02",
+   "start": "2026-12-03",
    "end": "2026-12-05",
    "url": "https://sohotheatre.com/events/nuns/",
    "img": null,
@@ -8798,9 +8773,9 @@
    "kind": "show",
    "type": "Panto",
    "start": "2027-01-03",
-   "end": "2027-12-12",
+   "end": "2027-12-17",
    "url": "https://www.sadlerswells.com/whats-on/pwc-panto-snow-white/",
-   "img": "img/934634d14a54.webp",
+   "img": "img/2cc67d1056e6.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -9844,6 +9819,22 @@
    "typical_times": [
     "19:15"
    ]
+  },
+  {
+   "title": "Self and Other Fictions: An Anthology",
+   "venue": "Camden People's Theatre",
+   "area": "Euston",
+   "tier": "FR",
+   "kind": "show",
+   "type": "Play",
+   "start": "2026-12-08",
+   "end": "2026-12-08",
+   "url": "https://www.cptheatre.co.uk",
+   "img": "img/287a5510f949.webp",
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": []
   },
   {
    "title": "Shadow World",
@@ -11319,9 +11310,9 @@
    "kind": "show",
    "type": "Dance",
    "start": "2026-01-29",
-   "end": "2027-12-12",
+   "end": "2027-12-17",
    "url": "https://www.sadlerswells.com/whats-on/stopgap-dance-company-lived-fiction/",
-   "img": "img/934634d14a54.webp",
+   "img": "img/2cc67d1056e6.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -12277,9 +12268,9 @@
    "kind": "show",
    "type": "Dance",
    "start": "2026-01-03",
-   "end": "2026-12-16",
+   "end": "2026-12-17",
    "url": "https://www.sadlerswells.com/whats-on/the-dance-floor-the-big-festive-boogie/",
-   "img": "img/934634d14a54.webp",
+   "img": "img/2cc67d1056e6.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -13183,7 +13174,7 @@
    "tier": "FR",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-02",
+   "start": "2026-12-03",
    "end": "2026-12-06",
    "url": "https://www.jacksonslane.org.uk/events/the-elf-factory/",
    "img": null,
@@ -14541,7 +14532,7 @@
    "typical_times": []
   },
   {
-   "title": "The Shroud Maker — Fri 29 Jan 2027, 8:15pm",
+   "title": "The Shroud Maker — Fri 29 Jan 2027, 6:45pm",
    "venue": "Arcola Theatre",
    "area": "Dalston",
    "tier": "OWE",
@@ -14557,13 +14548,13 @@
    ],
    "schedule": {
     "4": [
-     "20:15"
+     "18:45"
     ]
    },
    "typical_times": []
   },
   {
-   "title": "The Shroud Maker — Fri 5 Feb 2027, 8:15pm",
+   "title": "The Shroud Maker — Fri 5 Feb 2027, 6:45pm",
    "venue": "Arcola Theatre",
    "area": "Dalston",
    "tier": "OWE",
@@ -14579,13 +14570,13 @@
    ],
    "schedule": {
     "4": [
-     "20:15"
+     "18:45"
     ]
    },
    "typical_times": []
   },
   {
-   "title": "The Shroud Maker — Mon 1 Feb 2027, 8:15pm",
+   "title": "The Shroud Maker — Mon 1 Feb 2027, 6:45pm",
    "venue": "Arcola Theatre",
    "area": "Dalston",
    "tier": "OWE",
@@ -14601,7 +14592,7 @@
    ],
    "schedule": {
     "0": [
-     "20:15"
+     "18:45"
     ]
    },
    "typical_times": []
@@ -14629,7 +14620,7 @@
    "typical_times": []
   },
   {
-   "title": "The Shroud Maker — Mon 25 Jan 2027, 8:15pm",
+   "title": "The Shroud Maker — Mon 25 Jan 2027, 6:45pm",
    "venue": "Arcola Theatre",
    "area": "Dalston",
    "tier": "OWE",
@@ -14645,7 +14636,7 @@
    ],
    "schedule": {
     "0": [
-     "20:15"
+     "18:45"
     ]
    },
    "typical_times": []
@@ -14739,7 +14730,7 @@
    "typical_times": []
   },
   {
-   "title": "The Shroud Maker — Sat 30 Jan 2027, 3:30pm",
+   "title": "The Shroud Maker — Sat 30 Jan 2027, 2:00pm",
    "venue": "Arcola Theatre",
    "area": "Dalston",
    "tier": "OWE",
@@ -14755,13 +14746,13 @@
    ],
    "schedule": {
     "5": [
-     "15:30"
+     "14:00"
     ]
    },
    "typical_times": []
   },
   {
-   "title": "The Shroud Maker — Sat 30 Jan 2027, 8:15pm",
+   "title": "The Shroud Maker — Sat 30 Jan 2027, 6:45pm",
    "venue": "Arcola Theatre",
    "area": "Dalston",
    "tier": "OWE",
@@ -14777,13 +14768,13 @@
    ],
    "schedule": {
     "5": [
-     "20:15"
+     "18:45"
     ]
    },
    "typical_times": []
   },
   {
-   "title": "The Shroud Maker — Sat 6 Feb 2027, 3:30pm",
+   "title": "The Shroud Maker — Sat 6 Feb 2027, 2:00pm",
    "venue": "Arcola Theatre",
    "area": "Dalston",
    "tier": "OWE",
@@ -14799,13 +14790,13 @@
    ],
    "schedule": {
     "5": [
-     "15:30"
+     "14:00"
     ]
    },
    "typical_times": []
   },
   {
-   "title": "The Shroud Maker — Sat 6 Feb 2027, 8:15pm",
+   "title": "The Shroud Maker — Sat 6 Feb 2027, 6:45pm",
    "venue": "Arcola Theatre",
    "area": "Dalston",
    "tier": "OWE",
@@ -14821,7 +14812,7 @@
    ],
    "schedule": {
     "5": [
-     "20:15"
+     "18:45"
     ]
    },
    "typical_times": []
@@ -14871,7 +14862,7 @@
    "typical_times": []
   },
   {
-   "title": "The Shroud Maker — Thu 28 Jan 2027, 8:15pm",
+   "title": "The Shroud Maker — Thu 28 Jan 2027, 6:45pm",
    "venue": "Arcola Theatre",
    "area": "Dalston",
    "tier": "OWE",
@@ -14887,13 +14878,13 @@
    ],
    "schedule": {
     "3": [
-     "20:15"
+     "18:45"
     ]
    },
    "typical_times": []
   },
   {
-   "title": "The Shroud Maker — Thu 4 Feb 2027, 8:15pm",
+   "title": "The Shroud Maker — Thu 4 Feb 2027, 6:45pm",
    "venue": "Arcola Theatre",
    "area": "Dalston",
    "tier": "OWE",
@@ -14909,7 +14900,7 @@
    ],
    "schedule": {
     "3": [
-     "20:15"
+     "18:45"
     ]
    },
    "typical_times": []
@@ -14937,7 +14928,7 @@
    "typical_times": []
   },
   {
-   "title": "The Shroud Maker — Tue 2 Feb 2027, 8:15pm",
+   "title": "The Shroud Maker — Tue 2 Feb 2027, 6:45pm",
    "venue": "Arcola Theatre",
    "area": "Dalston",
    "tier": "OWE",
@@ -14953,13 +14944,13 @@
    ],
    "schedule": {
     "1": [
-     "20:15"
+     "18:45"
     ]
    },
    "typical_times": []
   },
   {
-   "title": "The Shroud Maker — Tue 26 Jan 2027, 8:15pm",
+   "title": "The Shroud Maker — Tue 26 Jan 2027, 6:45pm",
    "venue": "Arcola Theatre",
    "area": "Dalston",
    "tier": "OWE",
@@ -14975,7 +14966,7 @@
    ],
    "schedule": {
     "1": [
-     "20:15"
+     "18:45"
     ]
    },
    "typical_times": []
@@ -15025,7 +15016,7 @@
    "typical_times": []
   },
   {
-   "title": "The Shroud Maker — Wed 27 Jan 2027, 8:15pm",
+   "title": "The Shroud Maker — Wed 27 Jan 2027, 6:45pm",
    "venue": "Arcola Theatre",
    "area": "Dalston",
    "tier": "OWE",
@@ -15041,13 +15032,13 @@
    ],
    "schedule": {
     "2": [
-     "20:15"
+     "18:45"
     ]
    },
    "typical_times": []
   },
   {
-   "title": "The Shroud Maker — Wed 3 Feb 2027, 8:15pm",
+   "title": "The Shroud Maker — Wed 3 Feb 2027, 6:45pm",
    "venue": "Arcola Theatre",
    "area": "Dalston",
    "tier": "OWE",
@@ -15063,7 +15054,7 @@
    ],
    "schedule": {
     "2": [
-     "20:15"
+     "18:45"
     ]
    },
    "typical_times": []
@@ -15076,9 +15067,9 @@
    "kind": "show",
    "type": "Play",
    "start": "2027-01-03",
-   "end": "2027-12-12",
+   "end": "2027-12-17",
    "url": "https://www.sadlerswells.com/whats-on/the-snowman-2026/",
-   "img": "img/934634d14a54.webp",
+   "img": "img/2cc67d1056e6.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -15146,7 +15137,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-02",
+   "start": "2026-12-03",
    "end": "2026-12-19",
    "url": "https://www.arcolatheatre.com/event/the-ugly-one/",
    "img": "img/ccdf3ac1251f.webp",
@@ -15532,28 +15523,6 @@
    "typical_times": []
   },
   {
-   "title": "The Ugly One — Wed 2 Dec 2026, 7:00pm",
-   "venue": "Arcola Theatre",
-   "area": "Dalston",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "url": "https://www.arcolatheatre.com/event/the-ugly-one/",
-   "img": "img/ccdf3ac1251f.webp",
-   "source": "venue",
-   "perf_dates": [
-    "2026-12-02"
-   ],
-   "schedule": {
-    "2": [
-     "19:00"
-    ]
-   },
-   "typical_times": []
-  },
-  {
    "title": "The Ugly One — Wed 9 Dec 2026, 7:00pm",
    "venue": "Arcola Theatre",
    "area": "Dalston",
@@ -15658,6 +15627,26 @@
    "perf_dates": [],
    "schedule": {},
    "typical_times": []
+  },
+  {
+   "title": "There's a Monster in Your (Christmas) Show",
+   "venue": "Jacksons Lane",
+   "area": "Highgate",
+   "tier": "FR",
+   "kind": "show",
+   "type": "Comedy",
+   "start": "2026-12-22",
+   "end": "2026-12-28",
+   "url": "https://www.jacksonslane.org.uk/events/theres-a-monster-in-your-christmas-show/",
+   "img": null,
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "11:00",
+    "12:00",
+    "15:00"
+   ]
   },
   {
    "title": "There’s Something About Adam Black",
@@ -15798,11 +15787,11 @@
    "perf_dates": [],
    "schedule": {},
    "typical_times": [
-    "18:45"
+    "20:15"
    ]
   },
   {
-   "title": "Two Names, That Meet and Part — Fri 29 Jan 2027, 6:30pm",
+   "title": "Two Names, That Meet and Part — Fri 29 Jan 2027, 8:15pm",
    "venue": "Arcola Theatre",
    "area": "Dalston",
    "tier": "OWE",
@@ -15818,13 +15807,13 @@
    ],
    "schedule": {
     "4": [
-     "18:30"
+     "20:15"
     ]
    },
    "typical_times": []
   },
   {
-   "title": "Two Names, That Meet and Part — Fri 5 Feb 2027, 6:30pm",
+   "title": "Two Names, That Meet and Part — Fri 5 Feb 2027, 8:15pm",
    "venue": "Arcola Theatre",
    "area": "Dalston",
    "tier": "OWE",
@@ -15840,13 +15829,13 @@
    ],
    "schedule": {
     "4": [
-     "18:30"
+     "20:15"
     ]
    },
    "typical_times": []
   },
   {
-   "title": "Two Names, That Meet and Part — Mon 1 Feb 2027, 6:45pm",
+   "title": "Two Names, That Meet and Part — Mon 1 Feb 2027, 8:15pm",
    "venue": "Arcola Theatre",
    "area": "Dalston",
    "tier": "OWE",
@@ -15862,13 +15851,13 @@
    ],
    "schedule": {
     "0": [
-     "18:45"
+     "20:15"
     ]
    },
    "typical_times": []
   },
   {
-   "title": "Two Names, That Meet and Part — Sat 30 Jan 2027, 2:00pm",
+   "title": "Two Names, That Meet and Part — Sat 30 Jan 2027, 3:45pm",
    "venue": "Arcola Theatre",
    "area": "Dalston",
    "tier": "OWE",
@@ -15884,13 +15873,13 @@
    ],
    "schedule": {
     "5": [
-     "14:00"
+     "15:45"
     ]
    },
    "typical_times": []
   },
   {
-   "title": "Two Names, That Meet and Part — Sat 30 Jan 2027, 6:30pm",
+   "title": "Two Names, That Meet and Part — Sat 30 Jan 2027, 8:15pm",
    "venue": "Arcola Theatre",
    "area": "Dalston",
    "tier": "OWE",
@@ -15906,13 +15895,13 @@
    ],
    "schedule": {
     "5": [
-     "18:30"
+     "20:15"
     ]
    },
    "typical_times": []
   },
   {
-   "title": "Two Names, That Meet and Part — Sat 6 Feb 2027, 2:00pm",
+   "title": "Two Names, That Meet and Part — Sat 6 Feb 2027, 3:45pm",
    "venue": "Arcola Theatre",
    "area": "Dalston",
    "tier": "OWE",
@@ -15928,13 +15917,13 @@
    ],
    "schedule": {
     "5": [
-     "14:00"
+     "15:45"
     ]
    },
    "typical_times": []
   },
   {
-   "title": "Two Names, That Meet and Part — Sat 6 Feb 2027, 6:30pm",
+   "title": "Two Names, That Meet and Part — Sat 6 Feb 2027, 8:15pm",
    "venue": "Arcola Theatre",
    "area": "Dalston",
    "tier": "OWE",
@@ -15950,13 +15939,13 @@
    ],
    "schedule": {
     "5": [
-     "18:30"
+     "20:15"
     ]
    },
    "typical_times": []
   },
   {
-   "title": "Two Names, That Meet and Part — Thu 28 Jan 2027, 6:45pm",
+   "title": "Two Names, That Meet and Part — Thu 28 Jan 2027, 8:15pm",
    "venue": "Arcola Theatre",
    "area": "Dalston",
    "tier": "OWE",
@@ -15972,13 +15961,13 @@
    ],
    "schedule": {
     "3": [
-     "18:45"
+     "20:15"
     ]
    },
    "typical_times": []
   },
   {
-   "title": "Two Names, That Meet and Part — Thu 4 Feb 2027, 6:45pm",
+   "title": "Two Names, That Meet and Part — Thu 4 Feb 2027, 8:15pm",
    "venue": "Arcola Theatre",
    "area": "Dalston",
    "tier": "OWE",
@@ -15994,13 +15983,13 @@
    ],
    "schedule": {
     "3": [
-     "18:45"
+     "20:15"
     ]
    },
    "typical_times": []
   },
   {
-   "title": "Two Names, That Meet and Part — Tue 2 Feb 2027, 6:45pm",
+   "title": "Two Names, That Meet and Part — Tue 2 Feb 2027, 8:15pm",
    "venue": "Arcola Theatre",
    "area": "Dalston",
    "tier": "OWE",
@@ -16016,13 +16005,13 @@
    ],
    "schedule": {
     "1": [
-     "18:45"
+     "20:15"
     ]
    },
    "typical_times": []
   },
   {
-   "title": "Two Names, That Meet and Part — Wed 27 Jan 2027, 6:45pm",
+   "title": "Two Names, That Meet and Part — Wed 27 Jan 2027, 8:15pm",
    "venue": "Arcola Theatre",
    "area": "Dalston",
    "tier": "OWE",
@@ -16038,13 +16027,13 @@
    ],
    "schedule": {
     "2": [
-     "18:45"
+     "20:15"
     ]
    },
    "typical_times": []
   },
   {
-   "title": "Two Names, That Meet and Part — Wed 3 Feb 2027, 6:45pm",
+   "title": "Two Names, That Meet and Part — Wed 3 Feb 2027, 8:15pm",
    "venue": "Arcola Theatre",
    "area": "Dalston",
    "tier": "OWE",
@@ -16060,7 +16049,7 @@
    ],
    "schedule": {
     "2": [
-     "18:45"
+     "20:15"
     ]
    },
    "typical_times": []
@@ -16102,22 +16091,6 @@
    ]
   },
   {
-   "title": "VV Showdown",
-   "venue": "Camden People's Theatre",
-   "area": "Euston",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "url": "https://www.cptheatre.co.uk",
-   "img": "img/3eaa4053033d.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": []
-  },
-  {
    "title": "Wang Yeu-Kwn / Shimmering Production",
    "venue": "Sadler's Wells",
    "area": "Islington",
@@ -16125,9 +16098,9 @@
    "kind": "show",
    "type": "Play",
    "start": "2027-01-03",
-   "end": "2027-12-12",
+   "end": "2027-12-17",
    "url": "https://www.sadlerswells.com/whats-on/shimmering-production-islands/",
-   "img": "img/934634d14a54.webp",
+   "img": "img/2cc67d1056e6.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -16176,7 +16149,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-02",
+   "start": "2026-12-03",
    "end": "2027-05-08",
    "url": "https://bridgetheatre.co.uk/en-GB/whats-on/musical",
    "img": null,
@@ -16193,9 +16166,9 @@
    "kind": "show",
    "type": "Dance",
    "start": "2026-01-03",
-   "end": "2026-12-12",
+   "end": "2026-12-17",
    "url": "https://www.sadlerswells.com/whats-on/page/2/",
-   "img": "img/934634d14a54.webp",
+   "img": "img/2cc67d1056e6.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -16232,7 +16205,7 @@
    "start": "2026-01-03",
    "end": "2026-12-23",
    "url": "https://www.sadlerswells.com/whats-on/the-dance-floor-winter-adventures/",
-   "img": "img/934634d14a54.webp",
+   "img": "img/2cc67d1056e6.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -16437,9 +16410,9 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-12-06",
-   "end": "2027-12-12",
+   "end": "2027-12-17",
    "url": "https://www.sadlerswells.com/whats-on/ebony-scrooge-zoonation-2026/",
-   "img": "img/934634d14a54.webp",
+   "img": "img/2cc67d1056e6.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
