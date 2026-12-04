@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-03",
- "count": 769,
+ "generated": "2026-12-04",
+ "count": 747,
  "shows": [
   {
    "title": "32 Peak Street",
@@ -718,25 +718,6 @@
    "typical_times": []
   },
   {
-   "title": "A Murder Most Foley",
-   "venue": "Pleasance Theatre",
-   "area": "Caledonian Road",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-03-19",
-   "end": "2026-12-31",
-   "url": "https://www.pleasance.co.uk/event/murder-most-foley",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "14:30",
-    "19:30"
-   ]
-  },
-  {
    "title": "A Talent for Murder + pre-recorded intro",
    "venue": "Kiln Theatre",
    "area": "Kilburn",
@@ -862,25 +843,6 @@
    "typical_times": []
   },
   {
-   "title": "ADEY",
-   "venue": "Pleasance Theatre",
-   "area": "Caledonian Road",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-04",
-   "end": "2026-12-11",
-   "url": "https://www.pleasance.co.uk/event/adey",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "19:15",
-    "20:45"
-   ]
-  },
-  {
    "title": "All About the Money + Q&A",
    "venue": "Kiln Theatre",
    "area": "Kilburn",
@@ -909,7 +871,7 @@
    "tier": "FR",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-03",
+   "start": "2026-12-04",
    "end": "2027-02-05",
    "url": "https://www.jacksonslane.org.uk/whats-on/all-performances/",
    "img": "img/c97a8329c4f5.webp",
@@ -926,7 +888,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-01-30",
-   "end": "2026-12-23",
+   "end": "2027-12-06",
    "url": "https://almeida.co.uk/whats-on/theatre-tour-2/",
    "img": "img/e6ab9ce3f0d6.webp",
    "source": "venue",
@@ -938,24 +900,6 @@
    ]
   },
   {
-   "title": "Almeida For Free: Desire Under the Elms",
-   "venue": "Almeida Theatre",
-   "area": "Islington",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-03",
-   "end": "2026-12-03",
-   "url": "https://almeida.co.uk/whats-on/almeida-for-free-desire-under-the-elms/",
-   "img": "img/8d75d9031dbd.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "19:30"
-   ]
-  },
-  {
    "title": "Almeida Out There: Dinner in Leith",
    "venue": "Almeida Theatre",
    "area": "Islington",
@@ -963,7 +907,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-11-10",
-   "end": "2026-12-23",
+   "end": "2027-12-06",
    "url": "https://almeida.co.uk/whats-on/almeida-out-there-dinner-in-leith/",
    "img": "img/34235aae2d62.webp",
    "source": "venue",
@@ -1030,7 +974,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2027-03-22",
+   "start": "2026-11-10",
    "end": "2027-03-22",
    "url": "https://almeida.co.uk/whats-on/american-psycho-marble-arch/",
    "img": "img/b3b7ba87f83b.webp",
@@ -1078,25 +1022,6 @@
    ]
   },
   {
-   "title": "Archives of a Crescent",
-   "venue": "Pleasance Theatre",
-   "area": "Caledonian Road",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-17",
-   "end": "2026-12-19",
-   "url": "https://www.pleasance.co.uk/event/archives-crescent",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "15:00",
-    "19:15"
-   ]
-  },
-  {
    "title": "Arturo Brachetti",
    "venue": "Sadler's Wells",
    "area": "Islington",
@@ -1104,7 +1029,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2027-01-03",
-   "end": "2027-12-17",
+   "end": "2027-12-12",
    "url": "https://www.sadlerswells.com/whats-on/arturo-brachetti-solo/",
    "img": "img/2cc67d1056e6.webp",
    "source": "venue",
@@ -1165,24 +1090,6 @@
    "perf_dates": [],
    "schedule": {},
    "typical_times": []
-  },
-  {
-   "title": "Bad Boy Disco",
-   "venue": "Pleasance Theatre",
-   "area": "Caledonian Road",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-04-09",
-   "end": "2026-12-31",
-   "url": "https://www.pleasance.co.uk/event/bad-boy-disco",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "21:00"
-   ]
   },
   {
    "title": "Ballet Black: Unbound",
@@ -1882,32 +1789,14 @@
    ]
   },
   {
-   "title": "BRICKS",
-   "venue": "Pleasance Theatre",
-   "area": "Caledonian Road",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-03-30",
-   "end": "2026-12-31",
-   "url": "https://www.pleasance.co.uk/event/bricks",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "19:15"
-   ]
-  },
-  {
    "title": "Calendar",
    "venue": "Royal Court Theatre",
    "area": "Sloane Square",
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-03",
-   "end": "2026-12-03",
+   "start": "2026-12-04",
+   "end": "2026-12-04",
    "url": "https://royalcourttheatre.com/whats-on/calendar",
    "img": "img/0105a856dcc0.webp",
    "source": "venue",
@@ -1922,8 +1811,8 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-03",
-   "end": "2026-12-03",
+   "start": "2026-12-04",
+   "end": "2026-12-04",
    "url": "https://www.hackneyempire.co.uk/whats-on/calendar",
    "img": "img/e211f476cdaa.webp",
    "source": "venue",
@@ -1932,23 +1821,22 @@
    "typical_times": []
   },
   {
-   "title": "Calendar, 3 Dec 2026",
+   "title": "Calendar, 4 Dec 2026",
    "venue": "Theatre Royal Stratford East",
    "area": "Stratford",
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-03",
-   "end": "2026-12-03",
+   "start": "2026-12-04",
+   "end": "2026-12-04",
    "url": "https://www.stratfordeast.com/whats-on/calendar/",
    "img": "img/cb18bff3ba18.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
    "typical_times": [
-    "10:00",
-    "14:00",
-    "20:00"
+    "18:30",
+    "21:00"
    ]
   },
   {
@@ -1975,7 +1863,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2027-01-03",
-   "end": "2027-12-17",
+   "end": "2027-12-12",
    "url": "https://www.sadlerswells.com/whats-on/chara-kotsali-amusement-phase/",
    "img": "img/2cc67d1056e6.webp",
    "source": "venue",
@@ -1998,6 +1886,24 @@
    "perf_dates": [],
    "schedule": {},
    "typical_times": []
+  },
+  {
+   "title": "Christmas Cracker",
+   "venue": "Soho Theatre",
+   "area": "Soho",
+   "tier": "OWE",
+   "kind": "show",
+   "type": "Play",
+   "start": "2026-12-07",
+   "end": "2026-12-07",
+   "url": "https://sohotheatre.com/events/christmas-cracker-london-gay-mens-chorus/",
+   "img": null,
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "19:30"
+   ]
   },
   {
    "title": "Classes & Courses",
@@ -2114,7 +2020,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-01-08",
-   "end": "2027-12-17",
+   "end": "2027-12-12",
    "url": "https://www.sadlerswells.com/whats-on/culture-club-2026/",
    "img": "img/2cc67d1056e6.webp",
    "source": "venue",
@@ -2151,7 +2057,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2027-01-03",
-   "end": "2027-12-17",
+   "end": "2027-12-12",
    "url": "https://www.sadlerswells.com/whats-on/pontes-ferreira-repertorio-n3/",
    "img": "img/2cc67d1056e6.webp",
    "source": "venue",
@@ -2346,13 +2252,12 @@
    "tier": "FR",
    "kind": "show",
    "type": "Panto",
-   "start": "2026-12-03",
+   "start": "2026-12-04",
    "end": "2027-01-02",
    "url": "https://kingsheadtheatre.com/whats-on/dick-whittington-adults-only-5tkn",
    "img": "img/e76b2079b528.webp",
    "source": "venue",
    "perf_dates": [
-    "2026-12-03",
     "2026-12-04",
     "2026-12-05",
     "2026-12-10",
@@ -4043,95 +3948,6 @@
    ]
   },
   {
-   "title": "Figs in Wigs: Little Wimmin",
-   "venue": "Soho Theatre",
-   "area": "Soho",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-03",
-   "end": "2026-12-03",
-   "url": "https://sohotheatre.com/events/figs-in-wigs-little-wimmin/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": []
-  },
-  {
-   "title": "For Dolores — Written by Eva O’Connor",
-   "venue": "King's Head Theatre",
-   "area": "Islington",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-03-31",
-   "end": "2027-04-17",
-   "url": "https://kingsheadtheatre.com/whats-on/for-dolores-n1vf",
-   "img": "img/979f80636796.webp",
-   "source": "venue",
-   "perf_dates": [
-    "2027-03-31",
-    "2027-04-01",
-    "2027-04-02",
-    "2027-04-03",
-    "2027-04-05",
-    "2027-04-06",
-    "2027-04-07",
-    "2027-04-08",
-    "2027-04-09",
-    "2027-04-10",
-    "2027-04-12",
-    "2027-04-13",
-    "2027-04-14",
-    "2027-04-15",
-    "2027-04-16",
-    "2027-04-17"
-   ],
-   "schedule": {
-    "0": [
-     "19:00"
-    ],
-    "1": [
-     "19:00"
-    ],
-    "2": [
-     "15:00",
-     "19:00"
-    ],
-    "3": [
-     "19:00"
-    ],
-    "4": [
-     "19:00"
-    ],
-    "5": [
-     "14:00",
-     "18:00"
-    ]
-   },
-   "typical_times": []
-  },
-  {
-   "title": "Four Losers at the End of the World (and Betty)",
-   "venue": "Pleasance Theatre",
-   "area": "Caledonian Road",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-02",
-   "end": "2026-12-11",
-   "url": "https://www.pleasance.co.uk/event/four-losers-end-world-and-betty",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "19:15",
-    "20:45"
-   ]
-  },
-  {
    "title": "Fourteen Again",
    "venue": "Menier Chocolate Factory",
    "area": "Southwark",
@@ -4185,7 +4001,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2027-01-03",
-   "end": "2027-12-17",
+   "end": "2027-12-12",
    "url": "https://www.sadlerswells.com/whats-on/gecko-kin/",
    "img": "img/2cc67d1056e6.webp",
    "source": "venue",
@@ -4273,7 +4089,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-01-03",
-   "end": "2026-12-17",
+   "end": "2026-12-12",
    "url": "https://www.sadlerswells.com/whats-on/graham-technique-class-l-d-smith/",
    "img": "img/2cc67d1056e6.webp",
    "source": "venue",
@@ -4333,25 +4149,6 @@
    "typical_times": []
   },
   {
-   "title": "How to Exorcise a Demon Twink",
-   "venue": "Pleasance Theatre",
-   "area": "Caledonian Road",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-03",
-   "end": "2026-12-10",
-   "url": "https://www.pleasance.co.uk/event/how-exorcise-demon-twink",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "19:15",
-    "20:45"
-   ]
-  },
-  {
    "title": "how to live a jellicle life: life lessons from the 2019 hit movie musical ‘cats’ — Written by Linus Karp",
    "venue": "King's Head Theatre",
    "area": "Islington",
@@ -4376,65 +4173,6 @@
     ]
    },
    "typical_times": []
-  },
-  {
-   "title": "I F***in' Love Football, Me",
-   "venue": "Pleasance Theatre",
-   "area": "Caledonian Road",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-02",
-   "end": "2026-12-10",
-   "url": "https://www.pleasance.co.uk/event/i-fin-love-football-me",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "19:15",
-    "20:45"
-   ]
-  },
-  {
-   "title": "I Play Rocky",
-   "venue": "Kiln Theatre",
-   "area": "Kilburn",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-03",
-   "end": "2026-12-03",
-   "url": "https://kilntheatre.com/whats-on/i-play-rocky/",
-   "img": "img/28401106ad04.webp",
-   "source": "venue",
-   "perf_dates": [
-    "2026-12-03"
-   ],
-   "schedule": {
-    "3": [
-     "17:45"
-    ]
-   },
-   "typical_times": []
-  },
-  {
-   "title": "I Was A Teenage Bisexual",
-   "venue": "Pleasance Theatre",
-   "area": "Caledonian Road",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-06-01",
-   "end": "2026-12-31",
-   "url": "https://www.pleasance.co.uk/event/i-was-teenage-bisexual",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "19:15"
-   ]
   },
   {
    "title": "Incident at Vichy",
@@ -5356,27 +5094,6 @@
    ]
   },
   {
-   "title": "It's Behind Who!",
-   "venue": "Pleasance Theatre",
-   "area": "Caledonian Road",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-09",
-   "end": "2026-12-19",
-   "url": "https://www.pleasance.co.uk/event/its-behind-who",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "14:00",
-    "18:00",
-    "19:00",
-    "21:00"
-   ]
-  },
-  {
    "title": "It’s A Wonderful Life!",
    "venue": "Jermyn Street Theatre",
    "area": "St James's",
@@ -5494,7 +5211,7 @@
    "kind": "show",
    "type": "Dance",
    "start": "2027-01-03",
-   "end": "2027-12-17",
+   "end": "2027-12-12",
    "url": "https://www.sadlerswells.com/whats-on/joss-arnott-meet-the-hatter/",
    "img": "img/2cc67d1056e6.webp",
    "source": "venue",
@@ -5540,24 +5257,6 @@
    ]
   },
   {
-   "title": "Just to Say!",
-   "venue": "Pleasance Theatre",
-   "area": "Caledonian Road",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-04-07",
-   "end": "2026-12-31",
-   "url": "https://www.pleasance.co.uk/event/just-say",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "19:15"
-   ]
-  },
-  {
    "title": "King John",
    "venue": "Shakespeare's Globe",
    "area": "Bankside",
@@ -5581,7 +5280,7 @@
    "kind": "show",
    "type": "Dance",
    "start": "2026-01-03",
-   "end": "2026-12-17",
+   "end": "2026-12-12",
    "url": "https://www.sadlerswells.com/whats-on/lecole-de-ballet-classique/",
    "img": "img/2cc67d1056e6.webp",
    "source": "venue",
@@ -5589,25 +5288,6 @@
    "schedule": {},
    "typical_times": [
     "18:00"
-   ]
-  },
-  {
-   "title": "Lash: A Pulsating New Play About Going Out Out!",
-   "venue": "Pleasance Theatre",
-   "area": "Caledonian Road",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-05-19",
-   "end": "2026-12-31",
-   "url": "https://www.pleasance.co.uk/event/lash-pulsating-new-play-about-going-out-out",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "17:00",
-    "20:30"
    ]
   },
   {
@@ -7299,7 +6979,7 @@
    "kind": "show",
    "type": "Dance",
    "start": "2026-01-20",
-   "end": "2027-12-17",
+   "end": "2027-12-12",
    "url": "https://www.sadlerswells.com/whats-on/martha-graham-dance-programme-a/",
    "img": "img/2cc67d1056e6.webp",
    "source": "venue",
@@ -7315,7 +6995,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-01-09",
-   "end": "2027-12-17",
+   "end": "2027-12-12",
    "url": "https://www.sadlerswells.com/whats-on/matthew-bournes-new-adventures-cinderella/",
    "img": "img/2cc67d1056e6.webp",
    "source": "venue",
@@ -7342,35 +7022,13 @@
    "typical_times": []
   },
   {
-   "title": "Mehfil Masti",
-   "venue": "Theatre Royal Stratford East",
-   "area": "Stratford",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-03",
-   "end": "2026-12-03",
-   "url": "https://www.stratfordeast.com/whats-on/mehfil-masti/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [
-    "2026-12-03"
-   ],
-   "schedule": {
-    "3": [
-     "20:00"
-    ]
-   },
-   "typical_times": []
-  },
-  {
    "title": "Monument",
    "venue": "Royal Court Theatre",
    "area": "Sloane Square",
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-03",
+   "start": "2026-12-04",
    "end": "2027-01-23",
    "url": "https://royalcourttheatre.com/events/monument",
    "img": "img/4ee7c08c55d1.webp",
@@ -7463,7 +7121,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-11-10",
-   "end": "2026-12-23",
+   "end": "2027-12-06",
    "url": "https://almeida.co.uk/whats-on/musculus/",
    "img": "img/b39f0b64672c.webp",
    "source": "venue",
@@ -7534,13 +7192,12 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-03",
+   "start": "2026-12-04",
    "end": "2027-01-09",
    "url": "https://kilntheatre.com/whats-on/nine-night/",
    "img": "img/51ea262e3781.webp",
    "source": "venue",
    "perf_dates": [
-    "2026-12-03",
     "2026-12-04",
     "2026-12-05",
     "2026-12-07",
@@ -7596,24 +7253,6 @@
    "typical_times": []
   },
   {
-   "title": "No Place Like Scone",
-   "venue": "Pleasance Theatre",
-   "area": "Caledonian Road",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-02-05",
-   "end": "2026-12-31",
-   "url": "https://www.pleasance.co.uk/event/no-place-scone",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "19:00"
-   ]
-  },
-  {
    "title": "Noises Off",
    "venue": "Theatre Royal Stratford East",
    "area": "Stratford",
@@ -7638,7 +7277,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-03",
+   "start": "2026-12-04",
    "end": "2026-12-05",
    "url": "https://sohotheatre.com/events/nuns/",
    "img": null,
@@ -7700,42 +7339,6 @@
    "typical_times": []
   },
   {
-   "title": "Operotica's 12 Gays of Christmas",
-   "venue": "Pleasance Theatre",
-   "area": "Caledonian Road",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "url": "https://www.pleasance.co.uk/event/operoticas-12-gays-christmas",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "21:00"
-   ]
-  },
-  {
-   "title": "Operotica: Lovers In Every Lifetime",
-   "venue": "Pleasance Theatre",
-   "area": "Caledonian Road",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-05-14",
-   "end": "2026-12-31",
-   "url": "https://www.pleasance.co.uk/event/operotica-lovers-every-lifetime",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "19:00"
-   ]
-  },
-  {
    "title": "Orlando: A Pornobiography",
    "venue": "New Diorama Theatre",
    "area": "Regent's Park",
@@ -7752,24 +7355,6 @@
    "typical_times": [
     "15:00",
     "19:30"
-   ]
-  },
-  {
-   "title": "OUR GAY MARIA",
-   "venue": "Pleasance Theatre",
-   "area": "Caledonian Road",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-16",
-   "end": "2026-12-18",
-   "url": "https://www.pleasance.co.uk/event/our-gay-maria-odyssey-ii-get-back-here-girl-its-christmas",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "21:00"
    ]
   },
   {
@@ -7935,7 +7520,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Musical",
-   "start": "2026-12-02",
+   "start": "2026-12-03",
    "end": "2027-05-08",
    "url": "https://bridgetheatre.co.uk/en-GB/event/musical/pride-tickets",
    "img": "img/b3b9eaacc4cc.webp",
@@ -8773,7 +8358,7 @@
    "kind": "show",
    "type": "Panto",
    "start": "2027-01-03",
-   "end": "2027-12-17",
+   "end": "2027-12-12",
    "url": "https://www.sadlerswells.com/whats-on/pwc-panto-snow-white/",
    "img": "img/2cc67d1056e6.webp",
    "source": "venue",
@@ -9734,24 +9319,6 @@
    ]
   },
   {
-   "title": "Rochester Knockers",
-   "venue": "Pleasance Theatre",
-   "area": "Caledonian Road",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-02-03",
-   "end": "2026-12-31",
-   "url": "https://www.pleasance.co.uk/event/rochester-knockers",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "19:00"
-   ]
-  },
-  {
    "title": "Romeo and Juliet: GCSE Revision Boost",
    "venue": "Shakespeare's Globe",
    "area": "Bankside",
@@ -9803,22 +9370,77 @@
    ]
   },
   {
-   "title": "Sea Sides",
-   "venue": "Pleasance Theatre",
-   "area": "Caledonian Road",
+   "title": "Saving Alan Turing — Written by Robert Khan and Tom Salinsky",
+   "venue": "King's Head Theatre",
+   "area": "Islington",
    "tier": "FR",
    "kind": "show",
    "type": "Play",
-   "start": "2026-05-05",
-   "end": "2026-12-31",
-   "url": "https://www.pleasance.co.uk/event/sea-sides",
-   "img": null,
+   "start": "2027-04-22",
+   "end": "2027-05-30",
+   "url": "https://kingsheadtheatre.com/whats-on/saving-alan-turing-n1xf",
+   "img": "img/7420c32d1cba.webp",
    "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "19:15"
-   ]
+   "perf_dates": [
+    "2027-04-22",
+    "2027-04-23",
+    "2027-04-24",
+    "2027-04-25",
+    "2027-04-27",
+    "2027-04-28",
+    "2027-04-29",
+    "2027-04-30",
+    "2027-05-01",
+    "2027-05-02",
+    "2027-05-04",
+    "2027-05-05",
+    "2027-05-06",
+    "2027-05-07",
+    "2027-05-08",
+    "2027-05-09",
+    "2027-05-11",
+    "2027-05-12",
+    "2027-05-13",
+    "2027-05-14",
+    "2027-05-15",
+    "2027-05-16",
+    "2027-05-18",
+    "2027-05-19",
+    "2027-05-20",
+    "2027-05-21",
+    "2027-05-22",
+    "2027-05-23",
+    "2027-05-25",
+    "2027-05-26",
+    "2027-05-27",
+    "2027-05-28",
+    "2027-05-29",
+    "2027-05-30"
+   ],
+   "schedule": {
+    "1": [
+     "19:00"
+    ],
+    "2": [
+     "15:00",
+     "19:00"
+    ],
+    "3": [
+     "19:00"
+    ],
+    "4": [
+     "19:00"
+    ],
+    "5": [
+     "14:00",
+     "18:00"
+    ],
+    "6": [
+     "14:00",
+     "18:00"
+    ]
+   },
+   "typical_times": []
   },
   {
    "title": "Self and Other Fictions: An Anthology",
@@ -11310,7 +10932,7 @@
    "kind": "show",
    "type": "Dance",
    "start": "2026-01-29",
-   "end": "2027-12-17",
+   "end": "2027-12-12",
    "url": "https://www.sadlerswells.com/whats-on/stopgap-dance-company-lived-fiction/",
    "img": "img/2cc67d1056e6.webp",
    "source": "venue",
@@ -12268,7 +11890,7 @@
    "kind": "show",
    "type": "Dance",
    "start": "2026-01-03",
-   "end": "2026-12-17",
+   "end": "2026-12-16",
    "url": "https://www.sadlerswells.com/whats-on/the-dance-floor-the-big-festive-boogie/",
    "img": "img/2cc67d1056e6.webp",
    "source": "venue",
@@ -13174,7 +12796,7 @@
    "tier": "FR",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-03",
+   "start": "2026-12-04",
    "end": "2026-12-06",
    "url": "https://www.jacksonslane.org.uk/events/the-elf-factory/",
    "img": null,
@@ -13196,7 +12818,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-11-10",
-   "end": "2026-12-23",
+   "end": "2027-12-06",
    "url": "https://almeida.co.uk/whats-on/the-entertainer/",
    "img": "img/4ff17c892b11.webp",
    "source": "venue",
@@ -13232,7 +12854,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-11-10",
-   "end": "2026-12-23",
+   "end": "2027-12-06",
    "url": "https://almeida.co.uk/whats-on/the-island/",
    "img": "img/af7dd9adc7bd.webp",
    "source": "venue",
@@ -13573,7 +13195,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-11-10",
-   "end": "2026-12-23",
+   "end": "2027-12-06",
    "url": "https://almeida.co.uk/whats-on/the-right-woman/",
    "img": "img/8d60b3701f9e.webp",
    "source": "venue",
@@ -15067,7 +14689,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2027-01-03",
-   "end": "2027-12-17",
+   "end": "2027-12-12",
    "url": "https://www.sadlerswells.com/whats-on/the-snowman-2026/",
    "img": "img/2cc67d1056e6.webp",
    "source": "venue",
@@ -15137,7 +14759,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-03",
+   "start": "2026-12-04",
    "end": "2026-12-19",
    "url": "https://www.arcolatheatre.com/event/the-ugly-one/",
    "img": "img/ccdf3ac1251f.webp",
@@ -15145,7 +14767,7 @@
    "perf_dates": [],
    "schedule": {},
    "typical_times": [
-    "19:00"
+    "18:30"
    ]
   },
   {
@@ -15435,28 +15057,6 @@
    "typical_times": []
   },
   {
-   "title": "The Ugly One — Thu 3 Dec 2026, 7:00pm",
-   "venue": "Arcola Theatre",
-   "area": "Dalston",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-03",
-   "end": "2026-12-03",
-   "url": "https://www.arcolatheatre.com/event/the-ugly-one/",
-   "img": "img/ccdf3ac1251f.webp",
-   "source": "venue",
-   "perf_dates": [
-    "2026-12-03"
-   ],
-   "schedule": {
-    "3": [
-     "19:00"
-    ]
-   },
-   "typical_times": []
-  },
-  {
    "title": "The Ugly One — Tue 15 Dec 2026, 7:00pm",
    "venue": "Arcola Theatre",
    "area": "Dalston",
@@ -15570,7 +15170,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-11-10",
-   "end": "2026-12-23",
+   "end": "2027-12-06",
    "url": "https://almeida.co.uk/whats-on/the-winslow-boy/",
    "img": "img/3b26b6a66892.webp",
    "source": "venue",
@@ -16098,7 +15698,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2027-01-03",
-   "end": "2027-12-17",
+   "end": "2027-12-12",
    "url": "https://www.sadlerswells.com/whats-on/shimmering-production-islands/",
    "img": "img/2cc67d1056e6.webp",
    "source": "venue",
@@ -16149,7 +15749,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-03",
+   "start": "2026-12-04",
    "end": "2027-05-08",
    "url": "https://bridgetheatre.co.uk/en-GB/whats-on/musical",
    "img": null,
@@ -16166,7 +15766,7 @@
    "kind": "show",
    "type": "Dance",
    "start": "2026-01-03",
-   "end": "2026-12-17",
+   "end": "2026-12-12",
    "url": "https://www.sadlerswells.com/whats-on/page/2/",
    "img": "img/2cc67d1056e6.webp",
    "source": "venue",
@@ -16183,16 +15783,15 @@
    "type": "Play",
    "start": "2026-01-26",
    "end": "2026-12-19",
-   "url": "https://www.pleasance.co.uk/events/location/London",
+   "url": "https://www.pleasance.co.uk/events/type/Work%20in%20Progress",
    "img": null,
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
    "typical_times": [
-    "14:00",
-    "15:00",
-    "19:00",
-    "19:15"
+    "19:30",
+    "19:40",
+    "21:00"
    ]
   },
   {
@@ -16410,7 +16009,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-12-06",
-   "end": "2027-12-17",
+   "end": "2027-12-12",
    "url": "https://www.sadlerswells.com/whats-on/ebony-scrooge-zoonation-2026/",
    "img": "img/2cc67d1056e6.webp",
    "source": "venue",

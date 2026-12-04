@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03",
+ "generated": "2026-12-04",
  "venues": [
   {
    "name": "Adelphi Theatre",
@@ -328,14 +328,14 @@
    "tier": "OWE",
    "area": "Islington",
    "url": "https://almeida.co.uk",
-   "count": 13
+   "count": 12
   },
   {
    "name": "Arcola Theatre",
    "tier": "OWE",
    "area": "Dalston",
    "url": "https://www.arcolatheatre.com",
-   "count": 563
+   "count": 562
   },
   {
    "name": "Bush Theatre",
@@ -356,7 +356,7 @@
    "tier": "OWE",
    "area": "Kilburn",
    "url": "https://kilntheatre.com",
-   "count": 7
+   "count": 6
   },
   {
    "name": "Donmar Warehouse",
@@ -454,7 +454,7 @@
    "tier": "OWE",
    "area": "Stratford",
    "url": "https://www.stratfordeast.com",
-   "count": 10
+   "count": 9
   },
   {
    "name": "Hackney Empire",
@@ -699,7 +699,7 @@
    "tier": "FR",
    "area": "Caledonian Road",
    "url": "https://www.pleasance.co.uk",
-   "count": 20
+   "count": 2
   },
   {
    "name": "Tabard Theatre",
