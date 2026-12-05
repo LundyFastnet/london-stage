@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-04",
- "count": 747,
+ "generated": "2026-12-05",
+ "count": 745,
  "shows": [
   {
    "title": "32 Peak Street",
@@ -724,13 +724,12 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-04",
+   "start": "2026-12-05",
    "end": "2026-12-10",
    "url": "https://kilntheatre.com/whats-on/a-talent-for-murder/",
    "img": "img/703b41e64298.webp",
    "source": "venue",
    "perf_dates": [
-    "2026-12-04",
     "2026-12-05",
     "2026-12-09",
     "2026-12-10"
@@ -741,9 +740,6 @@
      "17:00"
     ],
     "3": [
-     "20:30"
-    ],
-    "4": [
      "20:30"
     ],
     "5": [
@@ -871,7 +867,7 @@
    "tier": "FR",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-04",
+   "start": "2026-12-05",
    "end": "2027-02-05",
    "url": "https://www.jacksonslane.org.uk/whats-on/all-performances/",
    "img": "img/c97a8329c4f5.webp",
@@ -1771,32 +1767,14 @@
    "typical_times": []
   },
   {
-   "title": "Book Club",
-   "venue": "Royal Court Theatre",
-   "area": "Sloane Square",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "url": "https://royalcourttheatre.com/events/book-club",
-   "img": "img/32768f1edfb6.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "15:00"
-   ]
-  },
-  {
    "title": "Calendar",
    "venue": "Royal Court Theatre",
    "area": "Sloane Square",
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
+   "start": "2026-12-05",
+   "end": "2026-12-05",
    "url": "https://royalcourttheatre.com/whats-on/calendar",
    "img": "img/0105a856dcc0.webp",
    "source": "venue",
@@ -1811,8 +1789,8 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
+   "start": "2026-12-05",
+   "end": "2026-12-05",
    "url": "https://www.hackneyempire.co.uk/whats-on/calendar",
    "img": "img/e211f476cdaa.webp",
    "source": "venue",
@@ -1821,39 +1799,24 @@
    "typical_times": []
   },
   {
-   "title": "Calendar, 4 Dec 2026",
+   "title": "Calendar, 5 Dec 2026",
    "venue": "Theatre Royal Stratford East",
    "area": "Stratford",
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
+   "start": "2026-12-05",
+   "end": "2026-12-05",
    "url": "https://www.stratfordeast.com/whats-on/calendar/",
    "img": "img/cb18bff3ba18.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
    "typical_times": [
-    "18:30",
+    "12:00",
+    "17:00",
     "21:00"
    ]
-  },
-  {
-   "title": "Camden Meeple's Theatre: Board Game Day",
-   "venue": "Camden People's Theatre",
-   "area": "Euston",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "url": "https://www.cptheatre.co.uk",
-   "img": "img/136930d793e2.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": []
   },
   {
    "title": "Chara Kotsali",
@@ -2032,6 +1995,78 @@
     "14:00",
     "15:00"
    ]
+  },
+  {
+   "title": "DAMAGE CONTROL",
+   "venue": "Kiln Theatre",
+   "area": "Kilburn",
+   "tier": "OWE",
+   "kind": "show",
+   "type": "Play",
+   "start": "2027-05-05",
+   "end": "2027-06-12",
+   "url": "https://kilntheatre.com/whats-on/damage-control/",
+   "img": "img/51ea262e3781.webp",
+   "source": "venue",
+   "perf_dates": [
+    "2027-05-05",
+    "2027-05-06",
+    "2027-05-07",
+    "2027-05-08",
+    "2027-05-10",
+    "2027-05-11",
+    "2027-05-12",
+    "2027-05-13",
+    "2027-05-14",
+    "2027-05-15",
+    "2027-05-17",
+    "2027-05-18",
+    "2027-05-19",
+    "2027-05-20",
+    "2027-05-21",
+    "2027-05-22",
+    "2027-05-24",
+    "2027-05-25",
+    "2027-05-26",
+    "2027-05-27",
+    "2027-05-28",
+    "2027-05-29",
+    "2027-06-01",
+    "2027-06-02",
+    "2027-06-03",
+    "2027-06-04",
+    "2027-06-05",
+    "2027-06-07",
+    "2027-06-08",
+    "2027-06-09",
+    "2027-06-10",
+    "2027-06-11",
+    "2027-06-12"
+   ],
+   "schedule": {
+    "0": [
+     "19:30"
+    ],
+    "1": [
+     "19:30"
+    ],
+    "2": [
+     "14:30",
+     "19:00",
+     "19:30"
+    ],
+    "3": [
+     "19:30"
+    ],
+    "4": [
+     "19:30"
+    ],
+    "5": [
+     "14:30",
+     "19:30"
+    ]
+   },
+   "typical_times": []
   },
   {
    "title": "Dance",
@@ -2252,13 +2287,12 @@
    "tier": "FR",
    "kind": "show",
    "type": "Panto",
-   "start": "2026-12-04",
+   "start": "2026-12-05",
    "end": "2027-01-02",
    "url": "https://kingsheadtheatre.com/whats-on/dick-whittington-adults-only-5tkn",
    "img": "img/e76b2079b528.webp",
    "source": "venue",
    "perf_dates": [
-    "2026-12-04",
     "2026-12-05",
     "2026-12-10",
     "2026-12-11",
@@ -5306,9 +5340,9 @@
    "schedule": {},
    "typical_times": [
     "10:00",
+    "11:00",
     "12:30",
-    "13:00",
-    "14:30"
+    "13:00"
    ]
   },
   {
@@ -6063,7 +6097,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2027-03-13",
-   "end": "2027-05-22",
+   "end": "2027-10-01",
    "url": "https://www.hackneyempire.co.uk/whats-on/category/live-music",
    "img": "img/e211f476cdaa.webp",
    "source": "venue",
@@ -7028,7 +7062,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-04",
+   "start": "2026-12-05",
    "end": "2027-01-23",
    "url": "https://royalcourttheatre.com/events/monument",
    "img": "img/4ee7c08c55d1.webp",
@@ -7148,22 +7182,6 @@
    ]
   },
   {
-   "title": "Neon Nights December: The FOC IT UP! Takeover",
-   "venue": "Soho Theatre",
-   "area": "Soho",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "url": "https://sohotheatre.com/events/neon-nights-december-the-foc-it-up-takeover/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": []
-  },
-  {
    "title": "Nice N' Spiky Presents Milton Jones",
    "venue": "Theatre Royal Stratford East",
    "area": "Stratford",
@@ -7192,13 +7210,12 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-04",
+   "start": "2026-12-05",
    "end": "2027-01-09",
    "url": "https://kilntheatre.com/whats-on/nine-night/",
    "img": "img/51ea262e3781.webp",
    "source": "venue",
    "perf_dates": [
-    "2026-12-04",
     "2026-12-05",
     "2026-12-07",
     "2026-12-08",
@@ -7277,7 +7294,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-04",
+   "start": "2026-12-05",
    "end": "2026-12-05",
    "url": "https://sohotheatre.com/events/nuns/",
    "img": null,
@@ -7520,7 +7537,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Musical",
-   "start": "2026-12-03",
+   "start": "2026-12-04",
    "end": "2027-05-08",
    "url": "https://bridgetheatre.co.uk/en-GB/event/musical/pride-tickets",
    "img": "img/b3b9eaacc4cc.webp",
@@ -11829,7 +11846,8 @@
    "perf_dates": [],
    "schedule": {},
    "typical_times": [
-    "18:30"
+    "18:30",
+    "22:30"
    ]
   },
   {
@@ -12796,7 +12814,7 @@
    "tier": "FR",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-04",
+   "start": "2026-12-05",
    "end": "2026-12-06",
    "url": "https://www.jacksonslane.org.uk/events/the-elf-factory/",
    "img": null,
@@ -12804,10 +12822,8 @@
    "perf_dates": [],
    "schedule": {},
    "typical_times": [
-    "10:30",
     "11:00",
-    "15:00",
-    "16:30"
+    "15:00"
    ]
   },
   {
@@ -13211,7 +13227,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2027-01-30",
-   "end": "2027-05-14",
+   "end": "2027-10-01",
    "url": "https://www.hackneyempire.co.uk/events/the-rottys-2027",
    "img": "img/7c10a3089f3d.webp",
    "source": "venue",
@@ -14759,7 +14775,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-04",
+   "start": "2026-12-05",
    "end": "2026-12-19",
    "url": "https://www.arcolatheatre.com/event/the-ugly-one/",
    "img": "img/ccdf3ac1251f.webp",
@@ -14767,7 +14783,7 @@
    "perf_dates": [],
    "schedule": {},
    "typical_times": [
-    "18:30"
+    "15:00"
    ]
   },
   {
@@ -14806,28 +14822,6 @@
    "source": "venue",
    "perf_dates": [
     "2026-12-18"
-   ],
-   "schedule": {
-    "4": [
-     "18:30"
-    ]
-   },
-   "typical_times": []
-  },
-  {
-   "title": "The Ugly One — Fri 4 Dec 2026, 6:30pm",
-   "venue": "Arcola Theatre",
-   "area": "Dalston",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "url": "https://www.arcolatheatre.com/event/the-ugly-one/",
-   "img": "img/ccdf3ac1251f.webp",
-   "source": "venue",
-   "perf_dates": [
-    "2026-12-04"
    ],
    "schedule": {
     "4": [
@@ -15357,22 +15351,6 @@
    "typical_times": []
   },
   {
-   "title": "TwitchKitsch",
-   "venue": "Camden People's Theatre",
-   "area": "Euston",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "url": "https://www.cptheatre.co.uk",
-   "img": "img/363715d1eead.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": []
-  },
-  {
    "title": "Two Names, That Meet and Part",
    "venue": "Arcola Theatre",
    "area": "Dalston",
@@ -15673,6 +15651,22 @@
    ]
   },
   {
+   "title": "Vincent",
+   "venue": "Camden People's Theatre",
+   "area": "Euston",
+   "tier": "FR",
+   "kind": "show",
+   "type": "Play",
+   "start": "2027-01-14",
+   "end": "2027-01-23",
+   "url": "https://www.cptheatre.co.uk",
+   "img": "img/9b3a932a781d.webp",
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": []
+  },
+  {
    "title": "Vir Das: The Test Run",
    "venue": "Soho Theatre",
    "area": "Soho",
@@ -15686,9 +15680,23 @@
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
-   "typical_times": [
-    "21:00"
-   ]
+   "typical_times": []
+  },
+  {
+   "title": "Virtually Intimate",
+   "venue": "Camden People's Theatre",
+   "area": "Euston",
+   "tier": "FR",
+   "kind": "show",
+   "type": "Play",
+   "start": "2027-02-10",
+   "end": "2027-02-10",
+   "url": "https://www.cptheatre.co.uk",
+   "img": "img/bada9e932fcf.webp",
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": []
   },
   {
    "title": "Wang Yeu-Kwn / Shimmering Production",
@@ -15749,7 +15757,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-04",
+   "start": "2026-12-05",
    "end": "2027-05-08",
    "url": "https://bridgetheatre.co.uk/en-GB/whats-on/musical",
    "img": null,
@@ -15838,16 +15846,14 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-04",
+   "start": "2026-12-11",
    "end": "2026-12-17",
    "url": "https://royalcourttheatre.com/whats-on/category/writers",
    "img": "img/ef0e9bd6f004.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
-   "typical_times": [
-    "15:00"
-   ]
+   "typical_times": []
   },
   {
    "title": "Writers' Card: Career Surgeries (in-person)",
@@ -15924,13 +15930,12 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-04",
+   "start": "2026-12-05",
    "end": "2026-12-10",
    "url": "https://kilntheatre.com/whats-on/you-can-see-everything/",
    "img": "img/6d740195e420.webp",
    "source": "venue",
    "perf_dates": [
-    "2026-12-04",
     "2026-12-05",
     "2026-12-06",
     "2026-12-07",
@@ -15946,9 +15951,6 @@
      "19:45"
     ],
     "3": [
-     "17:00"
-    ],
-    "4": [
      "17:00"
     ],
     "5": [

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04",
+ "generated": "2026-12-05",
  "venues": [
   {
    "name": "Adelphi Theatre",
@@ -335,7 +335,7 @@
    "tier": "OWE",
    "area": "Dalston",
    "url": "https://www.arcolatheatre.com",
-   "count": 562
+   "count": 561
   },
   {
    "name": "Bush Theatre",
@@ -356,7 +356,7 @@
    "tier": "OWE",
    "area": "Kilburn",
    "url": "https://kilntheatre.com",
-   "count": 6
+   "count": 7
   },
   {
    "name": "Donmar Warehouse",
@@ -370,7 +370,7 @@
    "tier": "OWE",
    "area": "Sloane Square",
    "url": "https://royalcourttheatre.com",
-   "count": 22
+   "count": 21
   },
   {
    "name": "Young Vic",
@@ -489,7 +489,7 @@
    "tier": "OWE",
    "area": "Soho",
    "url": "https://sohotheatre.com",
-   "count": 21
+   "count": 20
   },
   {
    "name": "Soho Theatre Walthamstow",
