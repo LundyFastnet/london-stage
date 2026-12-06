@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-05",
- "count": 745,
+ "generated": "2026-12-06",
+ "count": 743,
  "shows": [
   {
    "title": "32 Peak Street",
@@ -724,13 +724,12 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-05",
+   "start": "2026-12-09",
    "end": "2026-12-10",
    "url": "https://kilntheatre.com/whats-on/a-talent-for-murder/",
    "img": "img/703b41e64298.webp",
    "source": "venue",
    "perf_dates": [
-    "2026-12-05",
     "2026-12-09",
     "2026-12-10"
    ],
@@ -741,10 +740,6 @@
     ],
     "3": [
      "20:30"
-    ],
-    "5": [
-     "12:30",
-     "18:05"
     ]
    },
    "typical_times": []
@@ -867,7 +862,7 @@
    "tier": "FR",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-05",
+   "start": "2026-12-06",
    "end": "2027-02-05",
    "url": "https://www.jacksonslane.org.uk/whats-on/all-performances/",
    "img": "img/c97a8329c4f5.webp",
@@ -884,7 +879,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-01-30",
-   "end": "2027-12-06",
+   "end": "2027-03-13",
    "url": "https://almeida.co.uk/whats-on/theatre-tour-2/",
    "img": "img/e6ab9ce3f0d6.webp",
    "source": "venue",
@@ -903,7 +898,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-11-10",
-   "end": "2027-12-06",
+   "end": "2027-03-13",
    "url": "https://almeida.co.uk/whats-on/almeida-out-there-dinner-in-leith/",
    "img": "img/34235aae2d62.webp",
    "source": "venue",
@@ -970,7 +965,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-11-10",
+   "start": "2026-12-06",
    "end": "2027-03-22",
    "url": "https://almeida.co.uk/whats-on/american-psycho-marble-arch/",
    "img": "img/b3b7ba87f83b.webp",
@@ -997,6 +992,24 @@
    "perf_dates": [],
    "schedule": {},
    "typical_times": []
+  },
+  {
+   "title": "Andy Zaltzman: 2026",
+   "venue": "Soho Theatre",
+   "area": "Soho",
+   "tier": "OWE",
+   "kind": "show",
+   "type": "Play",
+   "start": "2026-01-09",
+   "end": "2026-12-14",
+   "url": "https://sohotheatre.com/events/andy-zaltzman-2026-the-certifiable-history/",
+   "img": null,
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "19:15"
+   ]
   },
   {
    "title": "Angel to Olympus",
@@ -1768,29 +1781,13 @@
   },
   {
    "title": "Calendar",
-   "venue": "Royal Court Theatre",
-   "area": "Sloane Square",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "url": "https://royalcourttheatre.com/whats-on/calendar",
-   "img": "img/0105a856dcc0.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": []
-  },
-  {
-   "title": "Calendar",
    "venue": "Hackney Empire",
    "area": "Hackney",
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
    "url": "https://www.hackneyempire.co.uk/whats-on/calendar",
    "img": "img/e211f476cdaa.webp",
    "source": "venue",
@@ -1799,23 +1796,22 @@
    "typical_times": []
   },
   {
-   "title": "Calendar, 5 Dec 2026",
+   "title": "Calendar, 6 Dec 2026",
    "venue": "Theatre Royal Stratford East",
    "area": "Stratford",
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
    "url": "https://www.stratfordeast.com/whats-on/calendar/",
    "img": "img/cb18bff3ba18.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
    "typical_times": [
-    "12:00",
-    "17:00",
-    "21:00"
+    "11:00",
+    "16:00"
    ]
   },
   {
@@ -1829,22 +1825,6 @@
    "end": "2027-12-12",
    "url": "https://www.sadlerswells.com/whats-on/chara-kotsali-amusement-phase/",
    "img": "img/2cc67d1056e6.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": []
-  },
-  {
-   "title": "Chris Cantrill: Rewilding",
-   "venue": "Soho Theatre",
-   "area": "Soho",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-11-23",
-   "end": "2026-12-05",
-   "url": "https://sohotheatre.com/events/chris-cantrill-rewilding/",
-   "img": null,
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -1888,24 +1868,6 @@
    ]
   },
   {
-   "title": "Comedians Do Carols",
-   "venue": "Soho Theatre",
-   "area": "Soho",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "url": "https://sohotheatre.com/events/comedians-do-carols-2/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "13:00"
-   ]
-  },
-  {
    "title": "Comedy",
    "venue": "Hackney Empire",
    "area": "Hackney",
@@ -1920,42 +1882,6 @@
    "perf_dates": [],
    "schedule": {},
    "typical_times": []
-  },
-  {
-   "title": "Comedy Lab: Character Showcase",
-   "venue": "Soho Theatre",
-   "area": "Soho",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Comedy",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "url": "https://sohotheatre.com/events/comedy-lab-character-showcase-3/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "12:00"
-   ]
-  },
-  {
-   "title": "Comedy Lab: PLUS Showcase",
-   "venue": "Soho Theatre",
-   "area": "Soho",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Comedy",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "url": "https://sohotheatre.com/events/comedy-lab-plus-showcase-4/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "15:00"
-   ]
   },
   {
    "title": "Comedy: Stand-Up Lab Showcase",
@@ -2218,13 +2144,12 @@
    "tier": "FR",
    "kind": "show",
    "type": "Panto",
-   "start": "2026-12-05",
+   "start": "2026-12-06",
    "end": "2027-01-03",
    "url": "https://kingsheadtheatre.com/whats-on/dick-whittington-and-his-cat-x9y6",
    "img": "img/ccdf30ded5a6.webp",
    "source": "venue",
    "perf_dates": [
-    "2026-12-05",
     "2026-12-06",
     "2026-12-08",
     "2026-12-09",
@@ -2287,13 +2212,12 @@
    "tier": "FR",
    "kind": "show",
    "type": "Panto",
-   "start": "2026-12-05",
+   "start": "2026-12-10",
    "end": "2027-01-02",
    "url": "https://kingsheadtheatre.com/whats-on/dick-whittington-adults-only-5tkn",
    "img": "img/e76b2079b528.webp",
    "source": "venue",
    "perf_dates": [
-    "2026-12-05",
     "2026-12-10",
     "2026-12-11",
     "2026-12-12",
@@ -2330,23 +2254,40 @@
    "typical_times": []
   },
   {
-   "title": "Dogstar",
-   "venue": "Hampstead Theatre",
-   "area": "Hampstead",
+   "title": "Ding Dong Merrily Diane",
+   "venue": "Soho Theatre",
+   "area": "Soho",
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-07-06",
-   "end": "2026-12-05",
-   "url": "https://www.hampsteadtheatre.com/production/dogstar/",
-   "img": "img/573ea9555574.webp",
+   "start": "2026-05-06",
+   "end": "2026-12-11",
+   "url": "https://sohotheatre.com/events/ding-dong-merrily-diane-2/",
+   "img": null,
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
    "typical_times": [
-    "10:30",
-    "14:45",
-    "19:45"
+    "20:30"
+   ]
+  },
+  {
+   "title": "Do All The Christmas Things",
+   "venue": "Soho Theatre",
+   "area": "Soho",
+   "tier": "OWE",
+   "kind": "show",
+   "type": "Play",
+   "start": "2026-12-18",
+   "end": "2026-12-19",
+   "url": "https://sohotheatre.com/events/do-all-the-christmas-things/",
+   "img": null,
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "15:30",
+    "18:45"
    ]
   },
   {
@@ -5222,22 +5163,6 @@
    ]
   },
   {
-   "title": "Jonathan Oldfield: Exquisite Corpse",
-   "venue": "Soho Theatre",
-   "area": "Soho",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-11-30",
-   "end": "2026-12-05",
-   "url": "https://sohotheatre.com/events/jonathan-oldfield-exquisite-corpse/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": []
-  },
-  {
    "title": "Joss Arnott Dance",
    "venue": "Sadler's Wells",
    "area": "Islington",
@@ -5291,6 +5216,24 @@
    ]
   },
   {
+   "title": "Kate Dolan: Trout",
+   "venue": "Soho Theatre",
+   "area": "Soho",
+   "tier": "OWE",
+   "kind": "show",
+   "type": "Play",
+   "start": "2026-12-11",
+   "end": "2026-12-12",
+   "url": "https://sohotheatre.com/events/kate-dolan-trout/",
+   "img": null,
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "21:15"
+   ]
+  },
+  {
    "title": "King John",
    "venue": "Shakespeare's Globe",
    "area": "Bankside",
@@ -5325,6 +5268,22 @@
    ]
   },
   {
+   "title": "Lawrence Dodd: This Can’t Be It",
+   "venue": "Soho Theatre",
+   "area": "Soho",
+   "tier": "OWE",
+   "kind": "show",
+   "type": "Play",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "url": "https://sohotheatre.com/events/lawrence-dodd-this-cant-be-it-2/",
+   "img": null,
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": []
+  },
+  {
    "title": "Lear",
    "venue": "The Yard Theatre",
    "area": "Hackney Wick",
@@ -5343,6 +5302,24 @@
     "11:00",
     "12:30",
     "13:00"
+   ]
+  },
+  {
+   "title": "Lil Wenker: BOYKING",
+   "venue": "Soho Theatre",
+   "area": "Soho",
+   "tier": "OWE",
+   "kind": "show",
+   "type": "Play",
+   "start": "2026-12-15",
+   "end": "2026-12-19",
+   "url": "https://sohotheatre.com/events/lil-wenker-boyking/",
+   "img": null,
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "20:30"
    ]
   },
   {
@@ -6946,7 +6923,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-02-06",
+   "start": "2026-01-30",
    "end": "2027-12-11",
    "url": "https://www.shakespearesglobe.com/whats-on/macbeth-gcse-revision-boost/",
    "img": "img/04c318ce4ce2.webp",
@@ -7040,6 +7017,26 @@
    ]
   },
   {
+   "title": "Max Olesker: Making the Cut",
+   "venue": "Soho Theatre",
+   "area": "Soho",
+   "tier": "OWE",
+   "kind": "show",
+   "type": "Play",
+   "start": "2026-01-09",
+   "end": "2026-12-17",
+   "url": "https://sohotheatre.com/events/max-olesker-making-the-cut/",
+   "img": null,
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "02:00",
+    "15:00",
+    "18:45"
+   ]
+  },
+  {
    "title": "MEGASQUIRT: FULLY LOADED",
    "venue": "Soho Theatre",
    "area": "Soho",
@@ -7062,7 +7059,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-05",
+   "start": "2026-12-07",
    "end": "2027-01-23",
    "url": "https://royalcourttheatre.com/events/monument",
    "img": "img/4ee7c08c55d1.webp",
@@ -7155,7 +7152,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-11-10",
-   "end": "2027-12-06",
+   "end": "2027-03-13",
    "url": "https://almeida.co.uk/whats-on/musculus/",
    "img": "img/b39f0b64672c.webp",
    "source": "venue",
@@ -7204,19 +7201,36 @@
    "typical_times": []
   },
   {
+   "title": "Nina Conti’s Christmas Cabaret",
+   "venue": "Soho Theatre",
+   "area": "Soho",
+   "tier": "OWE",
+   "kind": "show",
+   "type": "Play",
+   "start": "2026-12-10",
+   "end": "2026-12-10",
+   "url": "https://sohotheatre.com/events/nina-contis-christmas-cabaret/",
+   "img": null,
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "20:00"
+   ]
+  },
+  {
    "title": "NINE NIGHT",
    "venue": "Kiln Theatre",
    "area": "Kilburn",
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-05",
+   "start": "2026-12-07",
    "end": "2027-01-09",
    "url": "https://kilntheatre.com/whats-on/nine-night/",
    "img": "img/51ea262e3781.webp",
    "source": "venue",
    "perf_dates": [
-    "2026-12-05",
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
@@ -7285,24 +7299,6 @@
    "schedule": {},
    "typical_times": [
     "19:30"
-   ]
-  },
-  {
-   "title": "Nuns!",
-   "venue": "Soho Theatre",
-   "area": "Soho",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "url": "https://sohotheatre.com/events/nuns/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "22:15"
    ]
   },
   {
@@ -7407,22 +7403,6 @@
    "typical_times": [
     "19:00"
    ]
-  },
-  {
-   "title": "Paul Foot: The Future",
-   "venue": "Soho Theatre",
-   "area": "Soho",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-11-23",
-   "end": "2026-12-05",
-   "url": "https://sohotheatre.com/events/paul-foot-the-future/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": []
   },
   {
    "title": "Pink Rabbit",
@@ -7537,7 +7517,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Musical",
-   "start": "2026-12-04",
+   "start": "2026-12-07",
    "end": "2027-05-08",
    "url": "https://bridgetheatre.co.uk/en-GB/event/musical/pride-tickets",
    "img": "img/b3b9eaacc4cc.webp",
@@ -9300,24 +9280,6 @@
    ]
   },
   {
-   "title": "REVOLVER",
-   "venue": "Soho Theatre",
-   "area": "Soho",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-11-24",
-   "end": "2026-12-05",
-   "url": "https://sohotheatre.com/events/revolver-2/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "19:00"
-   ]
-  },
-  {
    "title": "Robin Hood",
    "venue": "Theatre Royal Stratford East",
    "area": "Stratford",
@@ -9342,7 +9304,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-02-06",
+   "start": "2026-01-30",
    "end": "2027-12-11",
    "url": "https://www.shakespearesglobe.com/whats-on/romeo-and-juliet-gcse-boost/",
    "img": "img/c155205ac465.webp",
@@ -9473,6 +9435,36 @@
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
+   "typical_times": []
+  },
+  {
+   "title": "Selina Mosinski: Puss in Boots - A Working Class Fairy Tale — By Selina Mosinski",
+   "venue": "King's Head Theatre",
+   "area": "Islington",
+   "tier": "FR",
+   "kind": "show",
+   "type": "Comedy",
+   "start": "2027-03-25",
+   "end": "2027-03-27",
+   "url": "https://kingsheadtheatre.com/whats-on/selina-mosinski-puss-in-boots-a-working-class-fairy-tale-5cdn",
+   "img": "img/087d1273b657.webp",
+   "source": "venue",
+   "perf_dates": [
+    "2027-03-25",
+    "2027-03-26",
+    "2027-03-27"
+   ],
+   "schedule": {
+    "3": [
+     "21:00"
+    ],
+    "4": [
+     "21:00"
+    ],
+    "5": [
+     "20:00"
+    ]
+   },
    "typical_times": []
   },
   {
@@ -10162,6 +10154,24 @@
    "perf_dates": [],
    "schedule": {},
    "typical_times": []
+  },
+  {
+   "title": "Stage4Change presents…Our Voice",
+   "venue": "Soho Theatre",
+   "area": "Soho",
+   "tier": "OWE",
+   "kind": "show",
+   "type": "Play",
+   "start": "2026-12-10",
+   "end": "2026-12-10",
+   "url": "https://sohotheatre.com/events/stage4change-presentsour-voice/",
+   "img": null,
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "19:00"
+   ]
   },
   {
    "title": "Stand Up If You're Here Tonight — Written and directed by John Kolvenbach",
@@ -12814,7 +12824,7 @@
    "tier": "FR",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-05",
+   "start": "2026-12-06",
    "end": "2026-12-06",
    "url": "https://www.jacksonslane.org.uk/events/the-elf-factory/",
    "img": null,
@@ -12834,7 +12844,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-11-10",
-   "end": "2027-12-06",
+   "end": "2027-03-13",
    "url": "https://almeida.co.uk/whats-on/the-entertainer/",
    "img": "img/4ff17c892b11.webp",
    "source": "venue",
@@ -12870,7 +12880,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-11-10",
-   "end": "2027-12-06",
+   "end": "2027-03-13",
    "url": "https://almeida.co.uk/whats-on/the-island/",
    "img": "img/af7dd9adc7bd.webp",
    "source": "venue",
@@ -13211,7 +13221,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-11-10",
-   "end": "2027-12-06",
+   "end": "2027-03-13",
    "url": "https://almeida.co.uk/whats-on/the-right-woman/",
    "img": "img/8d60b3701f9e.webp",
    "source": "venue",
@@ -14775,7 +14785,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-05",
+   "start": "2026-12-07",
    "end": "2026-12-19",
    "url": "https://www.arcolatheatre.com/event/the-ugly-one/",
    "img": "img/ccdf3ac1251f.webp",
@@ -14783,7 +14793,7 @@
    "perf_dates": [],
    "schedule": {},
    "typical_times": [
-    "15:00"
+    "19:00"
    ]
   },
   {
@@ -14963,50 +14973,6 @@
    "typical_times": []
   },
   {
-   "title": "The Ugly One — Sat 5 Dec 2026, 3:00pm",
-   "venue": "Arcola Theatre",
-   "area": "Dalston",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "url": "https://www.arcolatheatre.com/event/the-ugly-one/",
-   "img": "img/ccdf3ac1251f.webp",
-   "source": "venue",
-   "perf_dates": [
-    "2026-12-05"
-   ],
-   "schedule": {
-    "5": [
-     "15:00"
-    ]
-   },
-   "typical_times": []
-  },
-  {
-   "title": "The Ugly One — Sat 5 Dec 2026, 6:30pm",
-   "venue": "Arcola Theatre",
-   "area": "Dalston",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "url": "https://www.arcolatheatre.com/event/the-ugly-one/",
-   "img": "img/ccdf3ac1251f.webp",
-   "source": "venue",
-   "perf_dates": [
-    "2026-12-05"
-   ],
-   "schedule": {
-    "5": [
-     "18:30"
-    ]
-   },
-   "typical_times": []
-  },
-  {
    "title": "The Ugly One — Thu 10 Dec 2026, 7:00pm",
    "venue": "Arcola Theatre",
    "area": "Dalston",
@@ -15164,7 +15130,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-11-10",
-   "end": "2027-12-06",
+   "end": "2027-03-13",
    "url": "https://almeida.co.uk/whats-on/the-winslow-boy/",
    "img": "img/3b26b6a66892.webp",
    "source": "venue",
@@ -15264,6 +15230,24 @@
    ]
   },
   {
+   "title": "Those People",
+   "venue": "Soho Theatre",
+   "area": "Soho",
+   "tier": "OWE",
+   "kind": "show",
+   "type": "Play",
+   "start": "2026-12-21",
+   "end": "2026-12-23",
+   "url": "https://sohotheatre.com/events/those-people-2/",
+   "img": null,
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "20:30"
+   ]
+  },
+  {
    "title": "Three and a Bit",
    "venue": "Almeida Theatre",
    "area": "Islington",
@@ -15279,24 +15263,6 @@
    "schedule": {},
    "typical_times": [
     "14:00",
-    "19:30"
-   ]
-  },
-  {
-   "title": "Three Bean Salad presents… RATMAS LIVE 2026!",
-   "venue": "Soho Theatre",
-   "area": "Soho",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "url": "https://sohotheatre.com/events/three-bean-salad-presents-ratmas-live-2026/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
     "19:30"
    ]
   },
@@ -15757,7 +15723,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-05",
+   "start": "2026-12-07",
    "end": "2027-05-08",
    "url": "https://bridgetheatre.co.uk/en-GB/whats-on/musical",
    "img": null,
@@ -15930,13 +15896,12 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-05",
+   "start": "2026-12-06",
    "end": "2026-12-10",
    "url": "https://kilntheatre.com/whats-on/you-can-see-everything/",
    "img": "img/6d740195e420.webp",
    "source": "venue",
    "perf_dates": [
-    "2026-12-05",
     "2026-12-06",
     "2026-12-07",
     "2026-12-09",
@@ -15952,10 +15917,6 @@
     ],
     "3": [
      "17:00"
-    ],
-    "5": [
-     "14:50",
-     "20:15"
     ],
     "6": [
      "17:00"

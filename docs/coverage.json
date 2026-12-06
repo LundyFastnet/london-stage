@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05",
+ "generated": "2026-12-06",
  "venues_total": 131,
  "venues_with_url": 55,
  "venues_without_url": [
@@ -109,12 +109,12 @@
  },
  "events_per_venue": {
   "Almeida Theatre": 25,
-  "Arcola Theatre": 567,
+  "Arcola Theatre": 565,
   "Bush Theatre": 5,
   "Hampstead Theatre": 8,
-  "Kiln Theatre": 135,
+  "Kiln Theatre": 129,
   "Donmar Warehouse": 0,
-  "Royal Court Theatre": 23,
+  "Royal Court Theatre": 22,
   "Young Vic": 0,
   "Old Vic": 0,
   "National Theatre": 0,
@@ -145,7 +145,7 @@
   "Jacksons Lane": 8,
   "Southwark Playhouse Borough": 0,
   "Southwark Playhouse Elephant": 0,
-  "King's Head Theatre": 164,
+  "King's Head Theatre": 165,
   "Finborough Theatre": 0,
   "Theatre503": 0,
   "New Diorama Theatre": 1,
