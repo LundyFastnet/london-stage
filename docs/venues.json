@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06",
+ "generated": "2026-12-07",
  "venues": [
   {
    "name": "Adelphi Theatre",
@@ -328,7 +328,7 @@
    "tier": "OWE",
    "area": "Islington",
    "url": "https://almeida.co.uk",
-   "count": 12
+   "count": 11
   },
   {
    "name": "Arcola Theatre",
@@ -370,7 +370,7 @@
    "tier": "OWE",
    "area": "Sloane Square",
    "url": "https://royalcourttheatre.com",
-   "count": 20
+   "count": 21
   },
   {
    "name": "Young Vic",

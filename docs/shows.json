@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06",
+ "generated": "2026-12-07",
  "count": 743,
  "shows": [
   {
@@ -862,8 +862,8 @@
    "tier": "FR",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-06",
-   "end": "2027-02-05",
+   "start": "2026-12-08",
+   "end": "2027-02-07",
    "url": "https://www.jacksonslane.org.uk/whats-on/all-performances/",
    "img": "img/c97a8329c4f5.webp",
    "source": "venue",
@@ -879,7 +879,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-01-30",
-   "end": "2027-03-13",
+   "end": "2027-05-22",
    "url": "https://almeida.co.uk/whats-on/theatre-tour-2/",
    "img": "img/e6ab9ce3f0d6.webp",
    "source": "venue",
@@ -897,7 +897,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-11-10",
+   "start": "2026-01-30",
    "end": "2027-03-13",
    "url": "https://almeida.co.uk/whats-on/almeida-out-there-dinner-in-leith/",
    "img": "img/34235aae2d62.webp",
@@ -905,24 +905,6 @@
    "perf_dates": [],
    "schedule": {},
    "typical_times": []
-  },
-  {
-   "title": "ALOK: Eat Pray Leave",
-   "venue": "Soho Theatre",
-   "area": "Soho",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-11-07",
-   "end": "2026-12-06",
-   "url": "https://sohotheatre.com/events/alok-eat-pray-leave/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "18:30"
-   ]
   },
   {
    "title": "ALT B: Talking People",
@@ -965,7 +947,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-06",
+   "start": "2026-11-10",
    "end": "2027-03-22",
    "url": "https://almeida.co.uk/whats-on/american-psycho-marble-arch/",
    "img": "img/b3b7ba87f83b.webp",
@@ -1009,25 +991,6 @@
    "schedule": {},
    "typical_times": [
     "19:15"
-   ]
-  },
-  {
-   "title": "Angel to Olympus",
-   "venue": "Almeida Theatre",
-   "area": "Islington",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "url": "https://almeida.co.uk/whats-on/angel-to-olympus/",
-   "img": "img/909c90ffbc36.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "14:00",
-    "18:00"
    ]
   },
   {
@@ -1781,13 +1744,29 @@
   },
   {
    "title": "Calendar",
+   "venue": "Royal Court Theatre",
+   "area": "Sloane Square",
+   "tier": "OWE",
+   "kind": "show",
+   "type": "Play",
+   "start": "2026-12-07",
+   "end": "2026-12-07",
+   "url": "https://royalcourttheatre.com/whats-on/calendar",
+   "img": "img/0105a856dcc0.webp",
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": []
+  },
+  {
+   "title": "Calendar",
    "venue": "Hackney Empire",
    "area": "Hackney",
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
+   "start": "2026-12-07",
+   "end": "2026-12-07",
    "url": "https://www.hackneyempire.co.uk/whats-on/calendar",
    "img": "img/e211f476cdaa.webp",
    "source": "venue",
@@ -1796,23 +1775,20 @@
    "typical_times": []
   },
   {
-   "title": "Calendar, 6 Dec 2026",
+   "title": "Calendar, 7 Dec 2026",
    "venue": "Theatre Royal Stratford East",
    "area": "Stratford",
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
+   "start": "2026-12-07",
+   "end": "2026-12-07",
    "url": "https://www.stratfordeast.com/whats-on/calendar/",
    "img": "img/cb18bff3ba18.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
-   "typical_times": [
-    "11:00",
-    "16:00"
-   ]
+   "typical_times": []
   },
   {
    "title": "Chara Kotsali",
@@ -2144,13 +2120,12 @@
    "tier": "FR",
    "kind": "show",
    "type": "Panto",
-   "start": "2026-12-06",
+   "start": "2026-12-08",
    "end": "2027-01-03",
    "url": "https://kingsheadtheatre.com/whats-on/dick-whittington-and-his-cat-x9y6",
    "img": "img/ccdf30ded5a6.webp",
    "source": "venue",
    "perf_dates": [
-    "2026-12-06",
     "2026-12-08",
     "2026-12-09",
     "2026-12-12",
@@ -3734,6 +3709,24 @@
    "typical_times": []
   },
   {
+   "title": "Elephant",
+   "venue": "Jacksons Lane",
+   "area": "Highgate",
+   "tier": "FR",
+   "kind": "show",
+   "type": "Play",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "url": "https://www.jacksonslane.org.uk/events/elephant/",
+   "img": null,
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "19:00"
+   ]
+  },
+  {
    "title": "Elsewhere",
    "venue": "Royal Court Theatre",
    "area": "Sloane Square",
@@ -3921,6 +3914,60 @@
     "13:30",
     "15:30"
    ]
+  },
+  {
+   "title": "For Dolores — Written by Eva O’Connor",
+   "venue": "King's Head Theatre",
+   "area": "Islington",
+   "tier": "FR",
+   "kind": "show",
+   "type": "Play",
+   "start": "2027-03-31",
+   "end": "2027-04-17",
+   "url": "https://kingsheadtheatre.com/whats-on/for-dolores-n1vf",
+   "img": "img/979f80636796.webp",
+   "source": "venue",
+   "perf_dates": [
+    "2027-03-31",
+    "2027-04-01",
+    "2027-04-02",
+    "2027-04-03",
+    "2027-04-05",
+    "2027-04-06",
+    "2027-04-07",
+    "2027-04-08",
+    "2027-04-09",
+    "2027-04-10",
+    "2027-04-12",
+    "2027-04-13",
+    "2027-04-14",
+    "2027-04-15",
+    "2027-04-16",
+    "2027-04-17"
+   ],
+   "schedule": {
+    "0": [
+     "19:00"
+    ],
+    "1": [
+     "19:00"
+    ],
+    "2": [
+     "15:00",
+     "19:00"
+    ],
+    "3": [
+     "19:00"
+    ],
+    "4": [
+     "19:00"
+    ],
+    "5": [
+     "14:00",
+     "18:00"
+    ]
+   },
+   "typical_times": []
   },
   {
    "title": "Fourteen Again",
@@ -5121,25 +5168,6 @@
     "13:00",
     "13:30",
     "18:00"
-   ]
-  },
-  {
-   "title": "Jacksons Lane's Christmas Market",
-   "venue": "Jacksons Lane",
-   "area": "Highgate",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "url": "https://www.jacksonslane.org.uk/events/jacksons-lanes-christmas-market/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "11:00",
-    "16:00"
    ]
   },
   {
@@ -7151,7 +7179,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-11-10",
+   "start": "2026-01-30",
    "end": "2027-03-13",
    "url": "https://almeida.co.uk/whats-on/musculus/",
    "img": "img/b39f0b64672c.webp",
@@ -9435,36 +9463,6 @@
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
-   "typical_times": []
-  },
-  {
-   "title": "Selina Mosinski: Puss in Boots - A Working Class Fairy Tale — By Selina Mosinski",
-   "venue": "King's Head Theatre",
-   "area": "Islington",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Comedy",
-   "start": "2027-03-25",
-   "end": "2027-03-27",
-   "url": "https://kingsheadtheatre.com/whats-on/selina-mosinski-puss-in-boots-a-working-class-fairy-tale-5cdn",
-   "img": "img/087d1273b657.webp",
-   "source": "venue",
-   "perf_dates": [
-    "2027-03-25",
-    "2027-03-26",
-    "2027-03-27"
-   ],
-   "schedule": {
-    "3": [
-     "21:00"
-    ],
-    "4": [
-     "21:00"
-    ],
-    "5": [
-     "20:00"
-    ]
-   },
    "typical_times": []
   },
   {
@@ -12818,32 +12816,13 @@
    "typical_times": []
   },
   {
-   "title": "The Elf Factory: Hikapee",
-   "venue": "Jacksons Lane",
-   "area": "Highgate",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "url": "https://www.jacksonslane.org.uk/events/the-elf-factory/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "11:00",
-    "15:00"
-   ]
-  },
-  {
    "title": "The Entertainer",
    "venue": "Almeida Theatre",
    "area": "Islington",
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-11-10",
+   "start": "2026-01-30",
    "end": "2027-03-13",
    "url": "https://almeida.co.uk/whats-on/the-entertainer/",
    "img": "img/4ff17c892b11.webp",
@@ -12851,6 +12830,24 @@
    "perf_dates": [],
    "schedule": {},
    "typical_times": []
+  },
+  {
+   "title": "The Gruffalo",
+   "venue": "Soho Theatre",
+   "area": "Soho",
+   "tier": "OWE",
+   "kind": "show",
+   "type": "Play",
+   "start": "2026-12-12",
+   "end": "2026-12-13",
+   "url": "https://sohotheatre.com/events/the-gruffalo/",
+   "img": null,
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "10:30"
+   ]
   },
   {
    "title": "The Inequalities",
@@ -12879,7 +12876,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-11-10",
+   "start": "2026-01-30",
    "end": "2027-03-13",
    "url": "https://almeida.co.uk/whats-on/the-island/",
    "img": "img/af7dd9adc7bd.webp",
@@ -13220,7 +13217,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-11-10",
+   "start": "2026-01-30",
    "end": "2027-03-13",
    "url": "https://almeida.co.uk/whats-on/the-right-woman/",
    "img": "img/8d60b3701f9e.webp",
@@ -15105,6 +15102,25 @@
    "typical_times": []
   },
   {
+   "title": "The Ultimate Bubble Show",
+   "venue": "Jacksons Lane",
+   "area": "Highgate",
+   "tier": "FR",
+   "kind": "show",
+   "type": "Play",
+   "start": "2026-12-30",
+   "end": "2027-01-03",
+   "url": "https://www.jacksonslane.org.uk/events/the-ultimate-bubble-show/",
+   "img": null,
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "11:00",
+    "15:00"
+   ]
+  },
+  {
    "title": "The Wardrobe",
    "venue": "Hackney Empire",
    "area": "Hackney",
@@ -15129,7 +15145,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-11-10",
+   "start": "2026-01-30",
    "end": "2027-03-13",
    "url": "https://almeida.co.uk/whats-on/the-winslow-boy/",
    "img": "img/3b26b6a66892.webp",
@@ -15896,13 +15912,12 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-06",
+   "start": "2026-12-07",
    "end": "2026-12-10",
    "url": "https://kilntheatre.com/whats-on/you-can-see-everything/",
    "img": "img/6d740195e420.webp",
    "source": "venue",
    "perf_dates": [
-    "2026-12-06",
     "2026-12-07",
     "2026-12-09",
     "2026-12-10"
@@ -15916,9 +15931,6 @@
      "19:45"
     ],
     "3": [
-     "17:00"
-    ],
-    "6": [
      "17:00"
     ]
    },
@@ -15971,7 +15983,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-06",
+   "start": "2026-12-12",
    "end": "2027-12-12",
    "url": "https://www.sadlerswells.com/whats-on/ebony-scrooge-zoonation-2026/",
    "img": "img/2cc67d1056e6.webp",
