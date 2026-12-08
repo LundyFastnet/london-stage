@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-07",
- "count": 743,
+ "generated": "2026-12-08",
+ "count": 740,
  "shows": [
   {
    "title": "32 Peak Street",
@@ -994,22 +994,6 @@
    ]
   },
   {
-   "title": "Arturo Brachetti",
-   "venue": "Sadler's Wells",
-   "area": "Islington",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-01-03",
-   "end": "2027-12-12",
-   "url": "https://www.sadlerswells.com/whats-on/arturo-brachetti-solo/",
-   "img": "img/2cc67d1056e6.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": []
-  },
-  {
    "title": "As Yet UnScene — New Writing Showcase Developed By Counterminers CIC and supported by Arts Council England",
    "venue": "King's Head Theatre",
    "area": "Islington",
@@ -1058,6 +1042,22 @@
    "end": "2027-02-10",
    "url": "https://royalcourttheatre.com/events/backstage-tours",
    "img": "img/92d4a3adff27.webp",
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": []
+  },
+  {
+   "title": "Bad Boys of Bollywood",
+   "venue": "Sadler's Wells",
+   "area": "Islington",
+   "tier": "OWE",
+   "kind": "show",
+   "type": "Play",
+   "start": "2027-01-03",
+   "end": "2027-12-12",
+   "url": "https://www.sadlerswells.com/whats-on/bad-boys-of-bollywood/",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -1749,8 +1749,8 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-07",
-   "end": "2026-12-07",
+   "start": "2026-12-08",
+   "end": "2026-12-08",
    "url": "https://royalcourttheatre.com/whats-on/calendar",
    "img": "img/0105a856dcc0.webp",
    "source": "venue",
@@ -1765,8 +1765,8 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-07",
-   "end": "2026-12-07",
+   "start": "2026-12-08",
+   "end": "2026-12-08",
    "url": "https://www.hackneyempire.co.uk/whats-on/calendar",
    "img": "img/e211f476cdaa.webp",
    "source": "venue",
@@ -1775,20 +1775,22 @@
    "typical_times": []
   },
   {
-   "title": "Calendar, 7 Dec 2026",
+   "title": "Calendar, 8 Dec 2026",
    "venue": "Theatre Royal Stratford East",
    "area": "Stratford",
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-07",
-   "end": "2026-12-07",
+   "start": "2026-12-08",
+   "end": "2026-12-08",
    "url": "https://www.stratfordeast.com/whats-on/calendar/",
    "img": "img/cb18bff3ba18.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
-   "typical_times": []
+   "typical_times": [
+    "10:30"
+   ]
   },
   {
    "title": "Chara Kotsali",
@@ -1800,29 +1802,11 @@
    "start": "2027-01-03",
    "end": "2027-12-12",
    "url": "https://www.sadlerswells.com/whats-on/chara-kotsali-amusement-phase/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
    "typical_times": []
-  },
-  {
-   "title": "Christmas Cracker",
-   "venue": "Soho Theatre",
-   "area": "Soho",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-07",
-   "end": "2026-12-07",
-   "url": "https://sohotheatre.com/events/christmas-cracker-london-gay-mens-chorus/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "19:30"
-   ]
   },
   {
    "title": "Classes & Courses",
@@ -1860,24 +1844,6 @@
    "typical_times": []
   },
   {
-   "title": "Comedy: Stand-Up Lab Showcase",
-   "venue": "Soho Theatre",
-   "area": "Soho",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Comedy",
-   "start": "2026-12-07",
-   "end": "2026-12-07",
-   "url": "https://sohotheatre.com/events/comedy-stand-up-lab-showcase-3/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "19:15"
-   ]
-  },
-  {
    "title": "Culture Club",
    "venue": "Sadler's Wells",
    "area": "Islington",
@@ -1887,7 +1853,7 @@
    "start": "2026-01-08",
    "end": "2027-12-12",
    "url": "https://www.sadlerswells.com/whats-on/culture-club-2026/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -1996,7 +1962,7 @@
    "start": "2027-01-03",
    "end": "2027-12-12",
    "url": "https://www.sadlerswells.com/whats-on/pontes-ferreira-repertorio-n3/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -2245,6 +2211,22 @@
    "typical_times": [
     "20:30"
    ]
+  },
+  {
+   "title": "Directors",
+   "venue": "Royal Court Theatre",
+   "area": "Sloane Square",
+   "tier": "OWE",
+   "kind": "show",
+   "type": "Play",
+   "start": "2027-01-13",
+   "end": "2027-12-15",
+   "url": "https://royalcourttheatre.com/whats-on/category/directors",
+   "img": "img/ef0e9bd6f004.webp",
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": []
   },
   {
    "title": "Do All The Christmas Things",
@@ -3780,22 +3762,6 @@
    ]
   },
   {
-   "title": "Expendable (Nottingham)",
-   "venue": "Royal Court Theatre",
-   "area": "Sloane Square",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-03-13",
-   "end": "2027-03-13",
-   "url": "https://royalcourttheatre.com/events/expendable-nottingham",
-   "img": "img/a04253318686.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": []
-  },
-  {
    "title": "Family",
    "venue": "Hackney Empire",
    "area": "Hackney",
@@ -3821,7 +3787,7 @@
    "start": "2026-01-03",
    "end": "2026-12-17",
    "url": "https://www.sadlerswells.com/whats-on/family-freestyle-sadlers-wells-east-2027/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -3916,57 +3882,19 @@
    ]
   },
   {
-   "title": "For Dolores — Written by Eva O’Connor",
-   "venue": "King's Head Theatre",
-   "area": "Islington",
-   "tier": "FR",
+   "title": "Flo & Joan: With Feeling",
+   "venue": "Soho Theatre",
+   "area": "Soho",
+   "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2027-03-31",
-   "end": "2027-04-17",
-   "url": "https://kingsheadtheatre.com/whats-on/for-dolores-n1vf",
-   "img": "img/979f80636796.webp",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "url": "https://sohotheatre.com/events/flo-joan-with-feeling/",
+   "img": null,
    "source": "venue",
-   "perf_dates": [
-    "2027-03-31",
-    "2027-04-01",
-    "2027-04-02",
-    "2027-04-03",
-    "2027-04-05",
-    "2027-04-06",
-    "2027-04-07",
-    "2027-04-08",
-    "2027-04-09",
-    "2027-04-10",
-    "2027-04-12",
-    "2027-04-13",
-    "2027-04-14",
-    "2027-04-15",
-    "2027-04-16",
-    "2027-04-17"
-   ],
-   "schedule": {
-    "0": [
-     "19:00"
-    ],
-    "1": [
-     "19:00"
-    ],
-    "2": [
-     "15:00",
-     "19:00"
-    ],
-    "3": [
-     "19:00"
-    ],
-    "4": [
-     "19:00"
-    ],
-    "5": [
-     "14:00",
-     "18:00"
-    ]
-   },
+   "perf_dates": [],
+   "schedule": {},
    "typical_times": []
   },
   {
@@ -4025,7 +3953,7 @@
    "start": "2027-01-03",
    "end": "2027-12-12",
    "url": "https://www.sadlerswells.com/whats-on/gecko-kin/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -4113,13 +4041,31 @@
    "start": "2026-01-03",
    "end": "2026-12-12",
    "url": "https://www.sadlerswells.com/whats-on/graham-technique-class-l-d-smith/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
    "typical_times": [
     "18:30",
     "20:00"
+   ]
+  },
+  {
+   "title": "Hall Party",
+   "venue": "Royal Court Theatre",
+   "area": "Sloane Square",
+   "tier": "OWE",
+   "kind": "show",
+   "type": "Play",
+   "start": "2026-12-18",
+   "end": "2026-12-19",
+   "url": "https://royalcourttheatre.com/events/hall-party",
+   "img": "img/47b5914225aa.webp",
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "22:00"
    ]
   },
   {
@@ -5191,22 +5137,6 @@
    ]
   },
   {
-   "title": "Joss Arnott Dance",
-   "venue": "Sadler's Wells",
-   "area": "Islington",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Dance",
-   "start": "2027-01-03",
-   "end": "2027-12-12",
-   "url": "https://www.sadlerswells.com/whats-on/joss-arnott-meet-the-hatter/",
-   "img": "img/2cc67d1056e6.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": []
-  },
-  {
    "title": "Julius Caesar",
    "venue": "Shakespeare's Globe",
    "area": "Bankside",
@@ -5287,7 +5217,7 @@
    "start": "2026-01-03",
    "end": "2026-12-12",
    "url": "https://www.sadlerswells.com/whats-on/lecole-de-ballet-classique/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -6995,22 +6925,6 @@
    "typical_times": []
   },
   {
-   "title": "Man to Man (New York)",
-   "venue": "Royal Court Theatre",
-   "area": "Sloane Square",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-02-21",
-   "end": "2027-04-18",
-   "url": "https://royalcourttheatre.com/events/man-to-man-berliner-ensemble-2",
-   "img": "img/368d9171c12f.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": []
-  },
-  {
    "title": "Martha Graham Dance Company",
    "venue": "Sadler's Wells",
    "area": "Islington",
@@ -7020,7 +6934,7 @@
    "start": "2026-01-20",
    "end": "2027-12-12",
    "url": "https://www.sadlerswells.com/whats-on/martha-graham-dance-programme-a/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -7036,7 +6950,7 @@
    "start": "2026-01-09",
    "end": "2027-12-12",
    "url": "https://www.sadlerswells.com/whats-on/matthew-bournes-new-adventures-cinderella/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -7087,7 +7001,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-07",
+   "start": "2026-01-13",
    "end": "2027-01-23",
    "url": "https://royalcourttheatre.com/events/monument",
    "img": "img/4ee7c08c55d1.webp",
@@ -7095,7 +7009,8 @@
    "perf_dates": [],
    "schedule": {},
    "typical_times": [
-    "09:00"
+    "09:00",
+    "21:45"
    ]
   },
   {
@@ -7253,13 +7168,12 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-07",
+   "start": "2026-12-08",
    "end": "2027-01-09",
    "url": "https://kilntheatre.com/whats-on/nine-night/",
    "img": "img/51ea262e3781.webp",
    "source": "venue",
    "perf_dates": [
-    "2026-12-07",
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
@@ -7336,7 +7250,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-07",
+   "start": "2026-12-08",
    "end": "2026-12-12",
    "url": "https://sohotheatre.com/events/omar-badawy-guided-detour/",
    "img": null,
@@ -7548,7 +7462,7 @@
    "start": "2026-12-07",
    "end": "2027-05-08",
    "url": "https://bridgetheatre.co.uk/en-GB/event/musical/pride-tickets",
-   "img": "img/b3b9eaacc4cc.webp",
+   "img": "img/d71e212af061.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -8323,25 +8237,6 @@
    "typical_times": []
   },
   {
-   "title": "Producer Bootcamp",
-   "venue": "Hackney Empire",
-   "area": "Hackney",
-   "tier": "OWE",
-   "kind": "workshop",
-   "type": "Workshop",
-   "start": "2026-12-11",
-   "end": "2026-12-11",
-   "url": "https://www.hackneyempire.co.uk/events/producer-bootcamp",
-   "img": "img/e023554c8351.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "10:00",
-    "17:00"
-   ]
-  },
-  {
    "title": "Punk Days",
    "venue": "Hackney Empire",
    "area": "Hackney",
@@ -8385,7 +8280,7 @@
    "start": "2027-01-03",
    "end": "2027-12-12",
    "url": "https://www.sadlerswells.com/whats-on/pwc-panto-snow-white/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -10959,7 +10854,7 @@
    "start": "2026-01-29",
    "end": "2027-12-12",
    "url": "https://www.sadlerswells.com/whats-on/stopgap-dance-company-lived-fiction/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -11846,7 +11741,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-11-19",
+   "start": "2026-12-15",
    "end": "2026-12-19",
    "url": "https://royalcourttheatre.com/events/afronauts",
    "img": "img/062db7da15a2.webp",
@@ -11854,8 +11749,7 @@
    "perf_dates": [],
    "schedule": {},
    "typical_times": [
-    "18:30",
-    "22:30"
+    "22:00"
    ]
   },
   {
@@ -11918,7 +11812,7 @@
    "start": "2026-01-03",
    "end": "2026-12-16",
    "url": "https://www.sadlerswells.com/whats-on/the-dance-floor-the-big-festive-boogie/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -11944,6 +11838,22 @@
    "typical_times": [
     "09:00"
    ]
+  },
+  {
+   "title": "The Brown Suite",
+   "venue": "Hackney Empire",
+   "area": "Hackney",
+   "tier": "OWE",
+   "kind": "show",
+   "type": "Dance",
+   "start": "2027-02-06",
+   "end": "2027-07-11",
+   "url": "https://www.hackneyempire.co.uk/events/the-brown-suite",
+   "img": "img/2103ef2e5167.webp",
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": []
   },
   {
    "title": "The Cleaner",
@@ -12905,6 +12815,22 @@
      "19:00"
     ]
    },
+   "typical_times": []
+  },
+  {
+   "title": "The LOve Book",
+   "venue": "Sadler's Wells",
+   "area": "Islington",
+   "tier": "OWE",
+   "kind": "show",
+   "type": "Play",
+   "start": "2027-01-03",
+   "end": "2027-12-12",
+   "url": "https://www.sadlerswells.com/whats-on/the-love-book/",
+   "img": "img/934634d14a54.webp",
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
    "typical_times": []
   },
   {
@@ -14124,7 +14050,7 @@
    "start": "2027-01-13",
    "end": "2027-02-06",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/d54c115512d4.webp",
+   "img": "img/878331ddbc97.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -14142,7 +14068,7 @@
    "start": "2027-01-15",
    "end": "2027-01-15",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/d54c115512d4.webp",
+   "img": "img/878331ddbc97.webp",
    "source": "venue",
    "perf_dates": [
     "2027-01-15"
@@ -14164,7 +14090,7 @@
    "start": "2027-01-22",
    "end": "2027-01-22",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/d54c115512d4.webp",
+   "img": "img/878331ddbc97.webp",
    "source": "venue",
    "perf_dates": [
     "2027-01-22"
@@ -14186,7 +14112,7 @@
    "start": "2027-01-29",
    "end": "2027-01-29",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/d54c115512d4.webp",
+   "img": "img/878331ddbc97.webp",
    "source": "venue",
    "perf_dates": [
     "2027-01-29"
@@ -14208,7 +14134,7 @@
    "start": "2027-02-05",
    "end": "2027-02-05",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/d54c115512d4.webp",
+   "img": "img/878331ddbc97.webp",
    "source": "venue",
    "perf_dates": [
     "2027-02-05"
@@ -14230,7 +14156,7 @@
    "start": "2027-02-01",
    "end": "2027-02-01",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/d54c115512d4.webp",
+   "img": "img/878331ddbc97.webp",
    "source": "venue",
    "perf_dates": [
     "2027-02-01"
@@ -14252,7 +14178,7 @@
    "start": "2027-01-18",
    "end": "2027-01-18",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/d54c115512d4.webp",
+   "img": "img/878331ddbc97.webp",
    "source": "venue",
    "perf_dates": [
     "2027-01-18"
@@ -14274,7 +14200,7 @@
    "start": "2027-01-25",
    "end": "2027-01-25",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/d54c115512d4.webp",
+   "img": "img/878331ddbc97.webp",
    "source": "venue",
    "perf_dates": [
     "2027-01-25"
@@ -14296,7 +14222,7 @@
    "start": "2027-01-16",
    "end": "2027-01-16",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/d54c115512d4.webp",
+   "img": "img/878331ddbc97.webp",
    "source": "venue",
    "perf_dates": [
     "2027-01-16"
@@ -14318,7 +14244,7 @@
    "start": "2027-01-16",
    "end": "2027-01-16",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/d54c115512d4.webp",
+   "img": "img/878331ddbc97.webp",
    "source": "venue",
    "perf_dates": [
     "2027-01-16"
@@ -14340,7 +14266,7 @@
    "start": "2027-01-23",
    "end": "2027-01-23",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/d54c115512d4.webp",
+   "img": "img/878331ddbc97.webp",
    "source": "venue",
    "perf_dates": [
     "2027-01-23"
@@ -14362,7 +14288,7 @@
    "start": "2027-01-23",
    "end": "2027-01-23",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/d54c115512d4.webp",
+   "img": "img/878331ddbc97.webp",
    "source": "venue",
    "perf_dates": [
     "2027-01-23"
@@ -14384,7 +14310,7 @@
    "start": "2027-01-30",
    "end": "2027-01-30",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/d54c115512d4.webp",
+   "img": "img/878331ddbc97.webp",
    "source": "venue",
    "perf_dates": [
     "2027-01-30"
@@ -14406,7 +14332,7 @@
    "start": "2027-01-30",
    "end": "2027-01-30",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/d54c115512d4.webp",
+   "img": "img/878331ddbc97.webp",
    "source": "venue",
    "perf_dates": [
     "2027-01-30"
@@ -14428,7 +14354,7 @@
    "start": "2027-02-06",
    "end": "2027-02-06",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/d54c115512d4.webp",
+   "img": "img/878331ddbc97.webp",
    "source": "venue",
    "perf_dates": [
     "2027-02-06"
@@ -14450,7 +14376,7 @@
    "start": "2027-02-06",
    "end": "2027-02-06",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/d54c115512d4.webp",
+   "img": "img/878331ddbc97.webp",
    "source": "venue",
    "perf_dates": [
     "2027-02-06"
@@ -14472,7 +14398,7 @@
    "start": "2027-01-14",
    "end": "2027-01-14",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/d54c115512d4.webp",
+   "img": "img/878331ddbc97.webp",
    "source": "venue",
    "perf_dates": [
     "2027-01-14"
@@ -14494,7 +14420,7 @@
    "start": "2027-01-21",
    "end": "2027-01-21",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/d54c115512d4.webp",
+   "img": "img/878331ddbc97.webp",
    "source": "venue",
    "perf_dates": [
     "2027-01-21"
@@ -14516,7 +14442,7 @@
    "start": "2027-01-28",
    "end": "2027-01-28",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/d54c115512d4.webp",
+   "img": "img/878331ddbc97.webp",
    "source": "venue",
    "perf_dates": [
     "2027-01-28"
@@ -14538,7 +14464,7 @@
    "start": "2027-02-04",
    "end": "2027-02-04",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/d54c115512d4.webp",
+   "img": "img/878331ddbc97.webp",
    "source": "venue",
    "perf_dates": [
     "2027-02-04"
@@ -14560,7 +14486,7 @@
    "start": "2027-01-19",
    "end": "2027-01-19",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/d54c115512d4.webp",
+   "img": "img/878331ddbc97.webp",
    "source": "venue",
    "perf_dates": [
     "2027-01-19"
@@ -14582,7 +14508,7 @@
    "start": "2027-02-02",
    "end": "2027-02-02",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/d54c115512d4.webp",
+   "img": "img/878331ddbc97.webp",
    "source": "venue",
    "perf_dates": [
     "2027-02-02"
@@ -14604,7 +14530,7 @@
    "start": "2027-01-26",
    "end": "2027-01-26",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/d54c115512d4.webp",
+   "img": "img/878331ddbc97.webp",
    "source": "venue",
    "perf_dates": [
     "2027-01-26"
@@ -14626,7 +14552,7 @@
    "start": "2027-01-13",
    "end": "2027-01-13",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/d54c115512d4.webp",
+   "img": "img/878331ddbc97.webp",
    "source": "venue",
    "perf_dates": [
     "2027-01-13"
@@ -14648,7 +14574,7 @@
    "start": "2027-01-20",
    "end": "2027-01-20",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/d54c115512d4.webp",
+   "img": "img/878331ddbc97.webp",
    "source": "venue",
    "perf_dates": [
     "2027-01-20"
@@ -14670,7 +14596,7 @@
    "start": "2027-01-27",
    "end": "2027-01-27",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/d54c115512d4.webp",
+   "img": "img/878331ddbc97.webp",
    "source": "venue",
    "perf_dates": [
     "2027-01-27"
@@ -14692,7 +14618,7 @@
    "start": "2027-02-03",
    "end": "2027-02-03",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/d54c115512d4.webp",
+   "img": "img/878331ddbc97.webp",
    "source": "venue",
    "perf_dates": [
     "2027-02-03"
@@ -14714,7 +14640,7 @@
    "start": "2027-01-03",
    "end": "2027-12-12",
    "url": "https://www.sadlerswells.com/whats-on/the-snowman-2026/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -14782,7 +14708,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-07",
+   "start": "2026-12-08",
    "end": "2026-12-19",
    "url": "https://www.arcolatheatre.com/event/the-ugly-one/",
    "img": "img/ccdf3ac1251f.webp",
@@ -14851,28 +14777,6 @@
    "source": "venue",
    "perf_dates": [
     "2026-12-14"
-   ],
-   "schedule": {
-    "0": [
-     "19:00"
-    ]
-   },
-   "typical_times": []
-  },
-  {
-   "title": "The Ugly One — Mon 7 Dec 2026, 7:00pm",
-   "venue": "Arcola Theatre",
-   "area": "Dalston",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-07",
-   "end": "2026-12-07",
-   "url": "https://www.arcolatheatre.com/event/the-ugly-one/",
-   "img": "img/ccdf3ac1251f.webp",
-   "source": "venue",
-   "perf_dates": [
-    "2026-12-07"
    ],
    "schedule": {
     "0": [
@@ -15195,7 +15099,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-01-15",
+   "start": "2027-01-15",
    "end": "2027-12-31",
    "url": "https://www.hackneyempire.co.uk/events/theatre-re-week-long-intensive",
    "img": "img/93906dfef522.webp",
@@ -15655,7 +15559,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-07",
+   "start": "2026-12-08",
    "end": "2026-12-23",
    "url": "https://sohotheatre.com/events/vir-das-the-test-run/",
    "img": null,
@@ -15690,7 +15594,7 @@
    "start": "2027-01-03",
    "end": "2027-12-12",
    "url": "https://www.sadlerswells.com/whats-on/shimmering-production-islands/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -15739,7 +15643,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-07",
+   "start": "2026-12-08",
    "end": "2027-05-08",
    "url": "https://bridgetheatre.co.uk/en-GB/whats-on/musical",
    "img": null,
@@ -15758,7 +15662,7 @@
    "start": "2026-01-03",
    "end": "2026-12-12",
    "url": "https://www.sadlerswells.com/whats-on/page/2/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -15794,7 +15698,7 @@
    "start": "2026-01-03",
    "end": "2026-12-23",
    "url": "https://www.sadlerswells.com/whats-on/the-dance-floor-winter-adventures/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -15893,11 +15797,11 @@
    "area": "Hackney",
    "tier": "OWE",
    "kind": "show",
-   "type": "Play",
+   "type": "Opera",
    "start": "2027-03-19",
    "end": "2027-06-24",
    "url": "https://www.hackneyempire.co.uk/events/yasuke",
-   "img": "img/93a1f4e63d04.webp",
+   "img": "img/ee67e2efb0e3.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -15912,20 +15816,16 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-07",
+   "start": "2026-12-09",
    "end": "2026-12-10",
    "url": "https://kilntheatre.com/whats-on/you-can-see-everything/",
    "img": "img/6d740195e420.webp",
    "source": "venue",
    "perf_dates": [
-    "2026-12-07",
     "2026-12-09",
     "2026-12-10"
    ],
    "schedule": {
-    "0": [
-     "20:00"
-    ],
     "2": [
      "13:30",
      "19:45"
@@ -15986,7 +15886,7 @@
    "start": "2026-12-12",
    "end": "2027-12-12",
    "url": "https://www.sadlerswells.com/whats-on/ebony-scrooge-zoonation-2026/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
