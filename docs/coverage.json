@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08",
+ "generated": "2026-12-09",
  "venues_total": 131,
  "venues_with_url": 55,
  "venues_without_url": [
@@ -76,7 +76,6 @@
   "Wyndham's Theatre"
  ],
  "venue_errors": {
-  "Donmar Warehouse": "unreachable or blocked by robots.txt",
   "Young Vic": "unreachable or blocked by robots.txt",
   "Old Vic": "reachable but no events parsed (needs a custom adapter)",
   "National Theatre": "unreachable or blocked by robots.txt",
@@ -109,11 +108,11 @@
  },
  "events_per_venue": {
   "Almeida Theatre": 25,
-  "Arcola Theatre": 564,
+  "Arcola Theatre": 563,
   "Bush Theatre": 5,
   "Hampstead Theatre": 7,
-  "Kiln Theatre": 126,
-  "Donmar Warehouse": 0,
+  "Kiln Theatre": 125,
+  "Donmar Warehouse": 2,
   "Royal Court Theatre": 24,
   "Young Vic": 0,
   "Old Vic": 0,
@@ -142,10 +141,10 @@
   "Greenwich Theatre": 0,
   "Southbank Centre": 0,
   "Hoxton Hall": 0,
-  "Jacksons Lane": 8,
+  "Jacksons Lane": 7,
   "Southwark Playhouse Borough": 0,
   "Southwark Playhouse Elephant": 0,
-  "King's Head Theatre": 160,
+  "King's Head Theatre": 141,
   "Finborough Theatre": 0,
   "Theatre503": 0,
   "New Diorama Theatre": 1,
@@ -154,7 +153,7 @@
   "Jermyn Street Theatre": 13,
   "Gate Theatre": 0,
   "Union Theatre": 0,
-  "Camden People's Theatre": 3,
+  "Camden People's Theatre": 2,
   "Pleasance Theatre": 25,
   "Tabard Theatre": 0,
   "The Yard Theatre": 6,

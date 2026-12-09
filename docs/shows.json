@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-08",
- "count": 740,
+ "generated": "2026-12-09",
+ "count": 742,
  "shows": [
   {
    "title": "32 Peak Street",
@@ -862,7 +862,7 @@
    "tier": "FR",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-08",
+   "start": "2026-12-09",
    "end": "2027-02-07",
    "url": "https://www.jacksonslane.org.uk/whats-on/all-performances/",
    "img": "img/c97a8329c4f5.webp",
@@ -994,28 +994,6 @@
    ]
   },
   {
-   "title": "As Yet UnScene — New Writing Showcase Developed By Counterminers CIC and supported by Arts Council England",
-   "venue": "King's Head Theatre",
-   "area": "Islington",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-08",
-   "end": "2026-12-08",
-   "url": "https://kingsheadtheatre.com/whats-on/as-yet-unscene-zkl4",
-   "img": "img/c4db0c43cd61.webp",
-   "source": "venue",
-   "perf_dates": [
-    "2026-12-08"
-   ],
-   "schedule": {
-    "1": [
-     "19:00"
-    ]
-   },
-   "typical_times": []
-  },
-  {
    "title": "ATTENTION",
    "venue": "Bush Theatre",
    "area": "Shepherd's Bush",
@@ -1088,7 +1066,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-11-20",
+   "start": "2026-12-11",
    "end": "2026-12-31",
    "url": "https://www.stratfordeast.com/whats-on/category/bar-events/",
    "img": "img/cb18bff3ba18.webp",
@@ -1743,14 +1721,56 @@
    "typical_times": []
   },
   {
+   "title": "Born Yesterday — Written by Joe Venable and Rob Gathercole",
+   "venue": "King's Head Theatre",
+   "area": "Islington",
+   "tier": "FR",
+   "kind": "show",
+   "type": "Play",
+   "start": "2027-02-09",
+   "end": "2027-02-14",
+   "url": "https://kingsheadtheatre.com/whats-on/born-yesterday-l3lg",
+   "img": "img/37f07b39bda2.webp",
+   "source": "venue",
+   "perf_dates": [
+    "2027-02-09",
+    "2027-02-10",
+    "2027-02-11",
+    "2027-02-12",
+    "2027-02-13",
+    "2027-02-14"
+   ],
+   "schedule": {
+    "1": [
+     "20:30"
+    ],
+    "2": [
+     "20:30"
+    ],
+    "3": [
+     "20:30"
+    ],
+    "4": [
+     "20:30"
+    ],
+    "5": [
+     "19:30"
+    ],
+    "6": [
+     "19:30"
+    ]
+   },
+   "typical_times": []
+  },
+  {
    "title": "Calendar",
    "venue": "Royal Court Theatre",
    "area": "Sloane Square",
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-08",
-   "end": "2026-12-08",
+   "start": "2026-12-09",
+   "end": "2026-12-09",
    "url": "https://royalcourttheatre.com/whats-on/calendar",
    "img": "img/0105a856dcc0.webp",
    "source": "venue",
@@ -1765,8 +1785,8 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-08",
-   "end": "2026-12-08",
+   "start": "2026-12-09",
+   "end": "2026-12-09",
    "url": "https://www.hackneyempire.co.uk/whats-on/calendar",
    "img": "img/e211f476cdaa.webp",
    "source": "venue",
@@ -1775,21 +1795,24 @@
    "typical_times": []
   },
   {
-   "title": "Calendar, 8 Dec 2026",
+   "title": "Calendar, 9 Dec 2026",
    "venue": "Theatre Royal Stratford East",
    "area": "Stratford",
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-08",
-   "end": "2026-12-08",
+   "start": "2026-12-09",
+   "end": "2026-12-09",
    "url": "https://www.stratfordeast.com/whats-on/calendar/",
    "img": "img/cb18bff3ba18.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
    "typical_times": [
-    "10:30"
+    "10:00",
+    "13:30",
+    "19:00",
+    "20:00"
    ]
   },
   {
@@ -2086,13 +2109,12 @@
    "tier": "FR",
    "kind": "show",
    "type": "Panto",
-   "start": "2026-12-08",
+   "start": "2026-12-09",
    "end": "2027-01-03",
    "url": "https://kingsheadtheatre.com/whats-on/dick-whittington-and-his-cat-x9y6",
    "img": "img/ccdf30ded5a6.webp",
    "source": "venue",
    "perf_dates": [
-    "2026-12-08",
     "2026-12-09",
     "2026-12-12",
     "2026-12-13",
@@ -3691,24 +3713,6 @@
    "typical_times": []
   },
   {
-   "title": "Elephant",
-   "venue": "Jacksons Lane",
-   "area": "Highgate",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-01-23",
-   "end": "2027-01-23",
-   "url": "https://www.jacksonslane.org.uk/events/elephant/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "19:00"
-   ]
-  },
-  {
    "title": "Elsewhere",
    "venue": "Royal Court Theatre",
    "area": "Sloane Square",
@@ -3898,6 +3902,60 @@
    "typical_times": []
   },
   {
+   "title": "For Dolores — Written by Eva O’Connor",
+   "venue": "King's Head Theatre",
+   "area": "Islington",
+   "tier": "FR",
+   "kind": "show",
+   "type": "Play",
+   "start": "2027-03-31",
+   "end": "2027-04-17",
+   "url": "https://kingsheadtheatre.com/whats-on/for-dolores-n1vf",
+   "img": "img/979f80636796.webp",
+   "source": "venue",
+   "perf_dates": [
+    "2027-03-31",
+    "2027-04-01",
+    "2027-04-02",
+    "2027-04-03",
+    "2027-04-05",
+    "2027-04-06",
+    "2027-04-07",
+    "2027-04-08",
+    "2027-04-09",
+    "2027-04-10",
+    "2027-04-12",
+    "2027-04-13",
+    "2027-04-14",
+    "2027-04-15",
+    "2027-04-16",
+    "2027-04-17"
+   ],
+   "schedule": {
+    "0": [
+     "19:00"
+    ],
+    "1": [
+     "19:00"
+    ],
+    "2": [
+     "15:00",
+     "19:00"
+    ],
+    "3": [
+     "19:00"
+    ],
+    "4": [
+     "19:00"
+    ],
+    "5": [
+     "14:00",
+     "18:00"
+    ]
+   },
+   "typical_times": []
+  },
+  {
    "title": "Fourteen Again",
    "venue": "Menier Chocolate Factory",
    "area": "Southwark",
@@ -4051,24 +4109,6 @@
    ]
   },
   {
-   "title": "Hall Party",
-   "venue": "Royal Court Theatre",
-   "area": "Sloane Square",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-18",
-   "end": "2026-12-19",
-   "url": "https://royalcourttheatre.com/events/hall-party",
-   "img": "img/47b5914225aa.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "22:00"
-   ]
-  },
-  {
    "title": "Hamlet Family Workshop (5-8 years)",
    "venue": "Shakespeare's Globe",
    "area": "Bankside",
@@ -4114,6 +4154,28 @@
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
+   "typical_times": []
+  },
+  {
+   "title": "Holocaust Memorial Day: Schools' Theatre Project",
+   "venue": "Theatre Royal Stratford East",
+   "area": "Stratford",
+   "tier": "OWE",
+   "kind": "show",
+   "type": "Play",
+   "start": "2027-01-25",
+   "end": "2027-01-25",
+   "url": "https://www.stratfordeast.com/whats-on/hmd_schools_theatre_project/",
+   "img": null,
+   "source": "venue",
+   "perf_dates": [
+    "2027-01-25"
+   ],
+   "schedule": {
+    "0": [
+     "06:00"
+    ]
+   },
    "typical_times": []
   },
   {
@@ -6897,7 +6959,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-08",
+   "start": "2026-12-09",
    "end": "2026-12-09",
    "url": "https://sohotheatre.com/events/magic-singh-live/",
    "img": null,
@@ -6965,8 +7027,8 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-01-09",
-   "end": "2026-12-17",
+   "start": "2026-01-23",
+   "end": "2026-12-16",
    "url": "https://sohotheatre.com/events/max-olesker-making-the-cut/",
    "img": null,
    "source": "venue",
@@ -6974,7 +7036,6 @@
    "schedule": {},
    "typical_times": [
     "02:00",
-    "15:00",
     "18:45"
    ]
   },
@@ -7168,13 +7229,12 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-08",
+   "start": "2026-12-09",
    "end": "2027-01-09",
    "url": "https://kilntheatre.com/whats-on/nine-night/",
    "img": "img/51ea262e3781.webp",
    "source": "venue",
    "perf_dates": [
-    "2026-12-08",
     "2026-12-09",
     "2026-12-10",
     "2026-12-11",
@@ -7226,6 +7286,26 @@
    "typical_times": []
   },
   {
+   "title": "No Man's Land",
+   "venue": "Donmar Warehouse",
+   "area": "Covent Garden",
+   "tier": "OWE",
+   "kind": "show",
+   "type": "Play",
+   "start": "2026-02-20",
+   "end": "2027-04-10",
+   "url": "https://www.donmarwarehouse.com/events/no-mans-land",
+   "img": "img/79d99ae03a91.webp",
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "10:00",
+    "14:30",
+    "19:30"
+   ]
+  },
+  {
    "title": "Noises Off",
    "venue": "Theatre Royal Stratford East",
    "area": "Stratford",
@@ -7250,7 +7330,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-08",
+   "start": "2026-12-09",
    "end": "2026-12-12",
    "url": "https://sohotheatre.com/events/omar-badawy-guided-detour/",
    "img": null,
@@ -7459,7 +7539,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Musical",
-   "start": "2026-12-07",
+   "start": "2026-12-08",
    "end": "2027-05-08",
    "url": "https://bridgetheatre.co.uk/en-GB/event/musical/pride-tickets",
    "img": "img/d71e212af061.webp",
@@ -9221,6 +9301,28 @@
    ]
   },
   {
+   "title": "Robin Who? A Thief's Honour (Young Ensemble)",
+   "venue": "Theatre Royal Stratford East",
+   "area": "Stratford",
+   "tier": "OWE",
+   "kind": "show",
+   "type": "Play",
+   "start": "2026-12-16",
+   "end": "2026-12-16",
+   "url": "https://www.stratfordeast.com/whats-on/robin-who-a-thiefs-honour-young-ensemble/",
+   "img": null,
+   "source": "venue",
+   "perf_dates": [
+    "2026-12-16"
+   ],
+   "schedule": {
+    "2": [
+     "18:30"
+    ]
+   },
+   "typical_times": []
+  },
+  {
    "title": "Romeo and Juliet: GCSE Revision Boost",
    "venue": "Shakespeare's Globe",
    "area": "Bankside",
@@ -9270,95 +9372,6 @@
     "09:30",
     "17:30"
    ]
-  },
-  {
-   "title": "Saving Alan Turing — Written by Robert Khan and Tom Salinsky",
-   "venue": "King's Head Theatre",
-   "area": "Islington",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-04-22",
-   "end": "2027-05-30",
-   "url": "https://kingsheadtheatre.com/whats-on/saving-alan-turing-n1xf",
-   "img": "img/7420c32d1cba.webp",
-   "source": "venue",
-   "perf_dates": [
-    "2027-04-22",
-    "2027-04-23",
-    "2027-04-24",
-    "2027-04-25",
-    "2027-04-27",
-    "2027-04-28",
-    "2027-04-29",
-    "2027-04-30",
-    "2027-05-01",
-    "2027-05-02",
-    "2027-05-04",
-    "2027-05-05",
-    "2027-05-06",
-    "2027-05-07",
-    "2027-05-08",
-    "2027-05-09",
-    "2027-05-11",
-    "2027-05-12",
-    "2027-05-13",
-    "2027-05-14",
-    "2027-05-15",
-    "2027-05-16",
-    "2027-05-18",
-    "2027-05-19",
-    "2027-05-20",
-    "2027-05-21",
-    "2027-05-22",
-    "2027-05-23",
-    "2027-05-25",
-    "2027-05-26",
-    "2027-05-27",
-    "2027-05-28",
-    "2027-05-29",
-    "2027-05-30"
-   ],
-   "schedule": {
-    "1": [
-     "19:00"
-    ],
-    "2": [
-     "15:00",
-     "19:00"
-    ],
-    "3": [
-     "19:00"
-    ],
-    "4": [
-     "19:00"
-    ],
-    "5": [
-     "14:00",
-     "18:00"
-    ],
-    "6": [
-     "14:00",
-     "18:00"
-    ]
-   },
-   "typical_times": []
-  },
-  {
-   "title": "Self and Other Fictions: An Anthology",
-   "venue": "Camden People's Theatre",
-   "area": "Euston",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-08",
-   "end": "2026-12-08",
-   "url": "https://www.cptheatre.co.uk",
-   "img": "img/287a5510f949.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": []
   },
   {
    "title": "Shadow World",
@@ -10881,6 +10894,22 @@
    ]
   },
   {
+   "title": "Taylor Mac: Holiday Sauce",
+   "venue": "Soho Theatre",
+   "area": "Soho",
+   "tier": "OWE",
+   "kind": "show",
+   "type": "Play",
+   "start": "2026-12-23",
+   "end": "2026-12-23",
+   "url": "https://sohotheatre.com/events/taylor-mac-holiday-sauce/",
+   "img": null,
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": []
+  },
+  {
    "title": "TBA: Winner of The Windrush Prize",
    "venue": "Arcola Theatre",
    "area": "Dalston",
@@ -11745,6 +11774,24 @@
    "end": "2026-12-19",
    "url": "https://royalcourttheatre.com/events/afronauts",
    "img": "img/062db7da15a2.webp",
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "22:00"
+   ]
+  },
+  {
+   "title": "The Afronauts Dance Hall Party",
+   "venue": "Royal Court Theatre",
+   "area": "Sloane Square",
+   "tier": "OWE",
+   "kind": "show",
+   "type": "Dance",
+   "start": "2026-12-18",
+   "end": "2026-12-19",
+   "url": "https://royalcourttheatre.com/events/hall-party",
+   "img": "img/47b5914225aa.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -12742,6 +12789,22 @@
    "typical_times": []
   },
   {
+   "title": "The Fingerprint Bureau",
+   "venue": "Theatre Royal Stratford East",
+   "area": "Stratford",
+   "tier": "OWE",
+   "kind": "show",
+   "type": "Play",
+   "start": "2027-10-04",
+   "end": "2027-10-04",
+   "url": "https://www.stratfordeast.com/whats-on/the-fingerprint-bureau/",
+   "img": null,
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": []
+  },
+  {
    "title": "The Gruffalo",
    "venue": "Soho Theatre",
    "area": "Soho",
@@ -12796,26 +12859,24 @@
    "typical_times": []
   },
   {
-   "title": "The Lost Children of Tuam + Q&A",
-   "venue": "Kiln Theatre",
-   "area": "Kilburn",
+   "title": "The King's Ransom",
+   "venue": "Donmar Warehouse",
+   "area": "Covent Garden",
    "tier": "OWE",
-   "kind": "workshop",
-   "type": "Workshop",
-   "start": "2026-12-08",
-   "end": "2026-12-08",
-   "url": "https://kilntheatre.com/whats-on/the-lost-children-of-tuam-qa/",
-   "img": "img/a0e83612e406.webp",
+   "kind": "show",
+   "type": "Comedy",
+   "start": "2026-01-25",
+   "end": "2027-02-06",
+   "url": "https://www.donmarwarehouse.com/events/the-kings-ransom",
+   "img": "img/6f4172c0c68e.webp",
    "source": "venue",
-   "perf_dates": [
-    "2026-12-08"
-   ],
-   "schedule": {
-    "1": [
-     "19:00"
-    ]
-   },
-   "typical_times": []
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "10:00",
+    "14:30",
+    "19:30"
+   ]
   },
   {
    "title": "The LOve Book",
@@ -14050,7 +14111,7 @@
    "start": "2027-01-13",
    "end": "2027-02-06",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/878331ddbc97.webp",
+   "img": "img/6b1116e63f87.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -14068,7 +14129,7 @@
    "start": "2027-01-15",
    "end": "2027-01-15",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/878331ddbc97.webp",
+   "img": "img/6b1116e63f87.webp",
    "source": "venue",
    "perf_dates": [
     "2027-01-15"
@@ -14090,7 +14151,7 @@
    "start": "2027-01-22",
    "end": "2027-01-22",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/878331ddbc97.webp",
+   "img": "img/6b1116e63f87.webp",
    "source": "venue",
    "perf_dates": [
     "2027-01-22"
@@ -14112,7 +14173,7 @@
    "start": "2027-01-29",
    "end": "2027-01-29",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/878331ddbc97.webp",
+   "img": "img/6b1116e63f87.webp",
    "source": "venue",
    "perf_dates": [
     "2027-01-29"
@@ -14134,7 +14195,7 @@
    "start": "2027-02-05",
    "end": "2027-02-05",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/878331ddbc97.webp",
+   "img": "img/6b1116e63f87.webp",
    "source": "venue",
    "perf_dates": [
     "2027-02-05"
@@ -14156,7 +14217,7 @@
    "start": "2027-02-01",
    "end": "2027-02-01",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/878331ddbc97.webp",
+   "img": "img/6b1116e63f87.webp",
    "source": "venue",
    "perf_dates": [
     "2027-02-01"
@@ -14178,7 +14239,7 @@
    "start": "2027-01-18",
    "end": "2027-01-18",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/878331ddbc97.webp",
+   "img": "img/6b1116e63f87.webp",
    "source": "venue",
    "perf_dates": [
     "2027-01-18"
@@ -14200,7 +14261,7 @@
    "start": "2027-01-25",
    "end": "2027-01-25",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/878331ddbc97.webp",
+   "img": "img/6b1116e63f87.webp",
    "source": "venue",
    "perf_dates": [
     "2027-01-25"
@@ -14222,7 +14283,7 @@
    "start": "2027-01-16",
    "end": "2027-01-16",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/878331ddbc97.webp",
+   "img": "img/6b1116e63f87.webp",
    "source": "venue",
    "perf_dates": [
     "2027-01-16"
@@ -14244,7 +14305,7 @@
    "start": "2027-01-16",
    "end": "2027-01-16",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/878331ddbc97.webp",
+   "img": "img/6b1116e63f87.webp",
    "source": "venue",
    "perf_dates": [
     "2027-01-16"
@@ -14266,7 +14327,7 @@
    "start": "2027-01-23",
    "end": "2027-01-23",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/878331ddbc97.webp",
+   "img": "img/6b1116e63f87.webp",
    "source": "venue",
    "perf_dates": [
     "2027-01-23"
@@ -14288,7 +14349,7 @@
    "start": "2027-01-23",
    "end": "2027-01-23",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/878331ddbc97.webp",
+   "img": "img/6b1116e63f87.webp",
    "source": "venue",
    "perf_dates": [
     "2027-01-23"
@@ -14310,7 +14371,7 @@
    "start": "2027-01-30",
    "end": "2027-01-30",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/878331ddbc97.webp",
+   "img": "img/6b1116e63f87.webp",
    "source": "venue",
    "perf_dates": [
     "2027-01-30"
@@ -14332,7 +14393,7 @@
    "start": "2027-01-30",
    "end": "2027-01-30",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/878331ddbc97.webp",
+   "img": "img/6b1116e63f87.webp",
    "source": "venue",
    "perf_dates": [
     "2027-01-30"
@@ -14354,7 +14415,7 @@
    "start": "2027-02-06",
    "end": "2027-02-06",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/878331ddbc97.webp",
+   "img": "img/6b1116e63f87.webp",
    "source": "venue",
    "perf_dates": [
     "2027-02-06"
@@ -14376,7 +14437,7 @@
    "start": "2027-02-06",
    "end": "2027-02-06",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/878331ddbc97.webp",
+   "img": "img/6b1116e63f87.webp",
    "source": "venue",
    "perf_dates": [
     "2027-02-06"
@@ -14398,7 +14459,7 @@
    "start": "2027-01-14",
    "end": "2027-01-14",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/878331ddbc97.webp",
+   "img": "img/6b1116e63f87.webp",
    "source": "venue",
    "perf_dates": [
     "2027-01-14"
@@ -14420,7 +14481,7 @@
    "start": "2027-01-21",
    "end": "2027-01-21",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/878331ddbc97.webp",
+   "img": "img/6b1116e63f87.webp",
    "source": "venue",
    "perf_dates": [
     "2027-01-21"
@@ -14442,7 +14503,7 @@
    "start": "2027-01-28",
    "end": "2027-01-28",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/878331ddbc97.webp",
+   "img": "img/6b1116e63f87.webp",
    "source": "venue",
    "perf_dates": [
     "2027-01-28"
@@ -14464,7 +14525,7 @@
    "start": "2027-02-04",
    "end": "2027-02-04",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/878331ddbc97.webp",
+   "img": "img/6b1116e63f87.webp",
    "source": "venue",
    "perf_dates": [
     "2027-02-04"
@@ -14486,7 +14547,7 @@
    "start": "2027-01-19",
    "end": "2027-01-19",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/878331ddbc97.webp",
+   "img": "img/6b1116e63f87.webp",
    "source": "venue",
    "perf_dates": [
     "2027-01-19"
@@ -14508,7 +14569,7 @@
    "start": "2027-02-02",
    "end": "2027-02-02",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/878331ddbc97.webp",
+   "img": "img/6b1116e63f87.webp",
    "source": "venue",
    "perf_dates": [
     "2027-02-02"
@@ -14530,7 +14591,7 @@
    "start": "2027-01-26",
    "end": "2027-01-26",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/878331ddbc97.webp",
+   "img": "img/6b1116e63f87.webp",
    "source": "venue",
    "perf_dates": [
     "2027-01-26"
@@ -14552,7 +14613,7 @@
    "start": "2027-01-13",
    "end": "2027-01-13",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/878331ddbc97.webp",
+   "img": "img/6b1116e63f87.webp",
    "source": "venue",
    "perf_dates": [
     "2027-01-13"
@@ -14574,7 +14635,7 @@
    "start": "2027-01-20",
    "end": "2027-01-20",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/878331ddbc97.webp",
+   "img": "img/6b1116e63f87.webp",
    "source": "venue",
    "perf_dates": [
     "2027-01-20"
@@ -14596,7 +14657,7 @@
    "start": "2027-01-27",
    "end": "2027-01-27",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/878331ddbc97.webp",
+   "img": "img/6b1116e63f87.webp",
    "source": "venue",
    "perf_dates": [
     "2027-01-27"
@@ -14618,7 +14679,7 @@
    "start": "2027-02-03",
    "end": "2027-02-03",
    "url": "https://www.arcolatheatre.com/event/the-shroud-maker/",
-   "img": "img/878331ddbc97.webp",
+   "img": "img/6b1116e63f87.webp",
    "source": "venue",
    "perf_dates": [
     "2027-02-03"
@@ -14687,7 +14748,7 @@
    "tier": "FR",
    "kind": "show",
    "type": "Comedy",
-   "start": "2026-12-08",
+   "start": "2026-12-09",
    "end": "2026-12-13",
    "url": "https://www.jacksonslane.org.uk/events/the-three-little-pigs/",
    "img": null,
@@ -14708,7 +14769,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-08",
+   "start": "2026-12-09",
    "end": "2026-12-19",
    "url": "https://www.arcolatheatre.com/event/the-ugly-one/",
    "img": "img/ccdf3ac1251f.webp",
@@ -14931,28 +14992,6 @@
    "source": "venue",
    "perf_dates": [
     "2026-12-15"
-   ],
-   "schedule": {
-    "1": [
-     "19:00"
-    ]
-   },
-   "typical_times": []
-  },
-  {
-   "title": "The Ugly One — Tue 8 Dec 2026, 7:00pm",
-   "venue": "Arcola Theatre",
-   "area": "Dalston",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-08",
-   "end": "2026-12-08",
-   "url": "https://www.arcolatheatre.com/event/the-ugly-one/",
-   "img": "img/ccdf3ac1251f.webp",
-   "source": "venue",
-   "perf_dates": [
-    "2026-12-08"
    ],
    "schedule": {
     "1": [
@@ -15559,14 +15598,16 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-08",
+   "start": "2026-12-09",
    "end": "2026-12-23",
    "url": "https://sohotheatre.com/events/vir-das-the-test-run/",
    "img": null,
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
-   "typical_times": []
+   "typical_times": [
+    "21:00"
+   ]
   },
   {
    "title": "Virtually Intimate",
@@ -15643,7 +15684,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-08",
+   "start": "2026-12-09",
    "end": "2027-05-08",
    "url": "https://bridgetheatre.co.uk/en-GB/whats-on/musical",
    "img": null,
@@ -15733,7 +15774,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-12-11",
-   "end": "2026-12-17",
+   "end": "2027-01-22",
    "url": "https://royalcourttheatre.com/whats-on/category/writers",
    "img": "img/ef0e9bd6f004.webp",
    "source": "venue",
@@ -15749,7 +15790,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-12-11",
-   "end": "2026-12-11",
+   "end": "2027-01-22",
    "url": "https://royalcourttheatre.com/events/writers-card-career-surgeries-in-person",
    "img": "img/2a71ecaae45f.webp",
    "source": "venue",
@@ -15765,7 +15806,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-12-11",
-   "end": "2026-12-11",
+   "end": "2027-01-22",
    "url": "https://royalcourttheatre.com/events/writers-card-career-surgeries-on-zoom",
    "img": "img/2a71ecaae45f.webp",
    "source": "venue",
@@ -15781,15 +15822,13 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-12-17",
-   "end": "2026-12-17",
+   "end": "2027-01-07",
    "url": "https://royalcourttheatre.com/events/writers-card-zoom-focus-sessions",
    "img": "img/1cb1a80867a9.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
-   "typical_times": [
-    "08:00"
-   ]
+   "typical_times": []
   },
   {
    "title": "Yasuke",

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08",
+ "generated": "2026-12-09",
  "note": "Items left off the site as films or non-theatre. If one is wrong, add it to scraper/overrides.csv with action 'show'.",
  "items": [
   {
@@ -22,13 +22,6 @@
    "kind": "other",
    "reason": "music/exhibition wording",
    "url": "https://www.shakespearesglobe.com/whats-on/guided-tour-pride/"
-  },
-  {
-   "title": "A Very Sheeps Christmas",
-   "venue": "Soho Theatre",
-   "kind": "other",
-   "reason": "music/exhibition wording",
-   "url": "https://sohotheatre.com/events/a-very-sheeps-christmas-live-in-concert-2/"
   },
   {
    "title": "Family Concert",

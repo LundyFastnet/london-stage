@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08",
+ "generated": "2026-12-09",
  "venues": [
   {
    "name": "Adelphi Theatre",
@@ -335,7 +335,7 @@
    "tier": "OWE",
    "area": "Dalston",
    "url": "https://www.arcolatheatre.com",
-   "count": 558
+   "count": 557
   },
   {
    "name": "Bush Theatre",
@@ -356,14 +356,14 @@
    "tier": "OWE",
    "area": "Kilburn",
    "url": "https://kilntheatre.com",
-   "count": 7
+   "count": 6
   },
   {
    "name": "Donmar Warehouse",
    "tier": "OWE",
    "area": "Covent Garden",
    "url": "https://www.donmarwarehouse.com",
-   "count": 0
+   "count": 2
   },
   {
    "name": "Royal Court Theatre",
@@ -454,7 +454,7 @@
    "tier": "OWE",
    "area": "Stratford",
    "url": "https://www.stratfordeast.com",
-   "count": 9
+   "count": 12
   },
   {
    "name": "Hackney Empire",
@@ -489,7 +489,7 @@
    "tier": "OWE",
    "area": "Soho",
    "url": "https://sohotheatre.com",
-   "count": 20
+   "count": 21
   },
   {
    "name": "Soho Theatre Walthamstow",
@@ -608,7 +608,7 @@
    "tier": "FR",
    "area": "Highgate",
    "url": "https://www.jacksonslane.org.uk",
-   "count": 8
+   "count": 7
   },
   {
    "name": "Southwark Playhouse Borough",
@@ -692,7 +692,7 @@
    "tier": "FR",
    "area": "Euston",
    "url": "https://www.cptheatre.co.uk",
-   "count": 3
+   "count": 2
   },
   {
    "name": "Pleasance Theatre",
