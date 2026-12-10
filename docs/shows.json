@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-09",
- "count": 742,
+ "generated": "2026-12-10",
+ "count": 728,
  "shows": [
   {
    "title": "32 Peak Street",
@@ -724,20 +724,15 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-09",
+   "start": "2026-12-10",
    "end": "2026-12-10",
    "url": "https://kilntheatre.com/whats-on/a-talent-for-murder/",
    "img": "img/703b41e64298.webp",
    "source": "venue",
    "perf_dates": [
-    "2026-12-09",
     "2026-12-10"
    ],
    "schedule": {
-    "2": [
-     "11:00",
-     "17:00"
-    ],
     "3": [
      "20:30"
     ]
@@ -862,7 +857,7 @@
    "tier": "FR",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-09",
+   "start": "2026-12-10",
    "end": "2027-02-07",
    "url": "https://www.jacksonslane.org.uk/whats-on/all-performances/",
    "img": "img/c97a8329c4f5.webp",
@@ -1035,7 +1030,7 @@
    "start": "2027-01-03",
    "end": "2027-12-12",
    "url": "https://www.sadlerswells.com/whats-on/bad-boys-of-bollywood/",
-   "img": "img/934634d14a54.webp",
+   "img": "img/2cc67d1056e6.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -1721,56 +1716,14 @@
    "typical_times": []
   },
   {
-   "title": "Born Yesterday — Written by Joe Venable and Rob Gathercole",
-   "venue": "King's Head Theatre",
-   "area": "Islington",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-02-09",
-   "end": "2027-02-14",
-   "url": "https://kingsheadtheatre.com/whats-on/born-yesterday-l3lg",
-   "img": "img/37f07b39bda2.webp",
-   "source": "venue",
-   "perf_dates": [
-    "2027-02-09",
-    "2027-02-10",
-    "2027-02-11",
-    "2027-02-12",
-    "2027-02-13",
-    "2027-02-14"
-   ],
-   "schedule": {
-    "1": [
-     "20:30"
-    ],
-    "2": [
-     "20:30"
-    ],
-    "3": [
-     "20:30"
-    ],
-    "4": [
-     "20:30"
-    ],
-    "5": [
-     "19:30"
-    ],
-    "6": [
-     "19:30"
-    ]
-   },
-   "typical_times": []
-  },
-  {
    "title": "Calendar",
    "venue": "Royal Court Theatre",
    "area": "Sloane Square",
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-09",
-   "end": "2026-12-09",
+   "start": "2026-12-10",
+   "end": "2026-12-10",
    "url": "https://royalcourttheatre.com/whats-on/calendar",
    "img": "img/0105a856dcc0.webp",
    "source": "venue",
@@ -1785,8 +1738,8 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-09",
-   "end": "2026-12-09",
+   "start": "2026-12-10",
+   "end": "2026-12-10",
    "url": "https://www.hackneyempire.co.uk/whats-on/calendar",
    "img": "img/e211f476cdaa.webp",
    "source": "venue",
@@ -1795,14 +1748,14 @@
    "typical_times": []
   },
   {
-   "title": "Calendar, 9 Dec 2026",
+   "title": "Calendar, 10 Dec 2026",
    "venue": "Theatre Royal Stratford East",
    "area": "Stratford",
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-09",
-   "end": "2026-12-09",
+   "start": "2026-12-10",
+   "end": "2026-12-10",
    "url": "https://www.stratfordeast.com/whats-on/calendar/",
    "img": "img/cb18bff3ba18.webp",
    "source": "venue",
@@ -1810,9 +1763,7 @@
    "schedule": {},
    "typical_times": [
     "10:00",
-    "13:30",
-    "19:00",
-    "20:00"
+    "14:00"
    ]
   },
   {
@@ -1825,7 +1776,7 @@
    "start": "2027-01-03",
    "end": "2027-12-12",
    "url": "https://www.sadlerswells.com/whats-on/chara-kotsali-amusement-phase/",
-   "img": "img/934634d14a54.webp",
+   "img": "img/2cc67d1056e6.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -1876,7 +1827,7 @@
    "start": "2026-01-08",
    "end": "2027-12-12",
    "url": "https://www.sadlerswells.com/whats-on/culture-club-2026/",
-   "img": "img/934634d14a54.webp",
+   "img": "img/2cc67d1056e6.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -1985,7 +1936,7 @@
    "start": "2027-01-03",
    "end": "2027-12-12",
    "url": "https://www.sadlerswells.com/whats-on/pontes-ferreira-repertorio-n3/",
-   "img": "img/934634d14a54.webp",
+   "img": "img/2cc67d1056e6.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -2053,165 +2004,23 @@
    ]
   },
   {
-   "title": "Diana: The Untold and Untrue Story — Written by Linus Karp",
-   "venue": "King's Head Theatre",
-   "area": "Islington",
-   "tier": "FR",
+   "title": "Dial Medicine For Murder",
+   "venue": "Theatre Royal Stratford East",
+   "area": "Stratford",
+   "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2027-01-19",
-   "end": "2027-01-31",
-   "url": "https://kingsheadtheatre.com/whats-on/diana-the-untold-and-untrue-story-sg52",
-   "img": "img/550ec90b9133.webp",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "url": "https://www.stratfordeast.com/whats-on/dial-medicine-for-murder/",
+   "img": null,
    "source": "venue",
    "perf_dates": [
-    "2027-01-19",
-    "2027-01-20",
-    "2027-01-21",
-    "2027-01-22",
-    "2027-01-23",
-    "2027-01-24",
-    "2027-01-26",
-    "2027-01-27",
-    "2027-01-28",
-    "2027-01-29",
-    "2027-01-30",
-    "2027-01-31"
+    "2027-01-23"
    ],
    "schedule": {
-    "1": [
-     "19:00"
-    ],
-    "2": [
-     "19:00"
-    ],
-    "3": [
-     "19:00"
-    ],
-    "4": [
-     "19:00",
-     "21:00"
-    ],
     "5": [
-     "18:00",
-     "20:00"
-    ],
-    "6": [
-     "18:00"
-    ]
-   },
-   "typical_times": []
-  },
-  {
-   "title": "Dick Whittington and His Cat",
-   "venue": "King's Head Theatre",
-   "area": "Islington",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Panto",
-   "start": "2026-12-09",
-   "end": "2027-01-03",
-   "url": "https://kingsheadtheatre.com/whats-on/dick-whittington-and-his-cat-x9y6",
-   "img": "img/ccdf30ded5a6.webp",
-   "source": "venue",
-   "perf_dates": [
-    "2026-12-09",
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-15",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23",
-    "2026-12-24",
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2027-01-02",
-    "2027-01-03"
-   ],
-   "schedule": {
-    "0": [
-     "12:00",
-     "14:00",
-     "17:00",
-     "18:00"
-    ],
-    "1": [
-     "10:00",
-     "12:00",
-     "14:00",
-     "17:00",
-     "18:00"
-    ],
-    "2": [
-     "10:00",
-     "12:00",
-     "14:00",
-     "17:00"
-    ],
-    "3": [
-     "11:00",
-     "15:00"
-    ],
-    "5": [
-     "13:00",
-     "15:00"
-    ],
-    "6": [
-     "13:00",
-     "17:00"
-    ]
-   },
-   "typical_times": []
-  },
-  {
-   "title": "Dick Whittington: Adults Only — Our 2026/7 Adults Only panto!",
-   "venue": "King's Head Theatre",
-   "area": "Islington",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Panto",
-   "start": "2026-12-10",
-   "end": "2027-01-02",
-   "url": "https://kingsheadtheatre.com/whats-on/dick-whittington-adults-only-5tkn",
-   "img": "img/e76b2079b528.webp",
-   "source": "venue",
-   "perf_dates": [
-    "2026-12-10",
-    "2026-12-11",
-    "2026-12-12",
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-19",
-    "2026-12-22",
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-30",
-    "2027-01-02"
-   ],
-   "schedule": {
-    "1": [
-     "19:00"
-    ],
-    "2": [
-     "19:00"
-    ],
-    "3": [
-     "19:00"
-    ],
-    "4": [
-     "19:00"
-    ],
-    "5": [
-     "18:00",
-     "20:00"
-    ],
-    "6": [
-     "18:00"
+     "19:30"
     ]
    },
    "typical_times": []
@@ -3791,7 +3600,7 @@
    "start": "2026-01-03",
    "end": "2026-12-17",
    "url": "https://www.sadlerswells.com/whats-on/family-freestyle-sadlers-wells-east-2027/",
-   "img": "img/934634d14a54.webp",
+   "img": "img/2cc67d1056e6.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -3799,70 +3608,6 @@
     "10:00",
     "11:00"
    ]
-  },
-  {
-   "title": "Fault — Written by Tom Ratcliffe",
-   "venue": "King's Head Theatre",
-   "area": "Islington",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-03-03",
-   "end": "2027-03-28",
-   "url": "https://kingsheadtheatre.com/whats-on/fault-rjq7",
-   "img": "img/ba22dfcb292e.webp",
-   "source": "venue",
-   "perf_dates": [
-    "2027-03-03",
-    "2027-03-04",
-    "2027-03-05",
-    "2027-03-06",
-    "2027-03-08",
-    "2027-03-10",
-    "2027-03-11",
-    "2027-03-12",
-    "2027-03-13",
-    "2027-03-14",
-    "2027-03-16",
-    "2027-03-17",
-    "2027-03-18",
-    "2027-03-19",
-    "2027-03-20",
-    "2027-03-21",
-    "2027-03-23",
-    "2027-03-24",
-    "2027-03-25",
-    "2027-03-26",
-    "2027-03-27",
-    "2027-03-28"
-   ],
-   "schedule": {
-    "0": [
-     "19:00"
-    ],
-    "1": [
-     "19:00"
-    ],
-    "2": [
-     "15:00",
-     "19:00"
-    ],
-    "3": [
-     "19:00"
-    ],
-    "4": [
-     "19:00"
-    ],
-    "5": [
-     "14:00",
-     "18:00"
-    ],
-    "6": [
-     "14:00",
-     "18:00"
-    ]
-   },
-   "typical_times": []
   },
   {
    "title": "Festive Soft Play",
@@ -3902,60 +3647,6 @@
    "typical_times": []
   },
   {
-   "title": "For Dolores — Written by Eva O’Connor",
-   "venue": "King's Head Theatre",
-   "area": "Islington",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-03-31",
-   "end": "2027-04-17",
-   "url": "https://kingsheadtheatre.com/whats-on/for-dolores-n1vf",
-   "img": "img/979f80636796.webp",
-   "source": "venue",
-   "perf_dates": [
-    "2027-03-31",
-    "2027-04-01",
-    "2027-04-02",
-    "2027-04-03",
-    "2027-04-05",
-    "2027-04-06",
-    "2027-04-07",
-    "2027-04-08",
-    "2027-04-09",
-    "2027-04-10",
-    "2027-04-12",
-    "2027-04-13",
-    "2027-04-14",
-    "2027-04-15",
-    "2027-04-16",
-    "2027-04-17"
-   ],
-   "schedule": {
-    "0": [
-     "19:00"
-    ],
-    "1": [
-     "19:00"
-    ],
-    "2": [
-     "15:00",
-     "19:00"
-    ],
-    "3": [
-     "19:00"
-    ],
-    "4": [
-     "19:00"
-    ],
-    "5": [
-     "14:00",
-     "18:00"
-    ]
-   },
-   "typical_times": []
-  },
-  {
    "title": "Fourteen Again",
    "venue": "Menier Chocolate Factory",
    "area": "Southwark",
@@ -3972,36 +3663,6 @@
    "typical_times": []
   },
   {
-   "title": "Furniture Boys — Written by Emily Weitzman",
-   "venue": "King's Head Theatre",
-   "area": "Islington",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-02-25",
-   "end": "2027-02-27",
-   "url": "https://kingsheadtheatre.com/whats-on/furniture-boys-5cvn",
-   "img": "img/399dc8170a7e.webp",
-   "source": "venue",
-   "perf_dates": [
-    "2027-02-25",
-    "2027-02-26",
-    "2027-02-27"
-   ],
-   "schedule": {
-    "3": [
-     "19:00"
-    ],
-    "4": [
-     "19:00"
-    ],
-    "5": [
-     "18:00"
-    ]
-   },
-   "typical_times": []
-  },
-  {
    "title": "Gecko",
    "venue": "Sadler's Wells",
    "area": "Islington",
@@ -4011,7 +3672,7 @@
    "start": "2027-01-03",
    "end": "2027-12-12",
    "url": "https://www.sadlerswells.com/whats-on/gecko-kin/",
-   "img": "img/934634d14a54.webp",
+   "img": "img/2cc67d1056e6.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -4052,44 +3713,6 @@
    ]
   },
   {
-   "title": "GOD IS A WOMAN THE MUSICAL — By Luisa Omielan",
-   "venue": "King's Head Theatre",
-   "area": "Islington",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Musical",
-   "start": "2027-01-05",
-   "end": "2027-01-09",
-   "url": "https://kingsheadtheatre.com/whats-on/god-is-a-woman-the-musical-nckf",
-   "img": "img/a7d2e9369f6e.webp",
-   "source": "venue",
-   "perf_dates": [
-    "2027-01-05",
-    "2027-01-06",
-    "2027-01-07",
-    "2027-01-08",
-    "2027-01-09"
-   ],
-   "schedule": {
-    "1": [
-     "19:00"
-    ],
-    "2": [
-     "19:00"
-    ],
-    "3": [
-     "19:00"
-    ],
-    "4": [
-     "19:00"
-    ],
-    "5": [
-     "19:00"
-    ]
-   },
-   "typical_times": []
-  },
-  {
    "title": "Graham Technique Class with Laurel Dalley Smith",
    "venue": "Sadler's Wells",
    "area": "Islington",
@@ -4099,7 +3722,7 @@
    "start": "2026-01-03",
    "end": "2026-12-12",
    "url": "https://www.sadlerswells.com/whats-on/graham-technique-class-l-d-smith/",
-   "img": "img/934634d14a54.webp",
+   "img": "img/2cc67d1056e6.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -4174,32 +3797,6 @@
    "schedule": {
     "0": [
      "06:00"
-    ]
-   },
-   "typical_times": []
-  },
-  {
-   "title": "how to live a jellicle life: life lessons from the 2019 hit movie musical ‘cats’ — Written by Linus Karp",
-   "venue": "King's Head Theatre",
-   "area": "Islington",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Musical",
-   "start": "2027-01-27",
-   "end": "2027-01-28",
-   "url": "https://kingsheadtheatre.com/whats-on/how-to-live-a-jellicle-life-life-lessons-from-the-2019-hit-movie-musical-cats-q7ft",
-   "img": "img/1f388204130f.webp",
-   "source": "venue",
-   "perf_dates": [
-    "2027-01-27",
-    "2027-01-28"
-   ],
-   "schedule": {
-    "2": [
-     "21:00"
-    ],
-    "3": [
-     "21:00"
     ]
    },
    "typical_times": []
@@ -5279,7 +4876,7 @@
    "start": "2026-01-03",
    "end": "2026-12-12",
    "url": "https://www.sadlerswells.com/whats-on/lecole-de-ballet-classique/",
-   "img": "img/934634d14a54.webp",
+   "img": "img/2cc67d1056e6.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -6953,24 +6550,6 @@
    "typical_times": []
   },
   {
-   "title": "Magic Singh: Live",
-   "venue": "Soho Theatre",
-   "area": "Soho",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-09",
-   "end": "2026-12-09",
-   "url": "https://sohotheatre.com/events/magic-singh-live/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "19:15"
-   ]
-  },
-  {
    "title": "Man to Man (Berliner Ensemble)",
    "venue": "Royal Court Theatre",
    "area": "Sloane Square",
@@ -6996,7 +6575,7 @@
    "start": "2026-01-20",
    "end": "2027-12-12",
    "url": "https://www.sadlerswells.com/whats-on/martha-graham-dance-programme-a/",
-   "img": "img/934634d14a54.webp",
+   "img": "img/2cc67d1056e6.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -7012,7 +6591,7 @@
    "start": "2026-01-09",
    "end": "2027-12-12",
    "url": "https://www.sadlerswells.com/whats-on/matthew-bournes-new-adventures-cinderella/",
-   "img": "img/934634d14a54.webp",
+   "img": "img/2cc67d1056e6.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -7113,7 +6692,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Comedy",
-   "start": "2026-02-06",
+   "start": "2026-07-10",
    "end": "2027-02-06",
    "url": "https://www.hampsteadtheatre.com/production/mother-russia/",
    "img": "img/89fa816e6a41.webp",
@@ -7183,28 +6762,6 @@
    ]
   },
   {
-   "title": "Nice N' Spiky Presents Milton Jones",
-   "venue": "Theatre Royal Stratford East",
-   "area": "Stratford",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-09",
-   "end": "2026-12-09",
-   "url": "https://www.stratfordeast.com/whats-on/nice-n-spiky-presents-milton-jones/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [
-    "2026-12-09"
-   ],
-   "schedule": {
-    "2": [
-     "20:00"
-    ]
-   },
-   "typical_times": []
-  },
-  {
    "title": "Nina Conti’s Christmas Cabaret",
    "venue": "Soho Theatre",
    "area": "Soho",
@@ -7229,13 +6786,12 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-09",
+   "start": "2026-12-10",
    "end": "2027-01-09",
    "url": "https://kilntheatre.com/whats-on/nine-night/",
    "img": "img/51ea262e3781.webp",
    "source": "venue",
    "perf_dates": [
-    "2026-12-09",
     "2026-12-10",
     "2026-12-11",
     "2026-12-12",
@@ -7267,7 +6823,6 @@
      "19:30"
     ],
     "2": [
-     "13:30",
      "14:30",
      "19:30"
     ],
@@ -7284,26 +6839,6 @@
     ]
    },
    "typical_times": []
-  },
-  {
-   "title": "No Man's Land",
-   "venue": "Donmar Warehouse",
-   "area": "Covent Garden",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-02-20",
-   "end": "2027-04-10",
-   "url": "https://www.donmarwarehouse.com/events/no-mans-land",
-   "img": "img/79d99ae03a91.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "10:00",
-    "14:30",
-    "19:30"
-   ]
   },
   {
    "title": "Noises Off",
@@ -7330,7 +6865,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-09",
+   "start": "2026-12-10",
    "end": "2026-12-12",
    "url": "https://sohotheatre.com/events/omar-badawy-guided-detour/",
    "img": null,
@@ -7539,7 +7074,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Musical",
-   "start": "2026-12-08",
+   "start": "2026-12-09",
    "end": "2027-05-08",
    "url": "https://bridgetheatre.co.uk/en-GB/event/musical/pride-tickets",
    "img": "img/d71e212af061.webp",
@@ -8360,7 +7895,7 @@
    "start": "2027-01-03",
    "end": "2027-12-12",
    "url": "https://www.sadlerswells.com/whats-on/pwc-panto-snow-white/",
-   "img": "img/934634d14a54.webp",
+   "img": "img/2cc67d1056e6.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -10080,62 +9615,6 @@
    ]
   },
   {
-   "title": "Stand Up If You're Here Tonight — Written and directed by John Kolvenbach",
-   "venue": "King's Head Theatre",
-   "area": "Islington",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-02-03",
-   "end": "2027-02-21",
-   "url": "https://kingsheadtheatre.com/whats-on/stand-up-if-you-re-here-tonight-12br",
-   "img": "img/fb89996371e6.webp",
-   "source": "venue",
-   "perf_dates": [
-    "2027-02-03",
-    "2027-02-04",
-    "2027-02-05",
-    "2027-02-06",
-    "2027-02-07",
-    "2027-02-09",
-    "2027-02-10",
-    "2027-02-11",
-    "2027-02-12",
-    "2027-02-13",
-    "2027-02-14",
-    "2027-02-16",
-    "2027-02-17",
-    "2027-02-18",
-    "2027-02-19",
-    "2027-02-20",
-    "2027-02-21"
-   ],
-   "schedule": {
-    "1": [
-     "19:00"
-    ],
-    "2": [
-     "15:00",
-     "19:00"
-    ],
-    "3": [
-     "19:00"
-    ],
-    "4": [
-     "19:00"
-    ],
-    "5": [
-     "14:00",
-     "18:00"
-    ],
-    "6": [
-     "14:00",
-     "18:00"
-    ]
-   },
-   "typical_times": []
-  },
-  {
    "title": "Sticky",
    "venue": "Arcola Theatre",
    "area": "Dalston",
@@ -10867,7 +10346,7 @@
    "start": "2026-01-29",
    "end": "2027-12-12",
    "url": "https://www.sadlerswells.com/whats-on/stopgap-dance-company-lived-fiction/",
-   "img": "img/934634d14a54.webp",
+   "img": "img/2cc67d1056e6.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -11859,7 +11338,7 @@
    "start": "2026-01-03",
    "end": "2026-12-16",
    "url": "https://www.sadlerswells.com/whats-on/the-dance-floor-the-big-festive-boogie/",
-   "img": "img/934634d14a54.webp",
+   "img": "img/2cc67d1056e6.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -12859,26 +12338,6 @@
    "typical_times": []
   },
   {
-   "title": "The King's Ransom",
-   "venue": "Donmar Warehouse",
-   "area": "Covent Garden",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Comedy",
-   "start": "2026-01-25",
-   "end": "2027-02-06",
-   "url": "https://www.donmarwarehouse.com/events/the-kings-ransom",
-   "img": "img/6f4172c0c68e.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "10:00",
-    "14:30",
-    "19:30"
-   ]
-  },
-  {
    "title": "The LOve Book",
    "venue": "Sadler's Wells",
    "area": "Islington",
@@ -12888,7 +12347,7 @@
    "start": "2027-01-03",
    "end": "2027-12-12",
    "url": "https://www.sadlerswells.com/whats-on/the-love-book/",
-   "img": "img/934634d14a54.webp",
+   "img": "img/2cc67d1056e6.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -14701,7 +14160,7 @@
    "start": "2027-01-03",
    "end": "2027-12-12",
    "url": "https://www.sadlerswells.com/whats-on/the-snowman-2026/",
-   "img": "img/934634d14a54.webp",
+   "img": "img/2cc67d1056e6.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -14748,7 +14207,7 @@
    "tier": "FR",
    "kind": "show",
    "type": "Comedy",
-   "start": "2026-12-09",
+   "start": "2026-12-10",
    "end": "2026-12-13",
    "url": "https://www.jacksonslane.org.uk/events/the-three-little-pigs/",
    "img": null,
@@ -14769,7 +14228,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-09",
+   "start": "2026-12-10",
    "end": "2026-12-19",
    "url": "https://www.arcolatheatre.com/event/the-ugly-one/",
    "img": "img/ccdf3ac1251f.webp",
@@ -15014,28 +14473,6 @@
    "source": "venue",
    "perf_dates": [
     "2026-12-16"
-   ],
-   "schedule": {
-    "2": [
-     "19:00"
-    ]
-   },
-   "typical_times": []
-  },
-  {
-   "title": "The Ugly One — Wed 9 Dec 2026, 7:00pm",
-   "venue": "Arcola Theatre",
-   "area": "Dalston",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-09",
-   "end": "2026-12-09",
-   "url": "https://www.arcolatheatre.com/event/the-ugly-one/",
-   "img": "img/ccdf3ac1251f.webp",
-   "source": "venue",
-   "perf_dates": [
-    "2026-12-09"
    ],
    "schedule": {
     "2": [
@@ -15598,7 +15035,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-09",
+   "start": "2026-12-10",
    "end": "2026-12-23",
    "url": "https://sohotheatre.com/events/vir-das-the-test-run/",
    "img": null,
@@ -15635,7 +15072,7 @@
    "start": "2027-01-03",
    "end": "2027-12-12",
    "url": "https://www.sadlerswells.com/whats-on/shimmering-production-islands/",
-   "img": "img/934634d14a54.webp",
+   "img": "img/2cc67d1056e6.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -15684,7 +15121,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-09",
+   "start": "2026-12-10",
    "end": "2027-05-08",
    "url": "https://bridgetheatre.co.uk/en-GB/whats-on/musical",
    "img": null,
@@ -15703,7 +15140,7 @@
    "start": "2026-01-03",
    "end": "2026-12-12",
    "url": "https://www.sadlerswells.com/whats-on/page/2/",
-   "img": "img/934634d14a54.webp",
+   "img": "img/2cc67d1056e6.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -15739,7 +15176,7 @@
    "start": "2026-01-03",
    "end": "2026-12-23",
    "url": "https://www.sadlerswells.com/whats-on/the-dance-floor-winter-adventures/",
-   "img": "img/934634d14a54.webp",
+   "img": "img/2cc67d1056e6.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -15855,20 +15292,15 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-09",
+   "start": "2026-12-10",
    "end": "2026-12-10",
    "url": "https://kilntheatre.com/whats-on/you-can-see-everything/",
    "img": "img/6d740195e420.webp",
    "source": "venue",
    "perf_dates": [
-    "2026-12-09",
     "2026-12-10"
    ],
    "schedule": {
-    "2": [
-     "13:30",
-     "19:45"
-    ],
     "3": [
      "17:00"
     ]
@@ -15925,7 +15357,7 @@
    "start": "2026-12-12",
    "end": "2027-12-12",
    "url": "https://www.sadlerswells.com/whats-on/ebony-scrooge-zoonation-2026/",
-   "img": "img/934634d14a54.webp",
+   "img": "img/2cc67d1056e6.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09",
+ "generated": "2026-12-10",
  "venues": [
   {
    "name": "Adelphi Theatre",
@@ -335,7 +335,7 @@
    "tier": "OWE",
    "area": "Dalston",
    "url": "https://www.arcolatheatre.com",
-   "count": 557
+   "count": 556
   },
   {
    "name": "Bush Theatre",
@@ -363,7 +363,7 @@
    "tier": "OWE",
    "area": "Covent Garden",
    "url": "https://www.donmarwarehouse.com",
-   "count": 2
+   "count": 0
   },
   {
    "name": "Royal Court Theatre",
@@ -489,7 +489,7 @@
    "tier": "OWE",
    "area": "Soho",
    "url": "https://sohotheatre.com",
-   "count": 21
+   "count": 20
   },
   {
    "name": "Soho Theatre Walthamstow",
@@ -629,7 +629,7 @@
    "tier": "FR",
    "area": "Islington",
    "url": "https://kingsheadtheatre.com",
-   "count": 10
+   "count": 0
   },
   {
    "name": "Finborough Theatre",

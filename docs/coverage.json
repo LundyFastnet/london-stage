@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09",
+ "generated": "2026-12-10",
  "venues_total": 131,
  "venues_with_url": 55,
  "venues_without_url": [
@@ -76,6 +76,7 @@
   "Wyndham's Theatre"
  ],
  "venue_errors": {
+  "Donmar Warehouse": "unreachable or blocked by robots.txt",
   "Young Vic": "unreachable or blocked by robots.txt",
   "Old Vic": "reachable but no events parsed (needs a custom adapter)",
   "National Theatre": "unreachable or blocked by robots.txt",
@@ -94,6 +95,7 @@
   "Southbank Centre": "unreachable or blocked by robots.txt",
   "Hoxton Hall": "reachable but no events parsed (needs a custom adapter)",
   "Southwark Playhouse Borough": "unreachable or blocked by robots.txt",
+  "King's Head Theatre": "reachable but no events parsed (needs a custom adapter)",
   "Finborough Theatre": "unreachable or blocked by robots.txt",
   "Theatre503": "unreachable or blocked by robots.txt",
   "Old Red Lion Theatre": "reachable but no events parsed (needs a custom adapter)",
@@ -108,11 +110,11 @@
  },
  "events_per_venue": {
   "Almeida Theatre": 25,
-  "Arcola Theatre": 563,
+  "Arcola Theatre": 562,
   "Bush Theatre": 5,
   "Hampstead Theatre": 7,
-  "Kiln Theatre": 125,
-  "Donmar Warehouse": 2,
+  "Kiln Theatre": 119,
+  "Donmar Warehouse": 0,
   "Royal Court Theatre": 24,
   "Young Vic": 0,
   "Old Vic": 0,
@@ -144,7 +146,7 @@
   "Jacksons Lane": 7,
   "Southwark Playhouse Borough": 0,
   "Southwark Playhouse Elephant": 0,
-  "King's Head Theatre": 141,
+  "King's Head Theatre": 0,
   "Finborough Theatre": 0,
   "Theatre503": 0,
   "New Diorama Theatre": 1,
