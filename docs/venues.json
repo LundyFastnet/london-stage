@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11",
+ "generated": "2026-12-12",
  "venues": [
   {
    "name": "Adelphi Theatre",
@@ -335,7 +335,7 @@
    "tier": "OWE",
    "area": "Dalston",
    "url": "https://www.arcolatheatre.com",
-   "count": 555
+   "count": 554
   },
   {
    "name": "Bush Theatre",
@@ -370,7 +370,7 @@
    "tier": "OWE",
    "area": "Sloane Square",
    "url": "https://royalcourttheatre.com",
-   "count": 22
+   "count": 0
   },
   {
    "name": "Young Vic",
@@ -454,14 +454,14 @@
    "tier": "OWE",
    "area": "Stratford",
    "url": "https://www.stratfordeast.com",
-   "count": 12
+   "count": 0
   },
   {
    "name": "Hackney Empire",
    "tier": "OWE",
    "area": "Hackney",
    "url": "https://www.hackneyempire.co.uk",
-   "count": 25
+   "count": 0
   },
   {
    "name": "Riverside Studios",
@@ -489,7 +489,7 @@
    "tier": "OWE",
    "area": "Soho",
    "url": "https://sohotheatre.com",
-   "count": 19
+   "count": 18
   },
   {
    "name": "Soho Theatre Walthamstow",
