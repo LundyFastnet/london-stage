@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12",
+ "generated": "2026-12-13",
  "venues": [
   {
    "name": "Adelphi Theatre",
@@ -335,7 +335,7 @@
    "tier": "OWE",
    "area": "Dalston",
    "url": "https://www.arcolatheatre.com",
-   "count": 554
+   "count": 552
   },
   {
    "name": "Bush Theatre",
@@ -370,7 +370,7 @@
    "tier": "OWE",
    "area": "Sloane Square",
    "url": "https://royalcourttheatre.com",
-   "count": 0
+   "count": 21
   },
   {
    "name": "Young Vic",
@@ -454,14 +454,14 @@
    "tier": "OWE",
    "area": "Stratford",
    "url": "https://www.stratfordeast.com",
-   "count": 0
+   "count": 12
   },
   {
    "name": "Hackney Empire",
    "tier": "OWE",
    "area": "Hackney",
    "url": "https://www.hackneyempire.co.uk",
-   "count": 0
+   "count": 25
   },
   {
    "name": "Riverside Studios",
@@ -489,7 +489,7 @@
    "tier": "OWE",
    "area": "Soho",
    "url": "https://sohotheatre.com",
-   "count": 18
+   "count": 14
   },
   {
    "name": "Soho Theatre Walthamstow",
@@ -503,7 +503,7 @@
    "tier": "OWE",
    "area": "Islington",
    "url": "https://www.sadlerswells.com",
-   "count": 18
+   "count": 17
   },
   {
    "name": "Rose Theatre Kingston",
@@ -650,7 +650,7 @@
    "tier": "FR",
    "area": "Regent's Park",
    "url": "https://newdiorama.com",
-   "count": 1
+   "count": 0
   },
   {
    "name": "Old Red Lion Theatre",
