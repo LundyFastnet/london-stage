@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13",
+ "generated": "2026-12-14",
  "venues_total": 131,
  "venues_with_url": 55,
  "venues_without_url": [
@@ -110,11 +110,11 @@
  "events_per_venue": {
   "Almeida Theatre": 25,
   "Arcola Theatre": 558,
-  "Bush Theatre": 6,
+  "Bush Theatre": 5,
   "Hampstead Theatre": 7,
   "Kiln Theatre": 113,
   "Donmar Warehouse": 0,
-  "Royal Court Theatre": 23,
+  "Royal Court Theatre": 24,
   "Young Vic": 0,
   "Old Vic": 0,
   "National Theatre": 0,
@@ -127,7 +127,7 @@
   "Lyric Hammersmith": 0,
   "Menier Chocolate Factory": 4,
   "Theatre Royal Stratford East": 12,
-  "Hackney Empire": 25,
+  "Hackney Empire": 24,
   "Riverside Studios": 0,
   "Charing Cross Theatre": 0,
   "Other Palace": 0,
@@ -145,7 +145,7 @@
   "Jacksons Lane": 7,
   "Southwark Playhouse Borough": 0,
   "Southwark Playhouse Elephant": 0,
-  "King's Head Theatre": 116,
+  "King's Head Theatre": 144,
   "Finborough Theatre": 0,
   "Theatre503": 0,
   "New Diorama Theatre": 1,
