@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14",
+ "generated": "2026-12-15",
  "venues": [
   {
    "name": "Adelphi Theatre",
@@ -335,14 +335,14 @@
    "tier": "OWE",
    "area": "Dalston",
    "url": "https://www.arcolatheatre.com",
-   "count": 552
+   "count": 551
   },
   {
    "name": "Bush Theatre",
    "tier": "OWE",
    "area": "Shepherd's Bush",
    "url": "https://www.bushtheatre.co.uk",
-   "count": 1
+   "count": 2
   },
   {
    "name": "Hampstead Theatre",
@@ -461,7 +461,7 @@
    "tier": "OWE",
    "area": "Hackney",
    "url": "https://www.hackneyempire.co.uk",
-   "count": 24
+   "count": 25
   },
   {
    "name": "Riverside Studios",
@@ -503,7 +503,7 @@
    "tier": "OWE",
    "area": "Islington",
    "url": "https://www.sadlerswells.com",
-   "count": 18
+   "count": 21
   },
   {
    "name": "Rose Theatre Kingston",
