@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-15",
- "count": 727,
+ "generated": "2026-12-16",
+ "count": 731,
  "shows": [
   {
    "title": "32 Peak Street",
@@ -687,7 +687,7 @@
    "tier": "FR",
    "kind": "show",
    "type": "Dance",
-   "start": "2026-12-15",
+   "start": "2026-12-16",
    "end": "2026-12-20",
    "url": "https://www.jacksonslane.org.uk/events/a-christmas-wish/",
    "img": null,
@@ -810,35 +810,13 @@
    ]
   },
   {
-   "title": "All About the Money",
-   "venue": "Kiln Theatre",
-   "area": "Kilburn",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-15",
-   "end": "2026-12-15",
-   "url": "https://kilntheatre.com/whats-on/all-about-the-money/",
-   "img": "img/fb3cbe2015ca.webp",
-   "source": "venue",
-   "perf_dates": [
-    "2026-12-15"
-   ],
-   "schedule": {
-    "1": [
-     "19:00"
-    ]
-   },
-   "typical_times": []
-  },
-  {
    "title": "All Performances",
    "venue": "Jacksons Lane",
    "area": "Highgate",
    "tier": "FR",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-15",
+   "start": "2026-12-16",
    "end": "2027-02-14",
    "url": "https://www.jacksonslane.org.uk/whats-on/all-performances/",
    "img": "img/c97a8329c4f5.webp",
@@ -927,7 +905,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-01-09",
-   "end": "2026-12-15",
+   "end": "2026-12-16",
    "url": "https://sohotheatre.com/events/andy-zaltzman-2026-the-certifiable-history/",
    "img": null,
    "source": "venue",
@@ -947,7 +925,7 @@
    "start": "2027-01-03",
    "end": "2027-12-18",
    "url": "https://www.sadlerswells.com/whats-on/arturo-brachetti-solo/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -995,7 +973,7 @@
    "start": "2027-01-03",
    "end": "2027-12-18",
    "url": "https://www.sadlerswells.com/whats-on/bad-boys-of-bollywood/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -1747,8 +1725,8 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-15",
-   "end": "2026-12-15",
+   "start": "2026-12-16",
+   "end": "2026-12-16",
    "url": "https://royalcourttheatre.com/whats-on/calendar",
    "img": "img/0105a856dcc0.webp",
    "source": "venue",
@@ -1763,8 +1741,8 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-15",
-   "end": "2026-12-15",
+   "start": "2026-12-16",
+   "end": "2026-12-16",
    "url": "https://www.hackneyempire.co.uk/whats-on/calendar",
    "img": "img/e211f476cdaa.webp",
    "source": "venue",
@@ -1773,21 +1751,23 @@
    "typical_times": []
   },
   {
-   "title": "Calendar, 15 Dec 2026",
+   "title": "Calendar, 16 Dec 2026",
    "venue": "Theatre Royal Stratford East",
    "area": "Stratford",
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-15",
-   "end": "2026-12-15",
+   "start": "2026-12-16",
+   "end": "2026-12-16",
    "url": "https://www.stratfordeast.com/whats-on/calendar/",
    "img": "img/cb18bff3ba18.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
    "typical_times": [
-    "10:30"
+    "10:30",
+    "18:30",
+    "19:00"
    ]
   },
   {
@@ -1800,7 +1780,7 @@
    "start": "2027-01-03",
    "end": "2027-12-18",
    "url": "https://www.sadlerswells.com/whats-on/chara-kotsali-amusement-phase/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -1842,6 +1822,25 @@
    "typical_times": []
   },
   {
+   "title": "CRASH_TEST",
+   "venue": "New Diorama Theatre",
+   "area": "Regent's Park",
+   "tier": "FR",
+   "kind": "show",
+   "type": "Play",
+   "start": "2027-03-20",
+   "end": "2027-03-20",
+   "url": "https://newdiorama.com/whats-on/crashtest",
+   "img": null,
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "14:00",
+    "18:00"
+   ]
+  },
+  {
    "title": "Crown of Blood",
    "venue": "Hackney Empire",
    "area": "Hackney",
@@ -1867,7 +1866,7 @@
    "start": "2026-01-08",
    "end": "2027-12-18",
    "url": "https://www.sadlerswells.com/whats-on/culture-club-2026/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -1976,7 +1975,7 @@
    "start": "2027-01-03",
    "end": "2027-12-18",
    "url": "https://www.sadlerswells.com/whats-on/pontes-ferreira-repertorio-n3/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -2122,13 +2121,12 @@
    "tier": "FR",
    "kind": "show",
    "type": "Panto",
-   "start": "2026-12-15",
+   "start": "2026-12-19",
    "end": "2027-01-03",
    "url": "https://kingsheadtheatre.com/whats-on/dick-whittington-and-his-cat-x9y6",
    "img": "img/ccdf30ded5a6.webp",
    "source": "venue",
    "perf_dates": [
-    "2026-12-15",
     "2026-12-19",
     "2026-12-20",
     "2026-12-21",
@@ -2150,10 +2148,8 @@
      "18:00"
     ],
     "1": [
-     "10:00",
      "12:00",
-     "14:00",
-     "18:00"
+     "14:00"
     ],
     "2": [
      "12:00",
@@ -2231,7 +2227,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2027-01-13",
-   "end": "2027-12-15",
+   "end": "2027-01-13",
    "url": "https://royalcourttheatre.com/whats-on/category/directors",
    "img": "img/ef0e9bd6f004.webp",
    "source": "venue",
@@ -3798,7 +3794,7 @@
    "start": "2026-01-03",
    "end": "2026-12-18",
    "url": "https://www.sadlerswells.com/whats-on/family-freestyle-sadlers-wells-east-2027/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -3878,7 +3874,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-11-28",
+   "start": "2026-12-24",
    "end": "2026-12-24",
    "url": "https://bac.org.uk/whats-on/festive-soft-play/",
    "img": "img/dcc197727a1b.webp",
@@ -3890,6 +3886,25 @@
     "11:30",
     "13:30",
     "15:30"
+   ]
+  },
+  {
+   "title": "First Words",
+   "venue": "Royal Court Theatre",
+   "area": "Sloane Square",
+   "tier": "OWE",
+   "kind": "show",
+   "type": "Play",
+   "start": "2026-02-03",
+   "end": "2027-01-12",
+   "url": "https://royalcourttheatre.com/events/first-words",
+   "img": "img/05cfcef4890b.webp",
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "13:00",
+    "15:00"
    ]
   },
   {
@@ -4002,7 +4017,7 @@
    "start": "2027-01-03",
    "end": "2027-12-18",
    "url": "https://www.sadlerswells.com/whats-on/gecko-kin/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -4079,7 +4094,7 @@
    "typical_times": []
   },
   {
-   "title": "Hackney' Music Service Gala and Mayor’s Music Awards 2027",
+   "title": "Hackney Music Service Gala and Mayor’s Music Awards 2027",
    "venue": "Hackney Empire",
    "area": "Hackney",
    "tier": "OWE",
@@ -5176,7 +5191,7 @@
    "start": "2027-01-03",
    "end": "2027-12-18",
    "url": "https://www.sadlerswells.com/whats-on/jasmin-vardimon-company-lullaby/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -5301,7 +5316,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-15",
+   "start": "2026-12-16",
    "end": "2026-12-19",
    "url": "https://sohotheatre.com/events/lil-wenker-boyking/",
    "img": null,
@@ -6907,22 +6922,6 @@
    "typical_times": []
   },
   {
-   "title": "Man to Man (Berliner Ensemble)",
-   "venue": "Royal Court Theatre",
-   "area": "Sloane Square",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-11-22",
-   "end": "2027-02-14",
-   "url": "https://royalcourttheatre.com/events/man-to-man-berliner-ensemble",
-   "img": "img/368d9171c12f.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": []
-  },
-  {
    "title": "Martha Graham Dance Company",
    "venue": "Sadler's Wells",
    "area": "Islington",
@@ -6932,7 +6931,7 @@
    "start": "2026-01-20",
    "end": "2027-12-18",
    "url": "https://www.sadlerswells.com/whats-on/martha-graham-dance-programme-b/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -6948,7 +6947,7 @@
    "start": "2026-01-09",
    "end": "2027-12-18",
    "url": "https://www.sadlerswells.com/whats-on/matthew-bournes-new-adventures-cinderella/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -7065,6 +7064,43 @@
    ]
   },
   {
+   "title": "Mothership (WIP)",
+   "venue": "Camden People's Theatre",
+   "area": "Euston",
+   "tier": "FR",
+   "kind": "show",
+   "type": "Play",
+   "start": "2027-01-21",
+   "end": "2027-01-21",
+   "url": "https://www.cptheatre.co.uk",
+   "img": "img/a976565877ce.webp",
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": []
+  },
+  {
+   "title": "Motorway",
+   "venue": "New Diorama Theatre",
+   "area": "Regent's Park",
+   "tier": "FR",
+   "kind": "show",
+   "type": "Play",
+   "start": "2026-02-17",
+   "end": "2027-02-27",
+   "url": "https://newdiorama.com/whats-on/motorway",
+   "img": null,
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "14:00",
+    "15:00",
+    "18:00",
+    "18:30"
+   ]
+  },
+  {
    "title": "Mrs Dalloway",
    "venue": "The Yard Theatre",
    "area": "Hackney Wick",
@@ -7144,13 +7180,12 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-15",
+   "start": "2026-12-16",
    "end": "2027-01-09",
    "url": "https://kilntheatre.com/whats-on/nine-night/",
    "img": "img/51ea262e3781.webp",
    "source": "venue",
    "perf_dates": [
-    "2026-12-15",
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
@@ -7210,6 +7245,27 @@
    "schedule": {},
    "typical_times": [
     "19:30"
+   ]
+  },
+  {
+   "title": "Nuns!",
+   "venue": "New Diorama Theatre",
+   "area": "Regent's Park",
+   "tier": "FR",
+   "kind": "show",
+   "type": "Play",
+   "start": "2026-04-22",
+   "end": "2027-05-08",
+   "url": "https://newdiorama.com/whats-on/nuns",
+   "img": null,
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "14:00",
+    "15:00",
+    "18:00",
+    "18:30"
    ]
   },
   {
@@ -7279,6 +7335,25 @@
    ]
   },
   {
+   "title": "Penguin",
+   "venue": "Jacksons Lane",
+   "area": "Highgate",
+   "tier": "FR",
+   "kind": "show",
+   "type": "Dance",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "url": "https://www.jacksonslane.org.uk/events/penguin/",
+   "img": null,
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "11:00",
+    "14:00"
+   ]
+  },
+  {
    "title": "Philharmonia Brass at Christmas",
    "venue": "Soho Theatre",
    "area": "Soho",
@@ -7320,7 +7395,7 @@
    "tier": "FR",
    "kind": "show",
    "type": "Comedy",
-   "start": "2026-12-15",
+   "start": "2026-12-18",
    "end": "2026-12-20",
    "url": "https://www.jacksonslane.org.uk/events/pinocchio/",
    "img": null,
@@ -7329,9 +7404,9 @@
    "schedule": {},
    "typical_times": [
     "12:00",
-    "13:30",
     "15:00",
-    "16:00"
+    "16:00",
+    "17:30"
    ]
   },
   {
@@ -7388,13 +7463,34 @@
    ]
   },
   {
+   "title": "POTATOPOTATOPOTATO",
+   "venue": "New Diorama Theatre",
+   "area": "Regent's Park",
+   "tier": "FR",
+   "kind": "show",
+   "type": "Play",
+   "start": "2026-04-01",
+   "end": "2027-04-03",
+   "url": "https://newdiorama.com/whats-on/potato",
+   "img": null,
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "11:30",
+    "14:00",
+    "15:00",
+    "17:30"
+   ]
+  },
+  {
    "title": "Pride The Musical",
    "venue": "Bridge Theatre",
    "area": "London Bridge",
    "tier": "OWE",
    "kind": "show",
    "type": "Musical",
-   "start": "2026-12-14",
+   "start": "2026-12-15",
    "end": "2027-05-08",
    "url": "https://bridgetheatre.co.uk/en-GB/event/musical/pride-tickets",
    "img": "img/d71e212af061.webp",
@@ -8215,7 +8311,7 @@
    "start": "2027-01-03",
    "end": "2027-12-18",
    "url": "https://www.sadlerswells.com/whats-on/pwc-panto-snow-white/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -9201,7 +9297,7 @@
    "start": "2027-01-03",
    "end": "2027-12-18",
    "url": "https://www.sadlerswells.com/whats-on/s-e-d-sharon-eyal-delay-the-sadness/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -10702,7 +10798,7 @@
    "start": "2026-01-29",
    "end": "2027-12-18",
    "url": "https://www.sadlerswells.com/whats-on/stopgap-dance-company-lived-fiction/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -10754,7 +10850,7 @@
    "start": "2027-01-03",
    "end": "2027-12-18",
    "url": "https://www.sadlerswells.com/whats-on/tao-dance-theater-tao-ye-13-14/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -11644,9 +11740,7 @@
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
-   "typical_times": [
-    "22:00"
-   ]
+   "typical_times": []
   },
   {
    "title": "The Afronauts Dance Hall Party",
@@ -11726,7 +11820,7 @@
    "start": "2026-01-03",
    "end": "2026-12-18",
    "url": "https://www.sadlerswells.com/whats-on/the-dance-floor-the-big-festive-boogie/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -14530,7 +14624,7 @@
    "start": "2027-01-03",
    "end": "2027-12-18",
    "url": "https://www.sadlerswells.com/whats-on/the-snowman-2026/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -14577,7 +14671,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-15",
+   "start": "2026-12-16",
    "end": "2026-12-19",
    "url": "https://www.arcolatheatre.com/event/the-ugly-one/",
    "img": "img/ccdf3ac1251f.webp",
@@ -14671,28 +14765,6 @@
    ],
    "schedule": {
     "3": [
-     "19:00"
-    ]
-   },
-   "typical_times": []
-  },
-  {
-   "title": "The Ugly One — Tue 15 Dec 2026, 7:00pm",
-   "venue": "Arcola Theatre",
-   "area": "Dalston",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-15",
-   "end": "2026-12-15",
-   "url": "https://www.arcolatheatre.com/event/the-ugly-one/",
-   "img": "img/ccdf3ac1251f.webp",
-   "source": "venue",
-   "perf_dates": [
-    "2026-12-15"
-   ],
-   "schedule": {
-    "1": [
      "19:00"
     ]
    },
@@ -14847,55 +14919,6 @@
    ]
   },
   {
-   "title": "Thinking Drinkers' Great British Pub Ride — by Tom Sandham and Ben Mcfarland",
-   "venue": "King's Head Theatre",
-   "area": "Islington",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-03-09",
-   "end": "2027-03-21",
-   "url": "https://kingsheadtheatre.com/whats-on/thinking-drinkers-great-british-pub-ride-frbq",
-   "img": "img/871002a43760.webp",
-   "source": "venue",
-   "perf_dates": [
-    "2027-03-09",
-    "2027-03-10",
-    "2027-03-11",
-    "2027-03-12",
-    "2027-03-13",
-    "2027-03-14",
-    "2027-03-16",
-    "2027-03-17",
-    "2027-03-18",
-    "2027-03-19",
-    "2027-03-20",
-    "2027-03-21"
-   ],
-   "schedule": {
-    "1": [
-     "19:00",
-     "21:00"
-    ],
-    "2": [
-     "21:00"
-    ],
-    "3": [
-     "21:00"
-    ],
-    "4": [
-     "21:00"
-    ],
-    "5": [
-     "20:00"
-    ],
-    "6": [
-     "20:00"
-    ]
-   },
-   "typical_times": []
-  },
-  {
    "title": "Those People",
    "venue": "Soho Theatre",
    "area": "Soho",
@@ -14942,7 +14965,7 @@
    "start": "2026-01-27",
    "end": "2027-12-18",
    "url": "https://www.sadlerswells.com/whats-on/threshold/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -15335,22 +15358,6 @@
    ]
   },
   {
-   "title": "Virtually Intimate",
-   "venue": "Camden People's Theatre",
-   "area": "Euston",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-02-10",
-   "end": "2027-02-10",
-   "url": "https://www.cptheatre.co.uk",
-   "img": "img/bada9e932fcf.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": []
-  },
-  {
    "title": "Wang Yeu-Kwn / Shimmering Production",
    "venue": "Sadler's Wells",
    "area": "Islington",
@@ -15360,7 +15367,7 @@
    "start": "2027-01-03",
    "end": "2027-12-18",
    "url": "https://www.sadlerswells.com/whats-on/shimmering-production-islands/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -15403,13 +15410,29 @@
    ]
   },
   {
+   "title": "What's Eating Gilbert?",
+   "venue": "Camden People's Theatre",
+   "area": "Euston",
+   "tier": "FR",
+   "kind": "show",
+   "type": "Play",
+   "start": "2027-01-29",
+   "end": "2027-01-30",
+   "url": "https://www.cptheatre.co.uk",
+   "img": "img/edad6fc5cc7f.webp",
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": []
+  },
+  {
    "title": "What's On",
    "venue": "Bridge Theatre",
    "area": "London Bridge",
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-15",
+   "start": "2026-12-16",
    "end": "2027-05-08",
    "url": "https://bridgetheatre.co.uk/en-GB/whats-on/musical",
    "img": null,
@@ -15428,7 +15451,7 @@
    "start": "2026-01-03",
    "end": "2026-12-18",
    "url": "https://www.sadlerswells.com/whats-on/page/2/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -15464,7 +15487,7 @@
    "start": "2026-01-03",
    "end": "2026-12-23",
    "url": "https://www.sadlerswells.com/whats-on/the-dance-floor-winter-adventures/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -15499,13 +15522,18 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-12-17",
-   "end": "2027-01-22",
+   "end": "2027-01-28",
    "url": "https://royalcourttheatre.com/whats-on/category/writers",
    "img": "img/ef0e9bd6f004.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
-   "typical_times": []
+   "typical_times": [
+    "10:00",
+    "13:00",
+    "15:00",
+    "17:30"
+   ]
   },
   {
    "title": "Writers' Card: Career Surgeries (in-person)",
@@ -15514,8 +15542,8 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2027-01-22",
-   "end": "2027-01-22",
+   "start": "2027-01-20",
+   "end": "2027-01-20",
    "url": "https://royalcourttheatre.com/events/writers-card-career-surgeries-in-person",
    "img": "img/2a71ecaae45f.webp",
    "source": "venue",
@@ -15530,14 +15558,34 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2027-01-22",
-   "end": "2027-01-22",
+   "start": "2027-01-20",
+   "end": "2027-01-20",
    "url": "https://royalcourttheatre.com/events/writers-card-career-surgeries-on-zoom",
    "img": "img/2a71ecaae45f.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
    "typical_times": []
+  },
+  {
+   "title": "Writers' Card: Writers' Canteen",
+   "venue": "Royal Court Theatre",
+   "area": "Sloane Square",
+   "tier": "OWE",
+   "kind": "show",
+   "type": "Play",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "url": "https://royalcourttheatre.com/events/writers-card-writers-canteen",
+   "img": "img/8e7ef4b72efc.webp",
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "10:00",
+    "13:00",
+    "17:30"
+   ]
   },
   {
    "title": "Writers' Card: Zoom Focus Sessions",
@@ -15547,7 +15595,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-12-17",
-   "end": "2027-01-07",
+   "end": "2027-01-28",
    "url": "https://royalcourttheatre.com/events/writers-card-zoom-focus-sessions",
    "img": "img/1cb1a80867a9.webp",
    "source": "venue",
@@ -15623,7 +15671,7 @@
    "start": "2027-01-03",
    "end": "2027-12-18",
    "url": "https://www.sadlerswells.com/whats-on/ebony-scrooge-zoonation-2026/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},

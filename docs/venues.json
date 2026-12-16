@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15",
+ "generated": "2026-12-16",
  "venues": [
   {
    "name": "Adelphi Theatre",
@@ -335,7 +335,7 @@
    "tier": "OWE",
    "area": "Dalston",
    "url": "https://www.arcolatheatre.com",
-   "count": 551
+   "count": 550
   },
   {
    "name": "Bush Theatre",
@@ -356,7 +356,7 @@
    "tier": "OWE",
    "area": "Kilburn",
    "url": "https://kilntheatre.com",
-   "count": 4
+   "count": 3
   },
   {
    "name": "Donmar Warehouse",
@@ -370,7 +370,7 @@
    "tier": "OWE",
    "area": "Sloane Square",
    "url": "https://royalcourttheatre.com",
-   "count": 22
+   "count": 23
   },
   {
    "name": "Young Vic",
@@ -608,7 +608,7 @@
    "tier": "FR",
    "area": "Highgate",
    "url": "https://www.jacksonslane.org.uk",
-   "count": 7
+   "count": 8
   },
   {
    "name": "Southwark Playhouse Borough",
@@ -629,7 +629,7 @@
    "tier": "FR",
    "area": "Islington",
    "url": "https://kingsheadtheatre.com",
-   "count": 11
+   "count": 10
   },
   {
    "name": "Finborough Theatre",
@@ -650,7 +650,7 @@
    "tier": "FR",
    "area": "Regent's Park",
    "url": "https://newdiorama.com",
-   "count": 0
+   "count": 4
   },
   {
    "name": "Old Red Lion Theatre",
@@ -692,7 +692,7 @@
    "tier": "FR",
    "area": "Euston",
    "url": "https://www.cptheatre.co.uk",
-   "count": 2
+   "count": 3
   },
   {
    "name": "Pleasance Theatre",
