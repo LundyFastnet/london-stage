@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16",
+ "generated": "2026-12-17",
  "venues": [
   {
    "name": "Adelphi Theatre",
@@ -307,7 +307,7 @@
    "tier": "WE",
    "area": "Leicester Square",
    "url": null,
-   "count": 1
+   "count": 0
   },
   {
    "name": "The Arts at Marble Arch",
@@ -335,14 +335,14 @@
    "tier": "OWE",
    "area": "Dalston",
    "url": "https://www.arcolatheatre.com",
-   "count": 550
+   "count": 549
   },
   {
    "name": "Bush Theatre",
    "tier": "OWE",
    "area": "Shepherd's Bush",
    "url": "https://www.bushtheatre.co.uk",
-   "count": 2
+   "count": 0
   },
   {
    "name": "Hampstead Theatre",
@@ -356,7 +356,7 @@
    "tier": "OWE",
    "area": "Kilburn",
    "url": "https://kilntheatre.com",
-   "count": 3
+   "count": 4
   },
   {
    "name": "Donmar Warehouse",
@@ -454,7 +454,7 @@
    "tier": "OWE",
    "area": "Stratford",
    "url": "https://www.stratfordeast.com",
-   "count": 12
+   "count": 11
   },
   {
    "name": "Hackney Empire",
@@ -608,7 +608,7 @@
    "tier": "FR",
    "area": "Highgate",
    "url": "https://www.jacksonslane.org.uk",
-   "count": 8
+   "count": 0
   },
   {
    "name": "Southwark Playhouse Borough",

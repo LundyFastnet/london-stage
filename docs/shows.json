@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16",
- "count": 731,
+ "generated": "2026-12-17",
+ "count": 719,
  "shows": [
   {
    "title": "32 Peak Street",
@@ -681,27 +681,6 @@
    "typical_times": []
   },
   {
-   "title": "A Christmas Wish: Let's All Dance",
-   "venue": "Jacksons Lane",
-   "area": "Highgate",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Dance",
-   "start": "2026-12-16",
-   "end": "2026-12-20",
-   "url": "https://www.jacksonslane.org.uk/events/a-christmas-wish/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "10:30",
-    "11:00",
-    "14:00",
-    "15:00"
-   ]
-  },
-  {
    "title": "A Midsummer Night's Dream: On Stage Family Workshop (9-11 years)",
    "venue": "Shakespeare's Globe",
    "area": "Bankside",
@@ -709,7 +688,7 @@
    "kind": "workshop",
    "type": "Workshop",
    "start": "2026-02-19",
-   "end": "2027-12-16",
+   "end": "2027-12-17",
    "url": "https://www.shakespearesglobe.com/whats-on/on-stage-midsummer-nights-dream-9-11/",
    "img": "img/db4246b0c5d6.webp",
    "source": "venue",
@@ -810,22 +789,6 @@
    ]
   },
   {
-   "title": "All Performances",
-   "venue": "Jacksons Lane",
-   "area": "Highgate",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-16",
-   "end": "2027-02-14",
-   "url": "https://www.jacksonslane.org.uk/whats-on/all-performances/",
-   "img": "img/c97a8329c4f5.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": []
-  },
-  {
    "title": "Almeida Backstage Theatre Tour",
    "venue": "Almeida Theatre",
    "area": "Islington",
@@ -905,7 +868,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-01-09",
-   "end": "2026-12-16",
+   "end": "2026-12-17",
    "url": "https://sohotheatre.com/events/andy-zaltzman-2026-the-certifiable-history/",
    "img": null,
    "source": "venue",
@@ -926,22 +889,6 @@
    "end": "2027-12-18",
    "url": "https://www.sadlerswells.com/whats-on/arturo-brachetti-solo/",
    "img": "img/934634d14a54.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": []
-  },
-  {
-   "title": "ATTENTION",
-   "venue": "Bush Theatre",
-   "area": "Shepherd's Bush",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-23",
-   "end": "2026-12-23",
-   "url": "https://www.bushtheatre.co.uk/event/attention/",
-   "img": null,
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -1725,8 +1672,8 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-16",
-   "end": "2026-12-16",
+   "start": "2026-12-17",
+   "end": "2026-12-17",
    "url": "https://royalcourttheatre.com/whats-on/calendar",
    "img": "img/0105a856dcc0.webp",
    "source": "venue",
@@ -1741,8 +1688,8 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-16",
-   "end": "2026-12-16",
+   "start": "2026-12-17",
+   "end": "2026-12-17",
    "url": "https://www.hackneyempire.co.uk/whats-on/calendar",
    "img": "img/e211f476cdaa.webp",
    "source": "venue",
@@ -1751,23 +1698,22 @@
    "typical_times": []
   },
   {
-   "title": "Calendar, 16 Dec 2026",
+   "title": "Calendar, 17 Dec 2026",
    "venue": "Theatre Royal Stratford East",
    "area": "Stratford",
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-16",
-   "end": "2026-12-16",
+   "start": "2026-12-17",
+   "end": "2026-12-17",
    "url": "https://www.stratfordeast.com/whats-on/calendar/",
    "img": "img/cb18bff3ba18.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
    "typical_times": [
-    "10:30",
-    "18:30",
-    "19:00"
+    "10:00",
+    "14:00"
    ]
   },
   {
@@ -1785,25 +1731,6 @@
    "perf_dates": [],
    "schedule": {},
    "typical_times": []
-  },
-  {
-   "title": "Classes & Courses",
-   "venue": "Jacksons Lane",
-   "area": "Highgate",
-   "tier": "FR",
-   "kind": "workshop",
-   "type": "Workshop",
-   "start": "2025-09-16",
-   "end": "2026-12-30",
-   "url": "https://www.jacksonslane.org.uk/whats-on/classes-courses/",
-   "img": "img/bb256fb3a1f1.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "17:00",
-    "19:00"
-   ]
   },
   {
    "title": "Comedy",
@@ -2178,13 +2105,12 @@
    "tier": "FR",
    "kind": "show",
    "type": "Panto",
-   "start": "2026-12-16",
+   "start": "2026-12-17",
    "end": "2027-01-02",
    "url": "https://kingsheadtheatre.com/whats-on/dick-whittington-adults-only-5tkn",
    "img": "img/e76b2079b528.webp",
    "source": "venue",
    "perf_dates": [
-    "2026-12-16",
     "2026-12-17",
     "2026-12-19",
     "2026-12-22",
@@ -3698,24 +3624,6 @@
    "typical_times": []
   },
   {
-   "title": "Elephant",
-   "venue": "Jacksons Lane",
-   "area": "Highgate",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-01-23",
-   "end": "2027-01-23",
-   "url": "https://www.jacksonslane.org.uk/events/elephant/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "19:00"
-   ]
-  },
-  {
    "title": "Elsewhere",
    "venue": "Royal Court Theatre",
    "area": "Sloane Square",
@@ -4031,25 +3939,9 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-01-30",
-   "end": "2027-12-16",
+   "end": "2027-12-17",
    "url": "https://www.shakespearesglobe.com/whats-on/ghosts-and-ghouls-family-tour/",
    "img": "img/c8e1670f68b0.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": []
-  },
-  {
-   "title": "Global Majority",
-   "venue": "Bush Theatre",
-   "area": "Shepherd's Bush",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-01-08",
-   "end": "2026-12-17",
-   "url": "https://www.bushtheatre.co.uk/event/global-majority/",
-   "img": null,
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -4119,7 +4011,7 @@
    "kind": "workshop",
    "type": "Workshop",
    "start": "2026-03-31",
-   "end": "2027-12-16",
+   "end": "2027-12-17",
    "url": "https://www.shakespearesglobe.com/whats-on/hamlet-family-workshop-5-8-years/",
    "img": "img/9bb68effd86d.webp",
    "source": "venue",
@@ -4135,7 +4027,7 @@
    "kind": "workshop",
    "type": "Workshop",
    "start": "2026-03-31",
-   "end": "2027-12-16",
+   "end": "2027-12-17",
    "url": "https://www.shakespearesglobe.com/whats-on/family-workshop-9-11-hamlet/",
    "img": "img/e88286f1e3cb.webp",
    "source": "venue",
@@ -4151,7 +4043,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-01-31",
-   "end": "2027-12-16",
+   "end": "2027-12-17",
    "url": "https://www.shakespearesglobe.com/whats-on/heaven-to-hell-tour/",
    "img": "img/e4db8fb0d0fa.webp",
    "source": "venue",
@@ -5227,7 +5119,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-02-14",
-   "end": "2027-12-16",
+   "end": "2027-12-17",
    "url": "https://www.shakespearesglobe.com/whats-on/julius-caesar/",
    "img": "img/a577e1255f4f.webp",
    "source": "venue",
@@ -5264,7 +5156,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-02-14",
-   "end": "2027-12-16",
+   "end": "2027-12-17",
    "url": "https://www.shakespearesglobe.com/whats-on/king-john/",
    "img": "img/8022c94a31bf.webp",
    "source": "venue",
@@ -5316,7 +5208,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-16",
+   "start": "2026-12-17",
    "end": "2026-12-19",
    "url": "https://sohotheatre.com/events/lil-wenker-boyking/",
    "img": null,
@@ -7034,7 +6926,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-06-10",
-   "end": "2027-12-16",
+   "end": "2027-12-17",
    "url": "https://www.shakespearesglobe.com/whats-on/mother-courage-and-her-children/",
    "img": "img/21ed1ca299f0.webp",
    "source": "venue",
@@ -7049,7 +6941,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Comedy",
-   "start": "2026-07-10",
+   "start": "2026-07-20",
    "end": "2027-02-06",
    "url": "https://www.hampsteadtheatre.com/production/mother-russia/",
    "img": "img/89fa816e6a41.webp",
@@ -7180,13 +7072,12 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-16",
+   "start": "2026-12-17",
    "end": "2027-01-09",
    "url": "https://kilntheatre.com/whats-on/nine-night/",
    "img": "img/51ea262e3781.webp",
    "source": "venue",
    "perf_dates": [
-    "2026-12-16",
     "2026-12-17",
     "2026-12-18",
     "2026-12-19",
@@ -7301,22 +7192,6 @@
    "typical_times": []
   },
   {
-   "title": "Paddington The Musical",
-   "venue": "Hippodrome Casino",
-   "area": "Leicester Square",
-   "tier": "WE",
-   "kind": "show",
-   "type": "Musical",
-   "start": null,
-   "end": "2028-01-02",
-   "url": "https://www.ianvisits.co.uk/calendar/paddington-the-musical-424729/",
-   "img": null,
-   "source": "ianvisits",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": []
-  },
-  {
    "title": "Past, Present and Future",
    "venue": "Battersea Arts Centre",
    "area": "Battersea",
@@ -7332,25 +7207,6 @@
    "schedule": {},
    "typical_times": [
     "19:00"
-   ]
-  },
-  {
-   "title": "Penguin",
-   "venue": "Jacksons Lane",
-   "area": "Highgate",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Dance",
-   "start": "2027-01-24",
-   "end": "2027-01-24",
-   "url": "https://www.jacksonslane.org.uk/events/penguin/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "11:00",
-    "14:00"
    ]
   },
   {
@@ -7380,34 +7236,13 @@
    "kind": "show",
    "type": "Musical",
    "start": "2026-11-28",
-   "end": "2027-12-16",
+   "end": "2027-12-17",
    "url": "https://www.shakespearesglobe.com/whats-on/pinocchio/",
    "img": "img/8986cab6e99a.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
    "typical_times": []
-  },
-  {
-   "title": "Pinocchio: Indefinite Articles",
-   "venue": "Jacksons Lane",
-   "area": "Highgate",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Comedy",
-   "start": "2026-12-18",
-   "end": "2026-12-20",
-   "url": "https://www.jacksonslane.org.uk/events/pinocchio/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "12:00",
-    "15:00",
-    "16:00",
-    "17:30"
-   ]
   },
   {
    "title": "Playing Shakespeare with Deutsche Bank: A Midsummer Night's Dream",
@@ -7417,7 +7252,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-03-04",
-   "end": "2027-12-16",
+   "end": "2027-12-17",
    "url": "https://www.shakespearesglobe.com/whats-on/playing-shakespeare-a-midsummer-nights-dream/",
    "img": "img/26599589b21f.webp",
    "source": "venue",
@@ -7490,7 +7325,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Musical",
-   "start": "2026-12-15",
+   "start": "2026-12-16",
    "end": "2027-05-08",
    "url": "https://bridgetheatre.co.uk/en-GB/event/musical/pride-tickets",
    "img": "img/d71e212af061.webp",
@@ -9234,28 +9069,6 @@
    ]
   },
   {
-   "title": "Robin Who? A Thief's Honour (Young Ensemble)",
-   "venue": "Theatre Royal Stratford East",
-   "area": "Stratford",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-16",
-   "end": "2026-12-16",
-   "url": "https://www.stratfordeast.com/whats-on/robin-who-a-thiefs-honour-young-ensemble/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [
-    "2026-12-16"
-   ],
-   "schedule": {
-    "2": [
-     "18:30"
-    ]
-   },
-   "typical_times": []
-  },
-  {
    "title": "Romeo and Juliet: GCSE Revision Boost",
    "venue": "Shakespeare's Globe",
    "area": "Bankside",
@@ -9263,7 +9076,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-01-30",
-   "end": "2027-12-16",
+   "end": "2027-12-17",
    "url": "https://www.shakespearesglobe.com/whats-on/romeo-and-juliet-gcse-boost/",
    "img": "img/c155205ac465.webp",
    "source": "venue",
@@ -9279,7 +9092,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-02-14",
-   "end": "2027-12-16",
+   "end": "2027-12-17",
    "url": "https://www.shakespearesglobe.com/whats-on/rutgers-conservatory-macbeth/",
    "img": "img/54c2da37a209.webp",
    "source": "venue",
@@ -9986,7 +9799,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-01-09",
-   "end": "2027-12-16",
+   "end": "2027-12-17",
    "url": "https://www.shakespearesglobe.com/whats-on/shakespeares-true-crimes-walking-tour/",
    "img": "img/c47fb345bc26.webp",
    "source": "venue",
@@ -10814,7 +10627,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-01-31",
-   "end": "2027-12-16",
+   "end": "2027-12-17",
    "url": "https://www.shakespearesglobe.com/whats-on/sword-fighting-demonstration/",
    "img": "img/f03f726e9559.webp",
    "source": "venue",
@@ -11768,7 +11581,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-01-24",
-   "end": "2027-12-16",
+   "end": "2027-12-17",
    "url": "https://www.shakespearesglobe.com/whats-on/the-animals-come-to-the-table/",
    "img": "img/51a54a030a25.webp",
    "source": "venue",
@@ -13162,7 +12975,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-01-15",
-   "end": "2027-12-16",
+   "end": "2027-12-17",
    "url": "https://www.shakespearesglobe.com/whats-on/the-seagull/",
    "img": "img/8e593de09179.webp",
    "source": "venue",
@@ -14639,8 +14452,8 @@
    "tier": "OWE",
    "kind": "workshop",
    "type": "Workshop",
-   "start": "2026-02-19",
-   "end": "2027-12-16",
+   "start": "2026-02-13",
+   "end": "2027-12-17",
    "url": "https://www.shakespearesglobe.com/whats-on/the-tempest-family-workshop-5-8-years/",
    "img": "img/0ac276a48f11.webp",
    "source": "venue",
@@ -14656,7 +14469,7 @@
    "kind": "workshop",
    "type": "Workshop",
    "start": "2026-02-19",
-   "end": "2027-12-16",
+   "end": "2027-12-17",
    "url": "https://www.shakespearesglobe.com/whats-on/the-tempest-family-workshop-9-11-years/",
    "img": "img/02be675774f9.webp",
    "source": "venue",
@@ -14671,7 +14484,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-16",
+   "start": "2026-12-17",
    "end": "2026-12-19",
    "url": "https://www.arcolatheatre.com/event/the-ugly-one/",
    "img": "img/ccdf3ac1251f.webp",
@@ -14771,47 +14584,6 @@
    "typical_times": []
   },
   {
-   "title": "The Ugly One — Wed 16 Dec 2026, 7:00pm",
-   "venue": "Arcola Theatre",
-   "area": "Dalston",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-16",
-   "end": "2026-12-16",
-   "url": "https://www.arcolatheatre.com/event/the-ugly-one/",
-   "img": "img/ccdf3ac1251f.webp",
-   "source": "venue",
-   "perf_dates": [
-    "2026-12-16"
-   ],
-   "schedule": {
-    "2": [
-     "19:00"
-    ]
-   },
-   "typical_times": []
-  },
-  {
-   "title": "The Ultimate Bubble Show",
-   "venue": "Jacksons Lane",
-   "area": "Highgate",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-30",
-   "end": "2027-01-03",
-   "url": "https://www.jacksonslane.org.uk/events/the-ultimate-bubble-show/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "11:00",
-    "15:00"
-   ]
-  },
-  {
    "title": "The Winslow Boy",
    "venue": "Almeida Theatre",
    "area": "Islington",
@@ -14876,26 +14648,6 @@
    "perf_dates": [],
    "schedule": {},
    "typical_times": []
-  },
-  {
-   "title": "There's a Monster in Your (Christmas) Show",
-   "venue": "Jacksons Lane",
-   "area": "Highgate",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Comedy",
-   "start": "2026-12-22",
-   "end": "2026-12-28",
-   "url": "https://www.jacksonslane.org.uk/events/theres-a-monster-in-your-christmas-show/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "11:00",
-    "12:00",
-    "15:00"
-   ]
   },
   {
    "title": "There’s Something About Adam Black",
@@ -14999,7 +14751,7 @@
    "kind": "workshop",
    "type": "Workshop",
    "start": "2026-04-03",
-   "end": "2027-12-16",
+   "end": "2027-12-17",
    "url": "https://www.shakespearesglobe.com/whats-on/twelfth-night-family-workshop-5-8-years/",
    "img": "img/d351789074cc.webp",
    "source": "venue",
@@ -15015,7 +14767,7 @@
    "kind": "workshop",
    "type": "Workshop",
    "start": "2026-04-03",
-   "end": "2027-12-16",
+   "end": "2027-12-17",
    "url": "https://www.shakespearesglobe.com/whats-on/twelfth-night-family-workshop-9-11-years/",
    "img": "img/9d9bb88996d6.webp",
    "source": "venue",
@@ -15346,7 +15098,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-16",
+   "start": "2026-12-17",
    "end": "2026-12-23",
    "url": "https://sohotheatre.com/events/vir-das-the-test-run/",
    "img": null,
@@ -15432,7 +15184,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-16",
+   "start": "2026-12-17",
    "end": "2027-05-08",
    "url": "https://bridgetheatre.co.uk/en-GB/whats-on/musical",
    "img": null,
@@ -15622,6 +15374,28 @@
    ]
   },
   {
+   "title": "You Can See Everything",
+   "venue": "Kiln Theatre",
+   "area": "Kilburn",
+   "tier": "OWE",
+   "kind": "show",
+   "type": "Play",
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "url": "https://kilntheatre.com/whats-on/you-can-see-everything/",
+   "img": "img/6d740195e420.webp",
+   "source": "venue",
+   "perf_dates": [
+    "2027-01-02"
+   ],
+   "schedule": {
+    "5": [
+     "16:00"
+    ]
+   },
+   "typical_times": []
+  },
+  {
    "title": "Young Actors Short Course (11-13 years)",
    "venue": "Shakespeare's Globe",
    "area": "Bankside",
@@ -15629,7 +15403,7 @@
    "kind": "workshop",
    "type": "Workshop",
    "start": "2027-01-03",
-   "end": "2027-12-16",
+   "end": "2027-12-17",
    "url": "https://www.shakespearesglobe.com/whats-on/young-actors-short-course-11-13-years/",
    "img": "img/0cd08cb3f0a5.webp",
    "source": "venue",
@@ -15649,7 +15423,7 @@
    "kind": "workshop",
    "type": "Workshop",
    "start": "2027-01-03",
-   "end": "2027-12-16",
+   "end": "2027-12-17",
    "url": "https://www.shakespearesglobe.com/whats-on/young-actors-short-course-8-10-years/",
    "img": "img/2a83bc092fd5.webp",
    "source": "venue",
