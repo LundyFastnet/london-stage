@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-17",
- "count": 719,
+ "generated": "2026-12-18",
+ "count": 740,
  "shows": [
   {
    "title": "32 Peak Street",
@@ -681,6 +681,27 @@
    "typical_times": []
   },
   {
+   "title": "A Christmas Wish: Let's All Dance",
+   "venue": "Jacksons Lane",
+   "area": "Highgate",
+   "tier": "FR",
+   "kind": "show",
+   "type": "Dance",
+   "start": "2026-12-18",
+   "end": "2026-12-20",
+   "url": "https://www.jacksonslane.org.uk/events/a-christmas-wish/",
+   "img": null,
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "11:00",
+    "14:00",
+    "15:00",
+    "16:30"
+   ]
+  },
+  {
    "title": "A Midsummer Night's Dream: On Stage Family Workshop (9-11 years)",
    "venue": "Shakespeare's Globe",
    "area": "Bankside",
@@ -688,7 +709,7 @@
    "kind": "workshop",
    "type": "Workshop",
    "start": "2026-02-19",
-   "end": "2027-12-17",
+   "end": "2027-12-19",
    "url": "https://www.shakespearesglobe.com/whats-on/on-stage-midsummer-nights-dream-9-11/",
    "img": "img/db4246b0c5d6.webp",
    "source": "venue",
@@ -789,6 +810,22 @@
    ]
   },
   {
+   "title": "All Performances",
+   "venue": "Jacksons Lane",
+   "area": "Highgate",
+   "tier": "FR",
+   "kind": "show",
+   "type": "Play",
+   "start": "2026-12-18",
+   "end": "2027-04-02",
+   "url": "https://www.jacksonslane.org.uk/whats-on/all-performances/",
+   "img": "img/c97a8329c4f5.webp",
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": []
+  },
+  {
    "title": "Almeida Backstage Theatre Tour",
    "venue": "Almeida Theatre",
    "area": "Islington",
@@ -861,24 +898,6 @@
    ]
   },
   {
-   "title": "Andy Zaltzman: 2026",
-   "venue": "Soho Theatre",
-   "area": "Soho",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-01-09",
-   "end": "2026-12-17",
-   "url": "https://sohotheatre.com/events/andy-zaltzman-2026-the-certifiable-history/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "19:15"
-   ]
-  },
-  {
    "title": "Arturo Brachetti",
    "venue": "Sadler's Wells",
    "area": "Islington",
@@ -889,6 +908,22 @@
    "end": "2027-12-18",
    "url": "https://www.sadlerswells.com/whats-on/arturo-brachetti-solo/",
    "img": "img/934634d14a54.webp",
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": []
+  },
+  {
+   "title": "ATTENTION",
+   "venue": "Bush Theatre",
+   "area": "Shepherd's Bush",
+   "tier": "OWE",
+   "kind": "show",
+   "type": "Play",
+   "start": "2026-12-23",
+   "end": "2026-12-23",
+   "url": "https://www.bushtheatre.co.uk/event/attention/",
+   "img": null,
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -925,6 +960,42 @@
    "perf_dates": [],
    "schedule": {},
    "typical_times": []
+  },
+  {
+   "title": "Bad Romance! An Alternative Valentine's Circus Cabaret",
+   "venue": "Jacksons Lane",
+   "area": "Highgate",
+   "tier": "FR",
+   "kind": "show",
+   "type": "Play",
+   "start": "2027-02-12",
+   "end": "2027-02-14",
+   "url": "https://www.jacksonslane.org.uk/events/bad-romance-an-alternative-valentines-circus-cabaret/",
+   "img": null,
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "19:00"
+   ]
+  },
+  {
+   "title": "Balance",
+   "venue": "Jacksons Lane",
+   "area": "Highgate",
+   "tier": "FR",
+   "kind": "show",
+   "type": "Play",
+   "start": "2027-03-06",
+   "end": "2027-03-06",
+   "url": "https://www.jacksonslane.org.uk/events/balance/",
+   "img": null,
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "19:00"
+   ]
   },
   {
    "title": "Ballet Black: Unbound",
@@ -1606,6 +1677,26 @@
    "typical_times": []
   },
   {
+   "title": "Blast Off! Jacksons Lane Cosmic Circus Cabaret for Kids",
+   "venue": "Jacksons Lane",
+   "area": "Highgate",
+   "tier": "FR",
+   "kind": "show",
+   "type": "Play",
+   "start": "2027-02-16",
+   "end": "2027-02-21",
+   "url": "https://www.jacksonslane.org.uk/events/blast-off-jacksons-lane-cosmic-circus-cabaret-for-kids/",
+   "img": null,
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "11:00",
+    "14:00",
+    "17:00"
+   ]
+  },
+  {
    "title": "Born Yesterday — Written by Joe Venable and Rob Gathercole",
    "venue": "King's Head Theatre",
    "area": "Islington",
@@ -1672,8 +1763,8 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-17",
-   "end": "2026-12-17",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
    "url": "https://royalcourttheatre.com/whats-on/calendar",
    "img": "img/0105a856dcc0.webp",
    "source": "venue",
@@ -1688,8 +1779,8 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-17",
-   "end": "2026-12-17",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
    "url": "https://www.hackneyempire.co.uk/whats-on/calendar",
    "img": "img/e211f476cdaa.webp",
    "source": "venue",
@@ -1698,22 +1789,22 @@
    "typical_times": []
   },
   {
-   "title": "Calendar, 17 Dec 2026",
+   "title": "Calendar, 18 Dec 2026",
    "venue": "Theatre Royal Stratford East",
    "area": "Stratford",
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-17",
-   "end": "2026-12-17",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
    "url": "https://www.stratfordeast.com/whats-on/calendar/",
    "img": "img/cb18bff3ba18.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
    "typical_times": [
-    "10:00",
-    "14:00"
+    "18:30",
+    "21:00"
    ]
   },
   {
@@ -1731,6 +1822,25 @@
    "perf_dates": [],
    "schedule": {},
    "typical_times": []
+  },
+  {
+   "title": "Classes & Courses",
+   "venue": "Jacksons Lane",
+   "area": "Highgate",
+   "tier": "FR",
+   "kind": "workshop",
+   "type": "Workshop",
+   "start": "2026-09-01",
+   "end": "2026-12-30",
+   "url": "https://www.jacksonslane.org.uk/whats-on/classes-courses/",
+   "img": "img/bb256fb3a1f1.webp",
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "17:00",
+    "19:00"
+   ]
   },
   {
    "title": "Comedy",
@@ -1765,6 +1875,25 @@
    "typical_times": [
     "14:00",
     "18:00"
+   ]
+  },
+  {
+   "title": "Cricket & the Freebugs",
+   "venue": "Jacksons Lane",
+   "area": "Highgate",
+   "tier": "FR",
+   "kind": "show",
+   "type": "Comedy",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "url": "https://www.jacksonslane.org.uk/events/cricket-the-freebugs/",
+   "img": null,
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "11:00",
+    "14:00"
    ]
   },
   {
@@ -2105,13 +2234,12 @@
    "tier": "FR",
    "kind": "show",
    "type": "Panto",
-   "start": "2026-12-17",
+   "start": "2026-12-19",
    "end": "2027-01-02",
    "url": "https://kingsheadtheatre.com/whats-on/dick-whittington-adults-only-5tkn",
    "img": "img/e76b2079b528.webp",
    "source": "venue",
    "perf_dates": [
-    "2026-12-17",
     "2026-12-19",
     "2026-12-22",
     "2026-12-26",
@@ -2130,9 +2258,6 @@
      "19:00"
     ],
     "2": [
-     "19:00"
-    ],
-    "3": [
      "19:00"
     ],
     "5": [
@@ -2171,7 +2296,7 @@
    "start": "2026-12-18",
    "end": "2026-12-19",
    "url": "https://sohotheatre.com/events/do-all-the-christmas-things/",
-   "img": null,
+   "img": "img/f68d22421cce.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -3624,6 +3749,24 @@
    "typical_times": []
   },
   {
+   "title": "Elephant",
+   "venue": "Jacksons Lane",
+   "area": "Highgate",
+   "tier": "FR",
+   "kind": "show",
+   "type": "Play",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "url": "https://www.jacksonslane.org.uk/events/elephant/",
+   "img": null,
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "19:00"
+   ]
+  },
+  {
    "title": "Elsewhere",
    "venue": "Royal Court Theatre",
    "area": "Sloane Square",
@@ -3691,25 +3834,6 @@
    "perf_dates": [],
    "schedule": {},
    "typical_times": []
-  },
-  {
-   "title": "Family Freestyle at Sadler's Wells East",
-   "venue": "Sadler's Wells",
-   "area": "Islington",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-01-03",
-   "end": "2026-12-18",
-   "url": "https://www.sadlerswells.com/whats-on/family-freestyle-sadlers-wells-east-2027/",
-   "img": "img/934634d14a54.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "10:00",
-    "11:00"
-   ]
   },
   {
    "title": "Fault — Written by Tom Ratcliffe",
@@ -3816,60 +3940,6 @@
    ]
   },
   {
-   "title": "For Dolores — Written by Eva O’Connor",
-   "venue": "King's Head Theatre",
-   "area": "Islington",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-03-31",
-   "end": "2027-04-17",
-   "url": "https://kingsheadtheatre.com/whats-on/for-dolores-n1vf",
-   "img": "img/979f80636796.webp",
-   "source": "venue",
-   "perf_dates": [
-    "2027-03-31",
-    "2027-04-01",
-    "2027-04-02",
-    "2027-04-03",
-    "2027-04-05",
-    "2027-04-06",
-    "2027-04-07",
-    "2027-04-08",
-    "2027-04-09",
-    "2027-04-10",
-    "2027-04-12",
-    "2027-04-13",
-    "2027-04-14",
-    "2027-04-15",
-    "2027-04-16",
-    "2027-04-17"
-   ],
-   "schedule": {
-    "0": [
-     "19:00"
-    ],
-    "1": [
-     "19:00"
-    ],
-    "2": [
-     "15:00",
-     "19:00"
-    ],
-    "3": [
-     "19:00"
-    ],
-    "4": [
-     "19:00"
-    ],
-    "5": [
-     "14:00",
-     "18:00"
-    ]
-   },
-   "typical_times": []
-  },
-  {
    "title": "Fourteen Again",
    "venue": "Menier Chocolate Factory",
    "area": "Southwark",
@@ -3884,6 +3954,25 @@
    "perf_dates": [],
    "schedule": {},
    "typical_times": []
+  },
+  {
+   "title": "Frogs in Bogs",
+   "venue": "Jacksons Lane",
+   "area": "Highgate",
+   "tier": "FR",
+   "kind": "show",
+   "type": "Comedy",
+   "start": "2027-03-21",
+   "end": "2027-03-21",
+   "url": "https://www.jacksonslane.org.uk/events/frogs-in-bogs/",
+   "img": null,
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "11:00",
+    "14:00"
+   ]
   },
   {
    "title": "Furniture Boys — Written by Emily Weitzman",
@@ -3939,7 +4028,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-01-30",
-   "end": "2027-12-17",
+   "end": "2027-12-19",
    "url": "https://www.shakespearesglobe.com/whats-on/ghosts-and-ghouls-family-tour/",
    "img": "img/c8e1670f68b0.webp",
    "source": "venue",
@@ -4011,7 +4100,7 @@
    "kind": "workshop",
    "type": "Workshop",
    "start": "2026-03-31",
-   "end": "2027-12-17",
+   "end": "2027-12-19",
    "url": "https://www.shakespearesglobe.com/whats-on/hamlet-family-workshop-5-8-years/",
    "img": "img/9bb68effd86d.webp",
    "source": "venue",
@@ -4027,7 +4116,7 @@
    "kind": "workshop",
    "type": "Workshop",
    "start": "2026-03-31",
-   "end": "2027-12-17",
+   "end": "2027-12-19",
    "url": "https://www.shakespearesglobe.com/whats-on/family-workshop-9-11-hamlet/",
    "img": "img/e88286f1e3cb.webp",
    "source": "venue",
@@ -4043,7 +4132,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-01-31",
-   "end": "2027-12-17",
+   "end": "2027-12-19",
    "url": "https://www.shakespearesglobe.com/whats-on/heaven-to-hell-tour/",
    "img": "img/e4db8fb0d0fa.webp",
    "source": "venue",
@@ -5074,6 +5163,24 @@
    ]
   },
   {
+   "title": "Jan Blake: Why Puss & Dog are No Longer Friends & other Caribbean Tales",
+   "venue": "Jacksons Lane",
+   "area": "Highgate",
+   "tier": "FR",
+   "kind": "show",
+   "type": "Play",
+   "start": "2027-03-06",
+   "end": "2027-03-06",
+   "url": "https://www.jacksonslane.org.uk/events/jan-blake-why-puss-dog-are-no-longer-friends-other-caribbean-tales/",
+   "img": null,
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "11:00"
+   ]
+  },
+  {
    "title": "Jasmin Vardimon Company",
    "venue": "Sadler's Wells",
    "area": "Islington",
@@ -5119,7 +5226,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-02-14",
-   "end": "2027-12-17",
+   "end": "2027-12-19",
    "url": "https://www.shakespearesglobe.com/whats-on/julius-caesar/",
    "img": "img/a577e1255f4f.webp",
    "source": "venue",
@@ -5156,7 +5263,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-02-14",
-   "end": "2027-12-17",
+   "end": "2027-12-19",
    "url": "https://www.shakespearesglobe.com/whats-on/king-john/",
    "img": "img/8022c94a31bf.webp",
    "source": "venue",
@@ -5165,7 +5272,26 @@
    "typical_times": []
   },
   {
-   "title": "Lawrence Dodd: This Can’t Be It",
+   "title": "Knitting Memories Workshop",
+   "venue": "Jacksons Lane",
+   "area": "Highgate",
+   "tier": "FR",
+   "kind": "workshop",
+   "type": "Workshop",
+   "start": "2027-02-05",
+   "end": "2027-02-05",
+   "url": "https://www.jacksonslane.org.uk/events/knitting-memories-workshop/",
+   "img": null,
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "14:00",
+    "16:00"
+   ]
+  },
+  {
+   "title": "Lawrence Dodd: This Can't Be It",
    "venue": "Soho Theatre",
    "area": "Soho",
    "tier": "OWE",
@@ -5174,7 +5300,7 @@
    "start": "2026-12-19",
    "end": "2026-12-19",
    "url": "https://sohotheatre.com/events/lawrence-dodd-this-cant-be-it-2/",
-   "img": null,
+   "img": "img/d4cc6b7f7a28.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -5208,10 +5334,10 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-17",
+   "start": "2026-12-18",
    "end": "2026-12-19",
    "url": "https://sohotheatre.com/events/lil-wenker-boyking/",
-   "img": null,
+   "img": "img/5ffcfda5e3ec.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -6814,6 +6940,25 @@
    "typical_times": []
   },
   {
+   "title": "Madame Chandelier's Grand Theft Opera",
+   "venue": "Jacksons Lane",
+   "area": "Highgate",
+   "tier": "FR",
+   "kind": "show",
+   "type": "Opera",
+   "start": "2027-02-07",
+   "end": "2027-02-07",
+   "url": "https://www.jacksonslane.org.uk/events/madame-chandeliers-grand-theft-opera/",
+   "img": null,
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "11:00",
+    "14:00"
+   ]
+  },
+  {
    "title": "Martha Graham Dance Company",
    "venue": "Sadler's Wells",
    "area": "Islington",
@@ -6855,15 +7000,14 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-01-23",
-   "end": "2026-12-17",
+   "end": "2026-12-22",
    "url": "https://sohotheatre.com/events/max-olesker-making-the-cut/",
-   "img": null,
+   "img": "img/74c55f96e7d3.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
    "typical_times": [
     "02:00",
-    "15:00",
     "18:45"
    ]
   },
@@ -6877,11 +7021,29 @@
    "start": "2026-12-23",
    "end": "2026-12-23",
    "url": "https://sohotheatre.com/events/megasquirt-fully-loaded/",
-   "img": null,
+   "img": "img/63678c07e57c.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
    "typical_times": []
+  },
+  {
+   "title": "Melic: Knitting Memories",
+   "venue": "Jacksons Lane",
+   "area": "Highgate",
+   "tier": "FR",
+   "kind": "show",
+   "type": "Play",
+   "start": "2027-02-05",
+   "end": "2027-02-06",
+   "url": "https://www.jacksonslane.org.uk/events/melic-knitting-memories/",
+   "img": null,
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "13:00"
+   ]
   },
   {
    "title": "Monument",
@@ -6926,7 +7088,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-06-10",
-   "end": "2027-12-17",
+   "end": "2027-12-19",
    "url": "https://www.shakespearesglobe.com/whats-on/mother-courage-and-her-children/",
    "img": "img/21ed1ca299f0.webp",
    "source": "venue",
@@ -6952,7 +7114,7 @@
     "10:30",
     "13:45",
     "14:45",
-    "19:00"
+    "19:45"
    ]
   },
   {
@@ -7039,7 +7201,7 @@
    "start": "2026-12-19",
    "end": "2026-12-19",
    "url": "https://sohotheatre.com/events/musical-magic-box-3/",
-   "img": null,
+   "img": "img/000f423bd5ef.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -7072,13 +7234,12 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-17",
+   "start": "2026-12-18",
    "end": "2027-01-09",
    "url": "https://kilntheatre.com/whats-on/nine-night/",
    "img": "img/51ea262e3781.webp",
    "source": "venue",
    "perf_dates": [
-    "2026-12-17",
     "2026-12-18",
     "2026-12-19",
     "2026-12-21",
@@ -7192,6 +7353,41 @@
    "typical_times": []
   },
   {
+   "title": "Out of the Box",
+   "venue": "Jacksons Lane",
+   "area": "Highgate",
+   "tier": "FR",
+   "kind": "show",
+   "type": "Comedy",
+   "start": "2027-03-14",
+   "end": "2027-03-14",
+   "url": "https://www.jacksonslane.org.uk/events/out-of-the-box/",
+   "img": null,
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "11:00",
+    "14:00"
+   ]
+  },
+  {
+   "title": "Paddington The Musical",
+   "venue": "Hippodrome Casino",
+   "area": "Leicester Square",
+   "tier": "WE",
+   "kind": "show",
+   "type": "Musical",
+   "start": null,
+   "end": "2028-01-02",
+   "url": "https://www.ianvisits.co.uk/calendar/paddington-the-musical-424729/",
+   "img": null,
+   "source": "ianvisits",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": []
+  },
+  {
    "title": "Past, Present and Future",
    "venue": "Battersea Arts Centre",
    "area": "Battersea",
@@ -7210,6 +7406,25 @@
    ]
   },
   {
+   "title": "Penguin",
+   "venue": "Jacksons Lane",
+   "area": "Highgate",
+   "tier": "FR",
+   "kind": "show",
+   "type": "Dance",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "url": "https://www.jacksonslane.org.uk/events/penguin/",
+   "img": null,
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "11:00",
+    "14:00"
+   ]
+  },
+  {
    "title": "Philharmonia Brass at Christmas",
    "venue": "Soho Theatre",
    "area": "Soho",
@@ -7219,7 +7434,7 @@
    "start": "2026-12-20",
    "end": "2026-12-20",
    "url": "https://sohotheatre.com/events/philharmonia-brass-at-christmas-2/",
-   "img": null,
+   "img": "img/f4123ab8d5be.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -7236,13 +7451,34 @@
    "kind": "show",
    "type": "Musical",
    "start": "2026-11-28",
-   "end": "2027-12-17",
+   "end": "2027-12-19",
    "url": "https://www.shakespearesglobe.com/whats-on/pinocchio/",
    "img": "img/8986cab6e99a.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
    "typical_times": []
+  },
+  {
+   "title": "Pinocchio: Indefinite Articles",
+   "venue": "Jacksons Lane",
+   "area": "Highgate",
+   "tier": "FR",
+   "kind": "show",
+   "type": "Comedy",
+   "start": "2026-12-18",
+   "end": "2026-12-20",
+   "url": "https://www.jacksonslane.org.uk/events/pinocchio/",
+   "img": null,
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "12:00",
+    "15:00",
+    "16:00",
+    "17:30"
+   ]
   },
   {
    "title": "Playing Shakespeare with Deutsche Bank: A Midsummer Night's Dream",
@@ -7252,7 +7488,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-03-04",
-   "end": "2027-12-17",
+   "end": "2027-12-19",
    "url": "https://www.shakespearesglobe.com/whats-on/playing-shakespeare-a-midsummer-nights-dream/",
    "img": "img/26599589b21f.webp",
    "source": "venue",
@@ -7325,7 +7561,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Musical",
-   "start": "2026-12-16",
+   "start": "2026-12-17",
    "end": "2027-05-08",
    "url": "https://bridgetheatre.co.uk/en-GB/event/musical/pride-tickets",
    "img": "img/d71e212af061.webp",
@@ -8134,6 +8370,25 @@
    "schedule": {},
    "typical_times": [
     "09:00"
+   ]
+  },
+  {
+   "title": "Puss in Boots",
+   "venue": "Jacksons Lane",
+   "area": "Highgate",
+   "tier": "FR",
+   "kind": "show",
+   "type": "Play",
+   "start": "2027-03-30",
+   "end": "2027-04-02",
+   "url": "https://www.jacksonslane.org.uk/events/puss-in-boots/",
+   "img": null,
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "11:00",
+    "14:00"
    ]
   },
   {
@@ -9076,7 +9331,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-01-30",
-   "end": "2027-12-17",
+   "end": "2027-12-19",
    "url": "https://www.shakespearesglobe.com/whats-on/romeo-and-juliet-gcse-boost/",
    "img": "img/c155205ac465.webp",
    "source": "venue",
@@ -9092,7 +9347,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-02-14",
-   "end": "2027-12-17",
+   "end": "2027-12-19",
    "url": "https://www.shakespearesglobe.com/whats-on/rutgers-conservatory-macbeth/",
    "img": "img/54c2da37a209.webp",
    "source": "venue",
@@ -9134,6 +9389,36 @@
     "09:30",
     "17:30"
    ]
+  },
+  {
+   "title": "Selina Mosinski: Puss in Boots - A Working Class Fairy Tale — By Selina Mosinski",
+   "venue": "King's Head Theatre",
+   "area": "Islington",
+   "tier": "FR",
+   "kind": "show",
+   "type": "Comedy",
+   "start": "2027-03-25",
+   "end": "2027-03-27",
+   "url": "https://kingsheadtheatre.com/whats-on/selina-mosinski-puss-in-boots-a-working-class-fairy-tale-5cdn",
+   "img": "img/087d1273b657.webp",
+   "source": "venue",
+   "perf_dates": [
+    "2027-03-25",
+    "2027-03-26",
+    "2027-03-27"
+   ],
+   "schedule": {
+    "3": [
+     "21:00"
+    ],
+    "4": [
+     "21:00"
+    ],
+    "5": [
+     "20:00"
+    ]
+   },
+   "typical_times": []
   },
   {
    "title": "Shadow World",
@@ -9799,13 +10084,32 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-01-09",
-   "end": "2027-12-17",
+   "end": "2027-12-19",
    "url": "https://www.shakespearesglobe.com/whats-on/shakespeares-true-crimes-walking-tour/",
    "img": "img/c47fb345bc26.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
    "typical_times": []
+  },
+  {
+   "title": "Silent Jon & the Magical Egg Quest",
+   "venue": "Jacksons Lane",
+   "area": "Highgate",
+   "tier": "FR",
+   "kind": "show",
+   "type": "Comedy",
+   "start": "2027-02-28",
+   "end": "2027-02-28",
+   "url": "https://www.jacksonslane.org.uk/events/silent-jon-the-magical-egg-quest/",
+   "img": null,
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "11:00",
+    "14:00"
+   ]
   },
   {
    "title": "Spencer Jones: Dogs",
@@ -9817,7 +10121,7 @@
    "start": "2026-12-23",
    "end": "2026-12-23",
    "url": "https://sohotheatre.com/events/spencer-jones-dogs/",
-   "img": null,
+   "img": "img/c32dfdab31fe.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -10627,7 +10931,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-01-31",
-   "end": "2027-12-17",
+   "end": "2027-12-19",
    "url": "https://www.shakespearesglobe.com/whats-on/sword-fighting-demonstration/",
    "img": "img/f03f726e9559.webp",
    "source": "venue",
@@ -10678,8 +10982,8 @@
    "type": "Play",
    "start": "2026-12-23",
    "end": "2026-12-23",
-   "url": "https://sohotheatre.com/events/taylor-mac-holiday-sauce/",
-   "img": null,
+   "url": "https://sohotheatre.com/events/taylor-mac-holiday-sauce-tickets-cabaret-soho-theatre/",
+   "img": "img/d86584ffb8aa.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -11581,7 +11885,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-01-24",
-   "end": "2027-12-17",
+   "end": "2027-12-19",
    "url": "https://www.shakespearesglobe.com/whats-on/the-animals-come-to-the-table/",
    "img": "img/51a54a030a25.webp",
    "source": "venue",
@@ -11622,25 +11926,6 @@
    "perf_dates": [],
    "schedule": {},
    "typical_times": []
-  },
-  {
-   "title": "The Big Festive Boogie: Inspired by Ebony Scrooge",
-   "venue": "Sadler's Wells",
-   "area": "Islington",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Dance",
-   "start": "2026-01-03",
-   "end": "2026-12-18",
-   "url": "https://www.sadlerswells.com/whats-on/the-dance-floor-the-big-festive-boogie/",
-   "img": "img/934634d14a54.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "18:45",
-    "19:15"
-   ]
   },
   {
    "title": "The Briar Patch",
@@ -12579,6 +12864,25 @@
    "typical_times": []
   },
   {
+   "title": "The Hideout",
+   "venue": "Jacksons Lane",
+   "area": "Highgate",
+   "tier": "FR",
+   "kind": "show",
+   "type": "Play",
+   "start": "2027-03-07",
+   "end": "2027-03-07",
+   "url": "https://www.jacksonslane.org.uk/events/the-hideout/",
+   "img": null,
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "11:00",
+    "14:00"
+   ]
+  },
+  {
    "title": "The Inequalities",
    "venue": "Almeida Theatre",
    "area": "Islington",
@@ -12623,12 +12927,31 @@
    "type": "Play",
    "start": "2026-01-03",
    "end": "2026-12-22",
-   "url": "https://sohotheatre.com/events/the-nutcracker-and-the-mouse-king/",
-   "img": null,
+   "url": "https://sohotheatre.com/events/the-nutcracker-and-the-mouse-king-tickets-family-theatre-soho-theatre/",
+   "img": "img/57009d97c790.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
    "typical_times": []
+  },
+  {
+   "title": "The Princess and the Frog",
+   "venue": "Jacksons Lane",
+   "area": "Highgate",
+   "tier": "FR",
+   "kind": "show",
+   "type": "Dance",
+   "start": "2027-03-30",
+   "end": "2027-04-02",
+   "url": "https://www.jacksonslane.org.uk/events/the-princess-and-the-frog/",
+   "img": null,
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "11:00",
+    "14:00"
+   ]
   },
   {
    "title": "The Rabbi, The Wife & The Prick",
@@ -12975,7 +13298,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-01-15",
-   "end": "2027-12-17",
+   "end": "2027-12-19",
    "url": "https://www.shakespearesglobe.com/whats-on/the-seagull/",
    "img": "img/8e593de09179.webp",
    "source": "venue",
@@ -14453,7 +14776,7 @@
    "kind": "workshop",
    "type": "Workshop",
    "start": "2026-02-13",
-   "end": "2027-12-17",
+   "end": "2027-12-19",
    "url": "https://www.shakespearesglobe.com/whats-on/the-tempest-family-workshop-5-8-years/",
    "img": "img/0ac276a48f11.webp",
    "source": "venue",
@@ -14469,7 +14792,7 @@
    "kind": "workshop",
    "type": "Workshop",
    "start": "2026-02-19",
-   "end": "2027-12-17",
+   "end": "2027-12-19",
    "url": "https://www.shakespearesglobe.com/whats-on/the-tempest-family-workshop-9-11-years/",
    "img": "img/02be675774f9.webp",
    "source": "venue",
@@ -14484,16 +14807,20 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-17",
+   "start": "2026-12-18",
    "end": "2026-12-19",
    "url": "https://www.arcolatheatre.com/event/the-ugly-one/",
    "img": "img/ccdf3ac1251f.webp",
    "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "19:00"
-   ]
+   "perf_dates": [
+    "2026-12-18"
+   ],
+   "schedule": {
+    "4": [
+     "18:30"
+    ]
+   },
+   "typical_times": []
   },
   {
    "title": "The Ugly One — Fri 18 Dec 2026, 6:30pm",
@@ -14562,26 +14889,23 @@
    "typical_times": []
   },
   {
-   "title": "The Ugly One — Thu 17 Dec 2026, 7:00pm",
-   "venue": "Arcola Theatre",
-   "area": "Dalston",
-   "tier": "OWE",
+   "title": "The Ultimate Bubble Show",
+   "venue": "Jacksons Lane",
+   "area": "Highgate",
+   "tier": "FR",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-17",
-   "end": "2026-12-17",
-   "url": "https://www.arcolatheatre.com/event/the-ugly-one/",
-   "img": "img/ccdf3ac1251f.webp",
+   "start": "2026-12-30",
+   "end": "2027-01-03",
+   "url": "https://www.jacksonslane.org.uk/events/the-ultimate-bubble-show/",
+   "img": null,
    "source": "venue",
-   "perf_dates": [
-    "2026-12-17"
-   ],
-   "schedule": {
-    "3": [
-     "19:00"
-    ]
-   },
-   "typical_times": []
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "11:00",
+    "15:00"
+   ]
   },
   {
    "title": "The Winslow Boy",
@@ -14650,6 +14974,26 @@
    "typical_times": []
   },
   {
+   "title": "There's a Monster in Your (Christmas) Show",
+   "venue": "Jacksons Lane",
+   "area": "Highgate",
+   "tier": "FR",
+   "kind": "show",
+   "type": "Comedy",
+   "start": "2026-12-22",
+   "end": "2026-12-28",
+   "url": "https://www.jacksonslane.org.uk/events/theres-a-monster-in-your-christmas-show/",
+   "img": null,
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "11:00",
+    "12:00",
+    "15:00"
+   ]
+  },
+  {
    "title": "There’s Something About Adam Black",
    "venue": "The Yard Theatre",
    "area": "Hackney Wick",
@@ -14680,7 +15024,7 @@
    "start": "2026-12-21",
    "end": "2026-12-23",
    "url": "https://sohotheatre.com/events/those-people-2/",
-   "img": null,
+   "img": "img/6bfeb356ae61.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -14751,7 +15095,7 @@
    "kind": "workshop",
    "type": "Workshop",
    "start": "2026-04-03",
-   "end": "2027-12-17",
+   "end": "2027-12-19",
    "url": "https://www.shakespearesglobe.com/whats-on/twelfth-night-family-workshop-5-8-years/",
    "img": "img/d351789074cc.webp",
    "source": "venue",
@@ -14767,7 +15111,7 @@
    "kind": "workshop",
    "type": "Workshop",
    "start": "2026-04-03",
-   "end": "2027-12-17",
+   "end": "2027-12-19",
    "url": "https://www.shakespearesglobe.com/whats-on/twelfth-night-family-workshop-9-11-years/",
    "img": "img/9d9bb88996d6.webp",
    "source": "venue",
@@ -15098,16 +15442,14 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-17",
+   "start": "2026-12-23",
    "end": "2026-12-23",
    "url": "https://sohotheatre.com/events/vir-das-the-test-run/",
-   "img": null,
+   "img": "img/25b2e9e08dff.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
-   "typical_times": [
-    "21:00"
-   ]
+   "typical_times": []
   },
   {
    "title": "Wang Yeu-Kwn / Shimmering Production",
@@ -15184,7 +15526,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-17",
+   "start": "2026-12-18",
    "end": "2027-05-08",
    "url": "https://bridgetheatre.co.uk/en-GB/whats-on/musical",
    "img": null,
@@ -15273,7 +15615,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-17",
+   "start": "2027-01-08",
    "end": "2027-01-28",
    "url": "https://royalcourttheatre.com/whats-on/category/writers",
    "img": "img/ef0e9bd6f004.webp",
@@ -15346,14 +15688,16 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-17",
+   "start": "2027-01-28",
    "end": "2027-01-28",
    "url": "https://royalcourttheatre.com/events/writers-card-zoom-focus-sessions",
    "img": "img/1cb1a80867a9.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
-   "typical_times": []
+   "typical_times": [
+    "08:00"
+   ]
   },
   {
    "title": "Yasuke",
@@ -15396,6 +15740,24 @@
    "typical_times": []
   },
   {
+   "title": "You Too Can Tutu / Knot",
+   "venue": "Jacksons Lane",
+   "area": "Highgate",
+   "tier": "FR",
+   "kind": "show",
+   "type": "Dance",
+   "start": "2027-03-05",
+   "end": "2027-03-05",
+   "url": "https://www.jacksonslane.org.uk/events/mixed-doubles-you-too-can-tutu-knot/",
+   "img": null,
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "19:00"
+   ]
+  },
+  {
    "title": "Young Actors Short Course (11-13 years)",
    "venue": "Shakespeare's Globe",
    "area": "Bankside",
@@ -15403,7 +15765,7 @@
    "kind": "workshop",
    "type": "Workshop",
    "start": "2027-01-03",
-   "end": "2027-12-17",
+   "end": "2027-12-19",
    "url": "https://www.shakespearesglobe.com/whats-on/young-actors-short-course-11-13-years/",
    "img": "img/0cd08cb3f0a5.webp",
    "source": "venue",
@@ -15423,7 +15785,7 @@
    "kind": "workshop",
    "type": "Workshop",
    "start": "2027-01-03",
-   "end": "2027-12-17",
+   "end": "2027-12-19",
    "url": "https://www.shakespearesglobe.com/whats-on/young-actors-short-course-8-10-years/",
    "img": "img/2a83bc092fd5.webp",
    "source": "venue",
