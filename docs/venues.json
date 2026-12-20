@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19",
+ "generated": "2026-12-20",
  "venues": [
   {
    "name": "Adelphi Theatre",
@@ -307,7 +307,7 @@
    "tier": "WE",
    "area": "Leicester Square",
    "url": null,
-   "count": 1
+   "count": 0
   },
   {
    "name": "The Arts at Marble Arch",
@@ -335,7 +335,7 @@
    "tier": "OWE",
    "area": "Dalston",
    "url": "https://www.arcolatheatre.com",
-   "count": 547
+   "count": 544
   },
   {
    "name": "Bush Theatre",
@@ -370,7 +370,7 @@
    "tier": "OWE",
    "area": "Sloane Square",
    "url": "https://royalcourttheatre.com",
-   "count": 23
+   "count": 21
   },
   {
    "name": "Young Vic",
@@ -489,7 +489,7 @@
    "tier": "OWE",
    "area": "Soho",
    "url": "https://sohotheatre.com",
-   "count": 12
+   "count": 8
   },
   {
    "name": "Soho Theatre Walthamstow",
@@ -503,7 +503,7 @@
    "tier": "OWE",
    "area": "Islington",
    "url": "https://www.sadlerswells.com",
-   "count": 17
+   "count": 19
   },
   {
    "name": "Rose Theatre Kingston",
@@ -699,7 +699,7 @@
    "tier": "FR",
    "area": "Caledonian Road",
    "url": "https://www.pleasance.co.uk",
-   "count": 1
+   "count": 0
   },
   {
    "name": "Tabard Theatre",
