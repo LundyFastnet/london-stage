@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21",
+ "generated": "2026-12-22",
  "venues": [
   {
    "name": "Adelphi Theatre",
@@ -370,7 +370,7 @@
    "tier": "OWE",
    "area": "Sloane Square",
    "url": "https://royalcourttheatre.com",
-   "count": 21
+   "count": 22
   },
   {
    "name": "Young Vic",
@@ -461,7 +461,7 @@
    "tier": "OWE",
    "area": "Hackney",
    "url": "https://www.hackneyempire.co.uk",
-   "count": 24
+   "count": 25
   },
   {
    "name": "Riverside Studios",
@@ -503,7 +503,7 @@
    "tier": "OWE",
    "area": "Islington",
    "url": "https://www.sadlerswells.com",
-   "count": 19
+   "count": 20
   },
   {
    "name": "Rose Theatre Kingston",
@@ -629,7 +629,7 @@
    "tier": "FR",
    "area": "Islington",
    "url": "https://kingsheadtheatre.com",
-   "count": 11
+   "count": 0
   },
   {
    "name": "Finborough Theatre",
