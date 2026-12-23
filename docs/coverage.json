@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22",
+ "generated": "2026-12-23",
  "venues_total": 131,
  "venues_with_url": 55,
  "venues_without_url": [
@@ -111,9 +111,9 @@
  "events_per_venue": {
   "Almeida Theatre": 25,
   "Arcola Theatre": 551,
-  "Bush Theatre": 5,
+  "Bush Theatre": 6,
   "Hampstead Theatre": 7,
-  "Kiln Theatre": 104,
+  "Kiln Theatre": 103,
   "Donmar Warehouse": 0,
   "Royal Court Theatre": 23,
   "Young Vic": 0,
@@ -139,7 +139,7 @@
   "Wilton's Music Hall": 0,
   "Unicorn Theatre": 0,
   "Polka Theatre": 0,
-  "Battersea Arts Centre": 5,
+  "Battersea Arts Centre": 6,
   "Greenwich Theatre": 0,
   "Southbank Centre": 0,
   "Hoxton Hall": 0,
