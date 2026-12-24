@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23",
+ "generated": "2026-12-24",
  "venues": [
   {
    "name": "Adelphi Theatre",
@@ -328,7 +328,7 @@
    "tier": "OWE",
    "area": "Islington",
    "url": "https://almeida.co.uk",
-   "count": 11
+   "count": 24
   },
   {
    "name": "Arcola Theatre",
@@ -342,7 +342,7 @@
    "tier": "OWE",
    "area": "Shepherd's Bush",
    "url": "https://www.bushtheatre.co.uk",
-   "count": 1
+   "count": 0
   },
   {
    "name": "Hampstead Theatre",
@@ -363,7 +363,7 @@
    "tier": "OWE",
    "area": "Covent Garden",
    "url": "https://www.donmarwarehouse.com",
-   "count": 0
+   "count": 2
   },
   {
    "name": "Royal Court Theatre",
@@ -475,7 +475,7 @@
    "tier": "OWE",
    "area": "Charing Cross",
    "url": "https://www.charingcrosstheatre.co.uk",
-   "count": 0
+   "count": 1
   },
   {
    "name": "Other Palace",
@@ -489,7 +489,7 @@
    "tier": "OWE",
    "area": "Soho",
    "url": "https://sohotheatre.com",
-   "count": 6
+   "count": 0
   },
   {
    "name": "Soho Theatre Walthamstow",
@@ -503,7 +503,7 @@
    "tier": "OWE",
    "area": "Islington",
    "url": "https://www.sadlerswells.com",
-   "count": 20
+   "count": 19
   },
   {
    "name": "Rose Theatre Kingston",

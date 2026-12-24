@@ -1,7 +1,26 @@
 {
- "generated": "2026-12-23",
- "count": 718,
+ "generated": "2026-12-24",
+ "count": 726,
  "shows": [
+  {
+   "title": "1000 (Millennia)",
+   "venue": "Almeida Theatre",
+   "area": "Islington",
+   "tier": "OWE",
+   "kind": "show",
+   "type": "Play",
+   "start": "2026-07-11",
+   "end": "2026-12-28",
+   "url": "https://almeida.co.uk/whats-on/1000-millennia/",
+   "img": "img/1ac8a600eb2d.webp",
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "14:00",
+    "19:00"
+   ]
+  },
   {
    "title": "32 Peak Street",
    "venue": "Arcola Theatre",
@@ -681,6 +700,25 @@
    "typical_times": []
   },
   {
+   "title": "A Doll's House",
+   "venue": "Almeida Theatre",
+   "area": "Islington",
+   "tier": "OWE",
+   "kind": "show",
+   "type": "Play",
+   "start": "2026-03-31",
+   "end": "2026-12-28",
+   "url": "https://almeida.co.uk/whats-on/a-dolls-house-play/",
+   "img": "img/56b5cc3d5c95.webp",
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "14:00",
+    "19:30"
+   ]
+  },
+  {
    "title": "A Midsummer Night's Dream: On Stage Family Workshop (9-11 years)",
    "venue": "Shakespeare's Globe",
    "area": "Bankside",
@@ -774,7 +812,7 @@
    "tier": "FR",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-23",
+   "start": "2026-12-24",
    "end": "2027-04-02",
    "url": "https://www.jacksonslane.org.uk/whats-on/all-performances/",
    "img": "img/c97a8329c4f5.webp",
@@ -810,7 +848,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-01-30",
-   "end": "2027-03-13",
+   "end": "2027-12-28",
    "url": "https://almeida.co.uk/whats-on/almeida-out-there-dinner-in-leith/",
    "img": "img/34235aae2d62.webp",
    "source": "venue",
@@ -837,14 +875,33 @@
    ]
   },
   {
+   "title": "American Psycho 2026",
+   "venue": "Almeida Theatre",
+   "area": "Islington",
+   "tier": "OWE",
+   "kind": "show",
+   "type": "Play",
+   "start": "2026-01-23",
+   "end": "2026-12-28",
+   "url": "https://almeida.co.uk/whats-on/american-psycho-2026/",
+   "img": "img/b3b7ba87f83b.webp",
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "14:00",
+    "19:30"
+   ]
+  },
+  {
    "title": "American Psycho: Marble Arch",
    "venue": "Almeida Theatre",
    "area": "Islington",
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-11-10",
-   "end": "2027-03-22",
+   "start": "2027-03-22",
+   "end": "2027-12-28",
    "url": "https://almeida.co.uk/whats-on/american-psycho-marble-arch/",
    "img": "img/b3b7ba87f83b.webp",
    "source": "venue",
@@ -856,6 +913,25 @@
    ]
   },
   {
+   "title": "Angel to Olympus",
+   "venue": "Almeida Theatre",
+   "area": "Islington",
+   "tier": "OWE",
+   "kind": "show",
+   "type": "Play",
+   "start": "2026-12-06",
+   "end": "2026-12-28",
+   "url": "https://almeida.co.uk/whats-on/angel-to-olympus/",
+   "img": "img/909c90ffbc36.webp",
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "14:00",
+    "18:00"
+   ]
+  },
+  {
    "title": "Arturo Brachetti",
    "venue": "Sadler's Wells",
    "area": "Islington",
@@ -863,25 +939,9 @@
    "kind": "show",
    "type": "Play",
    "start": "2027-01-03",
-   "end": "2027-12-23",
+   "end": "2027-12-24",
    "url": "https://www.sadlerswells.com/whats-on/arturo-brachetti-solo/",
    "img": "img/934634d14a54.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": []
-  },
-  {
-   "title": "ATTENTION",
-   "venue": "Bush Theatre",
-   "area": "Shepherd's Bush",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-23",
-   "end": "2026-12-23",
-   "url": "https://www.bushtheatre.co.uk/event/attention/",
-   "img": null,
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -911,7 +971,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2027-01-03",
-   "end": "2027-12-23",
+   "end": "2027-12-24",
    "url": "https://www.sadlerswells.com/whats-on/bad-boys-of-bollywood/",
    "img": "img/934634d14a54.webp",
    "source": "venue",
@@ -1635,6 +1695,26 @@
    "typical_times": []
   },
   {
+   "title": "Beyond Caring",
+   "venue": "Almeida Theatre",
+   "area": "Islington",
+   "tier": "OWE",
+   "kind": "show",
+   "type": "Play",
+   "start": "2026-03-22",
+   "end": "2026-12-28",
+   "url": "https://almeida.co.uk/whats-on/beyond-caring/",
+   "img": "img/12b6d43e9ba4.webp",
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "13:00",
+    "16:00",
+    "19:30"
+   ]
+  },
+  {
    "title": "Blast Off! Jacksons Lane Cosmic Circus Cabaret for Kids",
    "venue": "Jacksons Lane",
    "area": "Highgate",
@@ -1673,14 +1753,33 @@
    ]
   },
   {
+   "title": "Brink",
+   "venue": "Almeida Theatre",
+   "area": "Islington",
+   "tier": "OWE",
+   "kind": "show",
+   "type": "Play",
+   "start": "2026-05-01",
+   "end": "2026-12-28",
+   "url": "https://almeida.co.uk/whats-on/brink/",
+   "img": "img/a2034cfcf621.webp",
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "14:00",
+    "19:00"
+   ]
+  },
+  {
    "title": "Calendar",
    "venue": "Hackney Empire",
    "area": "Hackney",
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-23",
-   "end": "2026-12-23",
+   "start": "2026-12-24",
+   "end": "2026-12-24",
    "url": "https://www.hackneyempire.co.uk/whats-on/calendar",
    "img": "img/e211f476cdaa.webp",
    "source": "venue",
@@ -1689,22 +1788,22 @@
    "typical_times": []
   },
   {
-   "title": "Calendar, 23 Dec 2026",
+   "title": "Calendar, 24 Dec 2026",
    "venue": "Theatre Royal Stratford East",
    "area": "Stratford",
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-23",
-   "end": "2026-12-23",
+   "start": "2026-12-24",
+   "end": "2026-12-24",
    "url": "https://www.stratfordeast.com/whats-on/calendar/",
    "img": "img/cb18bff3ba18.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
    "typical_times": [
-    "12:00",
-    "16:00"
+    "11:00",
+    "15:00"
    ]
   },
   {
@@ -1715,7 +1814,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2027-01-03",
-   "end": "2027-12-23",
+   "end": "2027-12-24",
    "url": "https://www.sadlerswells.com/whats-on/chara-kotsali-amusement-phase/",
    "img": "img/934634d14a54.webp",
    "source": "venue",
@@ -1730,7 +1829,7 @@
    "tier": "FR",
    "kind": "workshop",
    "type": "Workshop",
-   "start": "2026-09-10",
+   "start": "2026-09-14",
    "end": "2027-05-24",
    "url": "https://www.jacksonslane.org.uk/whats-on/classes-courses/",
    "img": "img/bb256fb3a1f1.webp",
@@ -1738,6 +1837,25 @@
    "perf_dates": [],
    "schedule": {},
    "typical_times": []
+  },
+  {
+   "title": "Cleansed",
+   "venue": "Almeida Theatre",
+   "area": "Islington",
+   "tier": "OWE",
+   "kind": "show",
+   "type": "Play",
+   "start": "2026-07-21",
+   "end": "2026-12-28",
+   "url": "https://almeida.co.uk/whats-on/cleansed/",
+   "img": "img/3bd7436ed3b7.webp",
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "14:00",
+    "19:30"
+   ]
   },
   {
    "title": "Comedy",
@@ -1817,7 +1935,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-01-08",
-   "end": "2027-12-23",
+   "end": "2027-12-24",
    "url": "https://www.sadlerswells.com/whats-on/culture-club-2026/",
    "img": "img/934634d14a54.webp",
    "source": "venue",
@@ -1926,7 +2044,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2027-01-03",
-   "end": "2027-12-23",
+   "end": "2027-12-24",
    "url": "https://www.sadlerswells.com/whats-on/pontes-ferreira-repertorio-n3/",
    "img": "img/934634d14a54.webp",
    "source": "venue",
@@ -1983,7 +2101,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-11-10",
-   "end": "2026-12-23",
+   "end": "2026-12-28",
    "url": "https://almeida.co.uk/whats-on/desire-under-the-elms/",
    "img": "img/0802d127c5b7.webp",
    "source": "venue",
@@ -3565,6 +3683,26 @@
    ]
   },
   {
+   "title": "Faith, Hope and Charity",
+   "venue": "Almeida Theatre",
+   "area": "Islington",
+   "tier": "OWE",
+   "kind": "show",
+   "type": "Play",
+   "start": "2026-03-30",
+   "end": "2026-12-28",
+   "url": "https://almeida.co.uk/whats-on/faith-hope-and-charity/",
+   "img": "img/c0b9238c5f60.webp",
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "13:00",
+    "16:00",
+    "19:30"
+   ]
+  },
+  {
    "title": "Family",
    "venue": "Hackney Empire",
    "area": "Hackney",
@@ -3588,7 +3726,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-01-06",
-   "end": "2027-12-23",
+   "end": "2027-12-24",
    "url": "https://www.sadlerswells.com/whats-on/family-freestyle-sadlers-wells-east-2027/",
    "img": "img/934634d14a54.webp",
    "source": "venue",
@@ -3682,7 +3820,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2027-01-03",
-   "end": "2027-12-23",
+   "end": "2027-12-24",
    "url": "https://www.sadlerswells.com/whats-on/gecko-kin/",
    "img": "img/934634d14a54.webp",
    "source": "venue",
@@ -3701,6 +3839,22 @@
    "end": "2027-12-28",
    "url": "https://www.shakespearesglobe.com/whats-on/ghosts-and-ghouls-family-tour/",
    "img": "img/c8e1670f68b0.webp",
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": []
+  },
+  {
+   "title": "Golden Boy",
+   "venue": "Almeida Theatre",
+   "area": "Islington",
+   "tier": "OWE",
+   "kind": "show",
+   "type": "Play",
+   "start": "2026-11-05",
+   "end": "2026-12-28",
+   "url": "https://almeida.co.uk/whats-on/golden-boy/",
+   "img": "img/3d54c283cb06.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -4794,7 +4948,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2027-01-03",
-   "end": "2027-12-23",
+   "end": "2027-12-24",
    "url": "https://www.sadlerswells.com/whats-on/jasmin-vardimon-company-lullaby/",
    "img": "img/934634d14a54.webp",
    "source": "venue",
@@ -5677,6 +5831,26 @@
    "schedule": {},
    "typical_times": [
     "15:00"
+   ]
+  },
+  {
+   "title": "LOVE",
+   "venue": "Almeida Theatre",
+   "area": "Islington",
+   "tier": "OWE",
+   "kind": "show",
+   "type": "Play",
+   "start": "2026-04-06",
+   "end": "2026-12-28",
+   "url": "https://almeida.co.uk/whats-on/love/",
+   "img": "img/c2570499258d.webp",
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "13:00",
+    "16:00",
+    "19:30"
    ]
   },
   {
@@ -6570,7 +6744,7 @@
    "kind": "show",
    "type": "Dance",
    "start": "2026-01-20",
-   "end": "2027-12-23",
+   "end": "2027-12-24",
    "url": "https://www.sadlerswells.com/whats-on/martha-graham-dance-programme-b/",
    "img": "img/934634d14a54.webp",
    "source": "venue",
@@ -6586,7 +6760,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-01-09",
-   "end": "2027-12-23",
+   "end": "2027-12-24",
    "url": "https://www.sadlerswells.com/whats-on/matthew-bournes-new-adventures-cinderella/",
    "img": "img/934634d14a54.webp",
    "source": "venue",
@@ -6595,41 +6769,6 @@
    "typical_times": [
     "14:30"
    ]
-  },
-  {
-   "title": "Max Olesker: Making the Cut",
-   "venue": "Soho Theatre",
-   "area": "Soho",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-01-04",
-   "end": "2026-12-23",
-   "url": "https://sohotheatre.com/events/max-olesker-making-the-cut/",
-   "img": "img/74c55f96e7d3.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "02:00",
-    "18:45"
-   ]
-  },
-  {
-   "title": "MEGASQUIRT: FULLY LOADED",
-   "venue": "Soho Theatre",
-   "area": "Soho",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-23",
-   "end": "2026-12-23",
-   "url": "https://sohotheatre.com/events/megasquirt-fully-loaded/",
-   "img": "img/63678c07e57c.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": []
   },
   {
    "title": "Melic: Knitting Memories",
@@ -6787,7 +6926,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-01-30",
-   "end": "2027-03-13",
+   "end": "2027-12-28",
    "url": "https://almeida.co.uk/whats-on/musculus/",
    "img": "img/b39f0b64672c.webp",
    "source": "venue",
@@ -6820,13 +6959,12 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-23",
+   "start": "2026-12-29",
    "end": "2027-01-09",
    "url": "https://kilntheatre.com/whats-on/nine-night/",
    "img": "img/51ea262e3781.webp",
    "source": "venue",
    "perf_dates": [
-    "2026-12-23",
     "2026-12-29",
     "2026-12-30",
     "2026-12-31",
@@ -6862,6 +7000,26 @@
     ]
    },
    "typical_times": []
+  },
+  {
+   "title": "No Man's Land",
+   "venue": "Donmar Warehouse",
+   "area": "Covent Garden",
+   "tier": "OWE",
+   "kind": "show",
+   "type": "Play",
+   "start": "2026-02-20",
+   "end": "2027-04-10",
+   "url": "https://www.donmarwarehouse.com/events/no-mans-land",
+   "img": "img/79d99ae03a91.webp",
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "10:00",
+    "14:30",
+    "19:30"
+   ]
   },
   {
    "title": "Noises Off",
@@ -7085,7 +7243,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Musical",
-   "start": "2026-12-22",
+   "start": "2026-12-23",
    "end": "2027-05-08",
    "url": "https://bridgetheatre.co.uk/en-GB/event/musical/pride-tickets",
    "img": "img/d71e212af061.webp",
@@ -7923,7 +8081,7 @@
    "kind": "show",
    "type": "Panto",
    "start": "2027-01-03",
-   "end": "2027-12-23",
+   "end": "2027-12-24",
    "url": "https://www.sadlerswells.com/whats-on/pwc-panto-snow-white/",
    "img": "img/934634d14a54.webp",
    "source": "venue",
@@ -8830,6 +8988,26 @@
    "typical_times": []
   },
   {
+   "title": "REVERB",
+   "venue": "Almeida Theatre",
+   "area": "Islington",
+   "tier": "OWE",
+   "kind": "show",
+   "type": "Play",
+   "start": "2026-03-01",
+   "end": "2026-12-28",
+   "url": "https://almeida.co.uk/whats-on/reverb-2/",
+   "img": "img/c284a5c75410.webp",
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "13:00",
+    "14:00",
+    "19:00"
+   ]
+  },
+  {
    "title": "Robin Hood",
    "venue": "Theatre Royal Stratford East",
    "area": "Stratford",
@@ -8887,7 +9065,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2027-01-03",
-   "end": "2027-12-23",
+   "end": "2027-12-24",
    "url": "https://www.sadlerswells.com/whats-on/s-e-d-sharon-eyal-delay-the-sadness/",
    "img": "img/934634d14a54.webp",
    "source": "venue",
@@ -9604,22 +9782,6 @@
     "11:00",
     "14:00"
    ]
-  },
-  {
-   "title": "Spencer Jones: Dogs",
-   "venue": "Soho Theatre",
-   "area": "Soho",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-23",
-   "end": "2026-12-23",
-   "url": "https://sohotheatre.com/events/spencer-jones-dogs/",
-   "img": "img/c32dfdab31fe.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": []
   },
   {
    "title": "Sticky",
@@ -10351,7 +10513,7 @@
    "kind": "show",
    "type": "Dance",
    "start": "2026-01-29",
-   "end": "2027-12-23",
+   "end": "2027-12-24",
    "url": "https://www.sadlerswells.com/whats-on/stopgap-dance-company-lived-fiction/",
    "img": "img/934634d14a54.webp",
    "source": "venue",
@@ -10403,25 +10565,9 @@
    "kind": "show",
    "type": "Dance",
    "start": "2027-01-03",
-   "end": "2027-12-23",
+   "end": "2027-12-24",
    "url": "https://www.sadlerswells.com/whats-on/tao-dance-theater-tao-ye-13-14/",
    "img": "img/934634d14a54.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": []
-  },
-  {
-   "title": "Taylor Mac: Holiday Sauce",
-   "venue": "Soho Theatre",
-   "area": "Soho",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-23",
-   "end": "2026-12-23",
-   "url": "https://sohotheatre.com/events/taylor-mac-holiday-sauce-tickets-cabaret-soho-theatre/",
-   "img": "img/d86584ffb8aa.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -12262,7 +12408,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-01-30",
-   "end": "2027-03-13",
+   "end": "2027-12-28",
    "url": "https://almeida.co.uk/whats-on/the-entertainer/",
    "img": "img/4ff17c892b11.webp",
    "source": "venue",
@@ -12313,7 +12459,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2027-03-22",
-   "end": "2027-05-22",
+   "end": "2027-12-28",
    "url": "https://almeida.co.uk/whats-on/the-inequalities-trilogy/",
    "img": "img/d0b8a1e7da92.webp",
    "source": "venue",
@@ -12333,12 +12479,53 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-01-30",
-   "end": "2027-03-13",
+   "end": "2027-12-28",
    "url": "https://almeida.co.uk/whats-on/the-island/",
    "img": "img/af7dd9adc7bd.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
+   "typical_times": []
+  },
+  {
+   "title": "The King's Ransom",
+   "venue": "Donmar Warehouse",
+   "area": "Covent Garden",
+   "tier": "OWE",
+   "kind": "show",
+   "type": "Comedy",
+   "start": "2026-01-25",
+   "end": "2027-02-06",
+   "url": "https://www.donmarwarehouse.com/events/the-kings-ransom",
+   "img": "img/6f4172c0c68e.webp",
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "14:30",
+    "19:30"
+   ]
+  },
+  {
+   "title": "The Monday Night Variety Show",
+   "venue": "Charing Cross Theatre",
+   "area": "Charing Cross",
+   "tier": "OWE",
+   "kind": "show",
+   "type": "Opera",
+   "start": "2027-03-01",
+   "end": "2027-03-01",
+   "url": "https://charingcrosstheatre.co.uk/theatre/tmnvs",
+   "img": "img/14d73531582b.webp",
+   "source": "venue",
+   "perf_dates": [
+    "2027-03-01"
+   ],
+   "schedule": {
+    "0": [
+     "19:30"
+    ]
+   },
    "typical_times": []
   },
   {
@@ -12671,7 +12858,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-01-30",
-   "end": "2027-03-13",
+   "end": "2027-12-28",
    "url": "https://almeida.co.uk/whats-on/the-right-woman/",
    "img": "img/8d60b3701f9e.webp",
    "source": "venue",
@@ -14165,7 +14352,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2027-01-03",
-   "end": "2027-12-23",
+   "end": "2027-12-24",
    "url": "https://www.sadlerswells.com/whats-on/the-snowman-2026/",
    "img": "img/934634d14a54.webp",
    "source": "venue",
@@ -14234,7 +14421,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-01-30",
-   "end": "2027-03-13",
+   "end": "2027-12-28",
    "url": "https://almeida.co.uk/whats-on/the-winslow-boy/",
    "img": "img/3b26b6a66892.webp",
    "source": "venue",
@@ -14299,7 +14486,7 @@
    "tier": "FR",
    "kind": "show",
    "type": "Comedy",
-   "start": "2026-12-23",
+   "start": "2026-12-24",
    "end": "2026-12-28",
    "url": "https://www.jacksonslane.org.uk/events/theres-a-monster-in-your-christmas-show/",
    "img": null,
@@ -14334,24 +14521,6 @@
    ]
   },
   {
-   "title": "Those People",
-   "venue": "Soho Theatre",
-   "area": "Soho",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-23",
-   "end": "2026-12-23",
-   "url": "https://sohotheatre.com/events/those-people-2/",
-   "img": "img/6bfeb356ae61.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "20:30"
-   ]
-  },
-  {
    "title": "Three and a Bit",
    "venue": "Almeida Theatre",
    "area": "Islington",
@@ -14359,7 +14528,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2027-01-14",
-   "end": "2027-03-13",
+   "end": "2027-12-28",
    "url": "https://almeida.co.uk/whats-on/three-and-a-bit/",
    "img": "img/d6ab294e2c74.webp",
    "source": "venue",
@@ -14378,7 +14547,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-01-27",
-   "end": "2027-12-23",
+   "end": "2027-12-24",
    "url": "https://www.sadlerswells.com/whats-on/threshold/",
    "img": "img/934634d14a54.webp",
    "source": "venue",
@@ -14423,6 +14592,27 @@
    "schedule": {},
    "typical_times": [
     "19:30"
+   ]
+  },
+  {
+   "title": "Triumph",
+   "venue": "Almeida Theatre",
+   "area": "Islington",
+   "tier": "OWE",
+   "kind": "show",
+   "type": "Play",
+   "start": "2026-10-16",
+   "end": "2026-12-28",
+   "url": "https://almeida.co.uk/whats-on/triumph/",
+   "img": "img/29436cbcd6ba.webp",
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "13:30",
+    "14:30",
+    "16:00",
+    "17:30"
    ]
   },
   {
@@ -14758,6 +14948,25 @@
    ]
   },
   {
+   "title": "Under the Shadow",
+   "venue": "Almeida Theatre",
+   "area": "Islington",
+   "tier": "OWE",
+   "kind": "show",
+   "type": "Play",
+   "start": "2026-06-02",
+   "end": "2026-12-28",
+   "url": "https://almeida.co.uk/whats-on/under-the-shadow/",
+   "img": "img/453da444cbf5.webp",
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": [
+    "14:00",
+    "19:30"
+   ]
+  },
+  {
    "title": "Vincent",
    "venue": "Camden People's Theatre",
    "area": "Euston",
@@ -14774,24 +14983,6 @@
    "typical_times": []
   },
   {
-   "title": "Vir Das: The Test Run",
-   "venue": "Soho Theatre",
-   "area": "Soho",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-23",
-   "end": "2026-12-23",
-   "url": "https://sohotheatre.com/events/vir-das-the-test-run/",
-   "img": "img/25b2e9e08dff.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "21:00"
-   ]
-  },
-  {
    "title": "Wang Yeu-Kwn / Shimmering Production",
    "venue": "Sadler's Wells",
    "area": "Islington",
@@ -14799,7 +14990,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2027-01-03",
-   "end": "2027-12-23",
+   "end": "2027-12-24",
    "url": "https://www.sadlerswells.com/whats-on/shimmering-production-islands/",
    "img": "img/934634d14a54.webp",
    "source": "venue",
@@ -14866,7 +15057,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-23",
+   "start": "2026-12-26",
    "end": "2027-05-08",
    "url": "https://bridgetheatre.co.uk/en-GB/whats-on/musical",
    "img": null,
@@ -14883,32 +15074,13 @@
    "kind": "show",
    "type": "Dance",
    "start": "2026-01-03",
-   "end": "2026-12-23",
+   "end": "2026-12-24",
    "url": "https://www.sadlerswells.com/whats-on/page/2/",
    "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
    "typical_times": []
-  },
-  {
-   "title": "Winter Adventures on The Dance Floor",
-   "venue": "Sadler's Wells",
-   "area": "Islington",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Dance",
-   "start": "2026-01-03",
-   "end": "2026-12-23",
-   "url": "https://www.sadlerswells.com/whats-on/the-dance-floor-winter-adventures/",
-   "img": "img/934634d14a54.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "18:45",
-    "19:15"
-   ]
   },
   {
    "title": "Working Men",
@@ -15125,7 +15297,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2027-01-03",
-   "end": "2027-12-23",
+   "end": "2027-12-24",
    "url": "https://www.sadlerswells.com/whats-on/ebony-scrooge-zoonation-2026/",
    "img": "img/934634d14a54.webp",
    "source": "venue",
