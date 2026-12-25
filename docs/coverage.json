@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24",
+ "generated": "2026-12-25",
  "venues_total": 131,
  "venues_with_url": 55,
  "venues_without_url": [
@@ -99,7 +99,7 @@
   "Old Red Lion Theatre": "reachable but no events parsed (needs a custom adapter)",
   "The Hope Theatre": "reachable but no events parsed (needs a custom adapter)",
   "Gate Theatre": "reachable but no events parsed (needs a custom adapter)",
-  "Union Theatre": "unreachable or blocked by robots.txt",
+  "Union Theatre": "reachable but no events parsed (needs a custom adapter)",
   "Tabard Theatre": "unreachable or blocked by robots.txt",
   "Brockley Jack Studio Theatre": "unreachable or blocked by robots.txt",
   "Above the Stag Theatre": "unreachable or blocked by robots.txt",
@@ -126,7 +126,7 @@
   "Lyric Hammersmith": 0,
   "Menier Chocolate Factory": 4,
   "Theatre Royal Stratford East": 11,
-  "Hackney Empire": 25,
+  "Hackney Empire": 24,
   "Riverside Studios": 0,
   "Charing Cross Theatre": 1,
   "Other Palace": 0,
@@ -137,7 +137,7 @@
   "Wilton's Music Hall": 0,
   "Unicorn Theatre": 0,
   "Polka Theatre": 0,
-  "Battersea Arts Centre": 6,
+  "Battersea Arts Centre": 3,
   "Greenwich Theatre": 0,
   "Southbank Centre": 0,
   "Hoxton Hall": 0,
