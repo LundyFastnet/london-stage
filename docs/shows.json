@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-25",
- "count": 721,
+ "generated": "2026-12-26",
+ "count": 723,
  "shows": [
   {
    "title": "1000 (Millennia)",
@@ -1772,20 +1772,38 @@
    ]
   },
   {
-   "title": "Calendar, 25 Dec 2026",
+   "title": "Calendar",
+   "venue": "Hackney Empire",
+   "area": "Hackney",
+   "tier": "OWE",
+   "kind": "show",
+   "type": "Play",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "url": "https://www.hackneyempire.co.uk/whats-on/calendar",
+   "img": "img/e211f476cdaa.webp",
+   "source": "venue",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": []
+  },
+  {
+   "title": "Calendar, 26 Dec 2026",
    "venue": "Theatre Royal Stratford East",
    "area": "Stratford",
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-25",
-   "end": "2026-12-25",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
    "url": "https://www.stratfordeast.com/whats-on/calendar/",
    "img": "img/cb18bff3ba18.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
-   "typical_times": []
+   "typical_times": [
+    "15:00"
+   ]
   },
   {
    "title": "Chara Kotsali",
@@ -7050,6 +7068,22 @@
     "11:00",
     "14:00"
    ]
+  },
+  {
+   "title": "Paddington The Musical",
+   "venue": "Hippodrome Casino",
+   "area": "Leicester Square",
+   "tier": "WE",
+   "kind": "show",
+   "type": "Musical",
+   "start": null,
+   "end": "2028-01-02",
+   "url": "https://www.ianvisits.co.uk/calendar/paddington-the-musical-424729/",
+   "img": null,
+   "source": "ianvisits",
+   "perf_dates": [],
+   "schedule": {},
+   "typical_times": []
   },
   {
    "title": "Penguin",
