@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "venues": [
   {
    "name": "Adelphi Theatre",
@@ -307,7 +307,7 @@
    "tier": "WE",
    "area": "Leicester Square",
    "url": null,
-   "count": 1
+   "count": 0
   },
   {
    "name": "The Arts at Marble Arch",
@@ -363,14 +363,14 @@
    "tier": "OWE",
    "area": "Covent Garden",
    "url": "https://www.donmarwarehouse.com",
-   "count": 2
+   "count": 0
   },
   {
    "name": "Royal Court Theatre",
    "tier": "OWE",
    "area": "Sloane Square",
    "url": "https://royalcourttheatre.com",
-   "count": 22
+   "count": 0
   },
   {
    "name": "Young Vic",
@@ -454,14 +454,14 @@
    "tier": "OWE",
    "area": "Stratford",
    "url": "https://www.stratfordeast.com",
-   "count": 11
+   "count": 0
   },
   {
    "name": "Hackney Empire",
    "tier": "OWE",
    "area": "Hackney",
    "url": "https://www.hackneyempire.co.uk",
-   "count": 25
+   "count": 0
   },
   {
    "name": "Riverside Studios",
@@ -475,7 +475,7 @@
    "tier": "OWE",
    "area": "Charing Cross",
    "url": "https://www.charingcrosstheatre.co.uk",
-   "count": 1
+   "count": 0
   },
   {
    "name": "Other Palace",
@@ -503,7 +503,7 @@
    "tier": "OWE",
    "area": "Islington",
    "url": "https://www.sadlerswells.com",
-   "count": 19
+   "count": 18
   },
   {
    "name": "Rose Theatre Kingston",
@@ -608,7 +608,7 @@
    "tier": "FR",
    "area": "Highgate",
    "url": "https://www.jacksonslane.org.uk",
-   "count": 24
+   "count": 0
   },
   {
    "name": "Southwark Playhouse Borough",

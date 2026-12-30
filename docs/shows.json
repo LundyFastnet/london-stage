@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29",
- "count": 709,
+ "generated": "2026-12-30",
+ "count": 622,
  "shows": [
   {
    "title": "32 Peak Street",
@@ -688,96 +688,9 @@
    "kind": "workshop",
    "type": "Workshop",
    "start": "2026-02-19",
-   "end": "2027-12-29",
+   "end": "2027-12-30",
    "url": "https://www.shakespearesglobe.com/whats-on/on-stage-midsummer-nights-dream-9-11/",
    "img": "img/db4246b0c5d6.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": []
-  },
-  {
-   "title": "Abi Clarke: Just tell me when it's over",
-   "venue": "Hackney Empire",
-   "area": "Hackney",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-01-29",
-   "end": "2028-02-04",
-   "url": "https://www.hackneyempire.co.uk/events/abi-clarke-just-tell-me-when-its-over",
-   "img": "img/6e2f31564eb3.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "20:00"
-   ]
-  },
-  {
-   "title": "Access & Inclusion performances",
-   "venue": "Royal Court Theatre",
-   "area": "Sloane Square",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-01-07",
-   "end": "2028-02-26",
-   "url": "https://royalcourttheatre.com/whats-on/access",
-   "img": "img/0105a856dcc0.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": []
-  },
-  {
-   "title": "Access Listing",
-   "venue": "Theatre Royal Stratford East",
-   "area": "Stratford",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-01-02",
-   "end": "2027-03-03",
-   "url": "https://www.stratfordeast.com/whats-on/access/",
-   "img": "img/cb18bff3ba18.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "12:00",
-    "19:30"
-   ]
-  },
-  {
-   "title": "Afterbirth",
-   "venue": "Royal Court Theatre",
-   "area": "Sloane Square",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2028-01-15",
-   "end": "2028-02-26",
-   "url": "https://royalcourttheatre.com/events/afterbirth",
-   "img": "img/3e087e3f85b3.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "09:00"
-   ]
-  },
-  {
-   "title": "All Performances",
-   "venue": "Jacksons Lane",
-   "area": "Highgate",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-30",
-   "end": "2027-04-02",
-   "url": "https://www.jacksonslane.org.uk/whats-on/all-performances/",
-   "img": "img/c97a8329c4f5.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -810,7 +723,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-01-30",
-   "end": "2027-12-28",
+   "end": "2027-05-22",
    "url": "https://almeida.co.uk/whats-on/almeida-out-there-dinner-in-leith/",
    "img": "img/34235aae2d62.webp",
    "source": "venue",
@@ -819,32 +732,14 @@
    "typical_times": []
   },
   {
-   "title": "Alter Ego 2027 (15 years of Alter Ego)",
-   "venue": "Hackney Empire",
-   "area": "Hackney",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-02-12",
-   "end": "2027-12-31",
-   "url": "https://www.hackneyempire.co.uk/events/alter-ego-2027",
-   "img": "img/8fd3f10a98fc.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "19:00"
-   ]
-  },
-  {
    "title": "American Psycho: Marble Arch",
    "venue": "Almeida Theatre",
    "area": "Islington",
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2027-03-22",
-   "end": "2027-12-28",
+   "start": "2027-01-14",
+   "end": "2027-03-22",
    "url": "https://almeida.co.uk/whats-on/american-psycho-marble-arch/",
    "img": "img/b3b7ba87f83b.webp",
    "source": "venue",
@@ -865,23 +760,7 @@
    "start": "2027-01-03",
    "end": "2027-12-29",
    "url": "https://www.sadlerswells.com/whats-on/arturo-brachetti-solo/",
-   "img": "img/2cc67d1056e6.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": []
-  },
-  {
-   "title": "Backstage Tour",
-   "venue": "Royal Court Theatre",
-   "area": "Sloane Square",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-01-27",
-   "end": "2027-02-10",
-   "url": "https://royalcourttheatre.com/events/backstage-tours",
-   "img": "img/92d4a3adff27.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -897,85 +776,11 @@
    "start": "2027-01-03",
    "end": "2027-12-29",
    "url": "https://www.sadlerswells.com/whats-on/bad-boys-of-bollywood/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
    "typical_times": []
-  },
-  {
-   "title": "Bad Romance! An Alternative Valentine's Circus Cabaret",
-   "venue": "Jacksons Lane",
-   "area": "Highgate",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-02-12",
-   "end": "2027-02-14",
-   "url": "https://www.jacksonslane.org.uk/events/bad-romance-an-alternative-valentines-circus-cabaret/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "19:00"
-   ]
-  },
-  {
-   "title": "Balance",
-   "venue": "Jacksons Lane",
-   "area": "Highgate",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-03-06",
-   "end": "2027-03-06",
-   "url": "https://www.jacksonslane.org.uk/events/balance/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "19:00"
-   ]
-  },
-  {
-   "title": "Ballet Black: Unbound",
-   "venue": "Hackney Empire",
-   "area": "Hackney",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Dance",
-   "start": "2027-03-16",
-   "end": "2027-12-31",
-   "url": "https://www.hackneyempire.co.uk/events/ballet-black-unbound",
-   "img": "img/22c7266516b2.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "19:30"
-   ]
-  },
-  {
-   "title": "Bar Events",
-   "venue": "Theatre Royal Stratford East",
-   "area": "Stratford",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "url": "https://www.stratfordeast.com/whats-on/category/bar-events/",
-   "img": "img/cb18bff3ba18.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "12:00",
-    "12:30",
-    "21:30"
-   ]
   },
   {
    "title": "Bedlam",
@@ -1619,79 +1424,6 @@
    "typical_times": []
   },
   {
-   "title": "Blast Off! Jacksons Lane Cosmic Circus Cabaret for Kids",
-   "venue": "Jacksons Lane",
-   "area": "Highgate",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-02-16",
-   "end": "2027-02-21",
-   "url": "https://www.jacksonslane.org.uk/events/blast-off-jacksons-lane-cosmic-circus-cabaret-for-kids/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "11:00",
-    "14:00",
-    "17:00"
-   ]
-  },
-  {
-   "title": "Boroughs United 2027",
-   "venue": "Hackney Empire",
-   "area": "Hackney",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-02-07",
-   "end": "2027-07-11",
-   "url": "https://www.hackneyempire.co.uk/events/boroughs-united-2027",
-   "img": "img/a358ac997db4.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "17:00"
-   ]
-  },
-  {
-   "title": "Calendar",
-   "venue": "Hackney Empire",
-   "area": "Hackney",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-29",
-   "end": "2026-12-29",
-   "url": "https://www.hackneyempire.co.uk/whats-on/calendar",
-   "img": "img/e211f476cdaa.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": []
-  },
-  {
-   "title": "Calendar, 29 Dec 2026",
-   "venue": "Theatre Royal Stratford East",
-   "area": "Stratford",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-29",
-   "end": "2026-12-29",
-   "url": "https://www.stratfordeast.com/whats-on/calendar/",
-   "img": "img/cb18bff3ba18.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "13:30",
-    "18:00"
-   ]
-  },
-  {
    "title": "Chara Kotsali",
    "venue": "Sadler's Wells",
    "area": "Islington",
@@ -1701,39 +1433,7 @@
    "start": "2027-01-03",
    "end": "2027-12-29",
    "url": "https://www.sadlerswells.com/whats-on/chara-kotsali-amusement-phase/",
-   "img": "img/2cc67d1056e6.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": []
-  },
-  {
-   "title": "Classes & Courses",
-   "venue": "Jacksons Lane",
-   "area": "Highgate",
-   "tier": "FR",
-   "kind": "workshop",
-   "type": "Workshop",
-   "start": "2026-09-14",
-   "end": "2027-05-24",
-   "url": "https://www.jacksonslane.org.uk/whats-on/classes-courses/",
-   "img": "img/bb256fb3a1f1.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": []
-  },
-  {
-   "title": "Comedy",
-   "venue": "Hackney Empire",
-   "area": "Hackney",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Comedy",
-   "start": "2027-02-27",
-   "end": "2028-02-04",
-   "url": "https://www.hackneyempire.co.uk/whats-on/category/comedy",
-   "img": "img/e211f476cdaa.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -1759,41 +1459,6 @@
    ]
   },
   {
-   "title": "Cricket & the Freebugs",
-   "venue": "Jacksons Lane",
-   "area": "Highgate",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Comedy",
-   "start": "2027-01-31",
-   "end": "2027-01-31",
-   "url": "https://www.jacksonslane.org.uk/events/cricket-the-freebugs/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "11:00",
-    "14:00"
-   ]
-  },
-  {
-   "title": "Crown of Blood",
-   "venue": "Hackney Empire",
-   "area": "Hackney",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-03-09",
-   "end": "2027-07-11",
-   "url": "https://www.hackneyempire.co.uk/events/crown-of-blood",
-   "img": "img/5661a1c446d8.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": []
-  },
-  {
    "title": "Culture Club",
    "venue": "Sadler's Wells",
    "area": "Islington",
@@ -1803,7 +1468,7 @@
    "start": "2026-01-08",
    "end": "2027-12-29",
    "url": "https://www.sadlerswells.com/whats-on/culture-club-2026/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -1887,22 +1552,6 @@
    "typical_times": []
   },
   {
-   "title": "Dance",
-   "venue": "Hackney Empire",
-   "area": "Hackney",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Dance",
-   "start": "2027-03-16",
-   "end": "2027-06-19",
-   "url": "https://www.hackneyempire.co.uk/whats-on/category/dance",
-   "img": "img/e211f476cdaa.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": []
-  },
-  {
    "title": "Davi Pontes & Wallace Ferreira",
    "venue": "Sadler's Wells",
    "area": "Islington",
@@ -1912,7 +1561,7 @@
    "start": "2027-01-03",
    "end": "2027-12-29",
    "url": "https://www.sadlerswells.com/whats-on/pontes-ferreira-repertorio-n3/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -1938,44 +1587,6 @@
     "19:00",
     "19:30"
    ]
-  },
-  {
-   "title": "Dial Medicine For Murder",
-   "venue": "Theatre Royal Stratford East",
-   "area": "Stratford",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-01-23",
-   "end": "2027-01-23",
-   "url": "https://www.stratfordeast.com/whats-on/dial-medicine-for-murder/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [
-    "2027-01-23"
-   ],
-   "schedule": {
-    "5": [
-     "19:30"
-    ]
-   },
-   "typical_times": []
-  },
-  {
-   "title": "Directors",
-   "venue": "Royal Court Theatre",
-   "area": "Sloane Square",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-01-13",
-   "end": "2027-01-13",
-   "url": "https://royalcourttheatre.com/whats-on/category/directors",
-   "img": "img/ef0e9bd6f004.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": []
   },
   {
    "title": "Driftweed",
@@ -3421,58 +3032,6 @@
    "typical_times": []
   },
   {
-   "title": "Elephant",
-   "venue": "Jacksons Lane",
-   "area": "Highgate",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-01-23",
-   "end": "2027-01-23",
-   "url": "https://www.jacksonslane.org.uk/events/elephant/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "19:00"
-   ]
-  },
-  {
-   "title": "Elsewhere",
-   "venue": "Royal Court Theatre",
-   "area": "Sloane Square",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-01-29",
-   "end": "2027-04-24",
-   "url": "https://royalcourttheatre.com/whats-on/category/elsewhere",
-   "img": "img/ef0e9bd6f004.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": []
-  },
-  {
-   "title": "Empire Nights with Lou Sanders",
-   "venue": "Hackney Empire",
-   "area": "Hackney",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Comedy",
-   "start": "2027-01-29",
-   "end": "2027-05-07",
-   "url": "https://www.hackneyempire.co.uk/events/empire-nights-with-lou-sanders",
-   "img": "img/2c1484811842.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "20:00"
-   ]
-  },
-  {
    "title": "Everybody",
    "venue": "Jermyn Street Theatre",
    "area": "St James's",
@@ -3492,40 +3051,6 @@
    ]
   },
   {
-   "title": "Fairytales for Grown-Ups: Bodies on the Beach",
-   "venue": "Jacksons Lane",
-   "area": "Highgate",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-03-04",
-   "end": "2027-03-04",
-   "url": "https://www.jacksonslane.org.uk/events/fairytales-for-grown-ups-bodies-on-the-beach/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "19:00"
-   ]
-  },
-  {
-   "title": "Family",
-   "venue": "Hackney Empire",
-   "area": "Hackney",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "url": "https://www.hackneyempire.co.uk/whats-on/category/family",
-   "img": "img/e211f476cdaa.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": []
-  },
-  {
    "title": "Family Freestyle at Sadler's Wells East",
    "venue": "Sadler's Wells",
    "area": "Islington",
@@ -3535,32 +3060,13 @@
    "start": "2026-01-06",
    "end": "2027-12-29",
    "url": "https://www.sadlerswells.com/whats-on/family-freestyle-sadlers-wells-east-2027/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
    "typical_times": [
     "10:00",
     "11:00"
-   ]
-  },
-  {
-   "title": "First Words",
-   "venue": "Royal Court Theatre",
-   "area": "Sloane Square",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-02-03",
-   "end": "2027-01-12",
-   "url": "https://royalcourttheatre.com/events/first-words",
-   "img": "img/05cfcef4890b.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "13:00",
-    "15:00"
    ]
   },
   {
@@ -3580,25 +3086,6 @@
    "typical_times": []
   },
   {
-   "title": "Frogs in Bogs",
-   "venue": "Jacksons Lane",
-   "area": "Highgate",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Comedy",
-   "start": "2027-03-21",
-   "end": "2027-03-21",
-   "url": "https://www.jacksonslane.org.uk/events/frogs-in-bogs/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "11:00",
-    "14:00"
-   ]
-  },
-  {
    "title": "Gecko",
    "venue": "Sadler's Wells",
    "area": "Islington",
@@ -3608,7 +3095,7 @@
    "start": "2027-01-03",
    "end": "2027-12-29",
    "url": "https://www.sadlerswells.com/whats-on/gecko-kin/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -3622,31 +3109,13 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-01-30",
-   "end": "2027-12-29",
+   "end": "2027-12-30",
    "url": "https://www.shakespearesglobe.com/whats-on/ghosts-and-ghouls-family-tour/",
    "img": "img/c8e1670f68b0.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
    "typical_times": []
-  },
-  {
-   "title": "Hackney Music Service Gala and Mayor’s Music Awards 2027",
-   "venue": "Hackney Empire",
-   "area": "Hackney",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-01-26",
-   "end": "2027-04-23",
-   "url": "https://www.hackneyempire.co.uk/events/music-service-gala-and-mayors-music-awards-2027",
-   "img": "img/e15de1b49f2f.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "18:45"
-   ]
   },
   {
    "title": "Hamlet Family Workshop (5-8 years)",
@@ -3656,7 +3125,7 @@
    "kind": "workshop",
    "type": "Workshop",
    "start": "2026-03-31",
-   "end": "2027-12-29",
+   "end": "2027-12-30",
    "url": "https://www.shakespearesglobe.com/whats-on/hamlet-family-workshop-5-8-years/",
    "img": "img/9bb68effd86d.webp",
    "source": "venue",
@@ -3672,7 +3141,7 @@
    "kind": "workshop",
    "type": "Workshop",
    "start": "2026-03-31",
-   "end": "2027-12-29",
+   "end": "2027-12-30",
    "url": "https://www.shakespearesglobe.com/whats-on/family-workshop-9-11-hamlet/",
    "img": "img/e88286f1e3cb.webp",
    "source": "venue",
@@ -3688,53 +3157,13 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-01-31",
-   "end": "2027-12-29",
+   "end": "2027-12-30",
    "url": "https://www.shakespearesglobe.com/whats-on/heaven-to-hell-tour/",
    "img": "img/e4db8fb0d0fa.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
    "typical_times": []
-  },
-  {
-   "title": "Holocaust Memorial Day: Schools' Theatre Project",
-   "venue": "Theatre Royal Stratford East",
-   "area": "Stratford",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-01-25",
-   "end": "2027-01-25",
-   "url": "https://www.stratfordeast.com/whats-on/hmd_schools_theatre_project/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [
-    "2027-01-25"
-   ],
-   "schedule": {
-    "0": [
-     "06:00"
-    ]
-   },
-   "typical_times": []
-  },
-  {
-   "title": "Improbable Sessions",
-   "venue": "Jacksons Lane",
-   "area": "Highgate",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Comedy",
-   "start": "2027-03-25",
-   "end": "2027-03-25",
-   "url": "https://www.jacksonslane.org.uk/events/improbable-sessions/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "19:00"
-   ]
   },
   {
    "title": "Incident at Vichy",
@@ -4672,63 +4101,6 @@
    "typical_times": []
   },
   {
-   "title": "Jack and the Beanstalk",
-   "venue": "Theatre Royal Stratford East",
-   "area": "Stratford",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-11-20",
-   "end": "2027-12-31",
-   "url": "https://www.stratfordeast.com/whats-on/jack-and-the-beanstalk/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "19:00"
-   ]
-  },
-  {
-   "title": "Jack and the Beanstalk",
-   "venue": "Hackney Empire",
-   "area": "Hackney",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Panto",
-   "start": "2026-12-02",
-   "end": "2026-12-31",
-   "url": "https://www.hackneyempire.co.uk/events/jack-and-the-beanstalk",
-   "img": "img/f672974338ac.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "10:00",
-    "13:00",
-    "13:30",
-    "18:00"
-   ]
-  },
-  {
-   "title": "Jan Blake: Why Puss & Dog are No Longer Friends & other Caribbean Tales",
-   "venue": "Jacksons Lane",
-   "area": "Highgate",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-03-06",
-   "end": "2027-03-06",
-   "url": "https://www.jacksonslane.org.uk/events/jan-blake-why-puss-dog-are-no-longer-friends-other-caribbean-tales/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "11:00"
-   ]
-  },
-  {
    "title": "Jasmin Vardimon Company",
    "venue": "Sadler's Wells",
    "area": "Islington",
@@ -4738,32 +4110,12 @@
    "start": "2027-01-03",
    "end": "2027-12-29",
    "url": "https://www.sadlerswells.com/whats-on/jasmin-vardimon-company-lullaby/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
    "typical_times": [
     "14:30"
-   ]
-  },
-  {
-   "title": "John Proctor is the Villain (West End)",
-   "venue": "Royal Court Theatre",
-   "area": "Sloane Square",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-02-20",
-   "end": "2027-04-24",
-   "url": "https://royalcourttheatre.com/events/john-proctor-is-the-villain-west-end",
-   "img": "img/b1a96e003699.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "10:00",
-    "15:00",
-    "19:30"
    ]
   },
   {
@@ -4774,7 +4126,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-02-14",
-   "end": "2027-12-29",
+   "end": "2027-12-30",
    "url": "https://www.shakespearesglobe.com/whats-on/julius-caesar/",
    "img": "img/a577e1255f4f.webp",
    "source": "venue",
@@ -4811,32 +4163,13 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-02-14",
-   "end": "2027-12-29",
+   "end": "2027-12-30",
    "url": "https://www.shakespearesglobe.com/whats-on/king-john/",
    "img": "img/8022c94a31bf.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
    "typical_times": []
-  },
-  {
-   "title": "Knitting Memories Workshop",
-   "venue": "Jacksons Lane",
-   "area": "Highgate",
-   "tier": "FR",
-   "kind": "workshop",
-   "type": "Workshop",
-   "start": "2027-02-05",
-   "end": "2027-02-05",
-   "url": "https://www.jacksonslane.org.uk/events/knitting-memories-workshop/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "14:00",
-    "16:00"
-   ]
   },
   {
    "title": "Lear",
@@ -5602,24 +4935,6 @@
     ]
    },
    "typical_times": []
-  },
-  {
-   "title": "Live music",
-   "venue": "Hackney Empire",
-   "area": "Hackney",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-03-13",
-   "end": "2027-10-01",
-   "url": "https://www.hackneyempire.co.uk/whats-on/category/live-music",
-   "img": "img/e211f476cdaa.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "15:00"
-   ]
   },
   {
    "title": "Luna Gale",
@@ -6454,57 +5769,6 @@
    "typical_times": []
   },
   {
-   "title": "Madame Chandelier's Grand Theft Opera",
-   "venue": "Jacksons Lane",
-   "area": "Highgate",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Opera",
-   "start": "2027-02-07",
-   "end": "2027-02-07",
-   "url": "https://www.jacksonslane.org.uk/events/madame-chandeliers-grand-theft-opera/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "11:00",
-    "14:00"
-   ]
-  },
-  {
-   "title": "Man to Man (Berliner Ensemble)",
-   "venue": "Royal Court Theatre",
-   "area": "Sloane Square",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-11-22",
-   "end": "2027-02-14",
-   "url": "https://royalcourttheatre.com/events/man-to-man-berliner-ensemble",
-   "img": "img/368d9171c12f.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": []
-  },
-  {
-   "title": "Man to Man (New York)",
-   "venue": "Royal Court Theatre",
-   "area": "Sloane Square",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-02-21",
-   "end": "2027-04-18",
-   "url": "https://royalcourttheatre.com/events/man-to-man-berliner-ensemble-2",
-   "img": "img/368d9171c12f.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": []
-  },
-  {
    "title": "Martha Graham Dance Company",
    "venue": "Sadler's Wells",
    "area": "Islington",
@@ -6514,7 +5778,7 @@
    "start": "2026-01-20",
    "end": "2027-12-29",
    "url": "https://www.sadlerswells.com/whats-on/martha-graham-dance-programme-b/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -6528,68 +5792,15 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-01-09",
-   "end": "2027-12-29",
+   "end": "2027-12-30",
    "url": "https://www.sadlerswells.com/whats-on/matthew-bournes-new-adventures-cinderella/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
    "typical_times": [
     "14:30"
    ]
-  },
-  {
-   "title": "Melic: Knitting Memories",
-   "venue": "Jacksons Lane",
-   "area": "Highgate",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-02-05",
-   "end": "2027-02-06",
-   "url": "https://www.jacksonslane.org.uk/events/melic-knitting-memories/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "13:00"
-   ]
-  },
-  {
-   "title": "Monument",
-   "venue": "Royal Court Theatre",
-   "area": "Sloane Square",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-01-13",
-   "end": "2027-01-23",
-   "url": "https://royalcourttheatre.com/events/monument",
-   "img": "img/2bb1cbd7ee4f.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "09:00",
-    "21:45"
-   ]
-  },
-  {
-   "title": "Monument (Cardiff)",
-   "venue": "Royal Court Theatre",
-   "area": "Sloane Square",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-01-29",
-   "end": "2027-02-13",
-   "url": "https://royalcourttheatre.com/events/monument-cardiff",
-   "img": "img/4ee7c08c55d1.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": []
   },
   {
    "title": "Mother Courage and Her Children",
@@ -6599,7 +5810,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-06-10",
-   "end": "2027-12-29",
+   "end": "2027-12-30",
    "url": "https://www.shakespearesglobe.com/whats-on/mother-courage-and-her-children/",
    "img": "img/21ed1ca299f0.webp",
    "source": "venue",
@@ -6694,7 +5905,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-01-30",
-   "end": "2027-12-28",
+   "end": "2027-05-22",
    "url": "https://almeida.co.uk/whats-on/musculus/",
    "img": "img/b39f0b64672c.webp",
    "source": "venue",
@@ -6703,37 +5914,18 @@
    "typical_times": []
   },
   {
-   "title": "Nanny of the Maroons",
-   "venue": "Hackney Empire",
-   "area": "Hackney",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-03-13",
-   "end": "2027-12-31",
-   "url": "https://www.hackneyempire.co.uk/events/nanny-of-the-maroons",
-   "img": "img/428c930d357e.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "13:30"
-   ]
-  },
-  {
    "title": "NINE NIGHT",
    "venue": "Kiln Theatre",
    "area": "Kilburn",
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-29",
+   "start": "2026-12-30",
    "end": "2027-01-09",
    "url": "https://kilntheatre.com/whats-on/nine-night/",
    "img": "img/51ea262e3781.webp",
    "source": "venue",
    "perf_dates": [
-    "2026-12-29",
     "2026-12-30",
     "2026-12-31",
     "2027-01-02",
@@ -6768,44 +5960,6 @@
     ]
    },
    "typical_times": []
-  },
-  {
-   "title": "No Man's Land",
-   "venue": "Donmar Warehouse",
-   "area": "Covent Garden",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-02-20",
-   "end": "2027-04-10",
-   "url": "https://www.donmarwarehouse.com/events/no-mans-land",
-   "img": "img/79d99ae03a91.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "10:00",
-    "14:30",
-    "19:30"
-   ]
-  },
-  {
-   "title": "Noises Off",
-   "venue": "Theatre Royal Stratford East",
-   "area": "Stratford",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-02-05",
-   "end": "2027-03-13",
-   "url": "https://www.stratfordeast.com/whats-on/noises-off/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "19:30"
-   ]
   },
   {
    "title": "Nuns!",
@@ -6845,76 +5999,6 @@
    "typical_times": []
   },
   {
-   "title": "Opera",
-   "venue": "Hackney Empire",
-   "area": "Hackney",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Opera",
-   "start": "2027-03-19",
-   "end": "2027-03-20",
-   "url": "https://www.hackneyempire.co.uk/whats-on/category/opera",
-   "img": "img/e211f476cdaa.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": []
-  },
-  {
-   "title": "Out of the Box",
-   "venue": "Jacksons Lane",
-   "area": "Highgate",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Comedy",
-   "start": "2027-03-14",
-   "end": "2027-03-14",
-   "url": "https://www.jacksonslane.org.uk/events/out-of-the-box/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "11:00",
-    "14:00"
-   ]
-  },
-  {
-   "title": "Paddington The Musical",
-   "venue": "Hippodrome Casino",
-   "area": "Leicester Square",
-   "tier": "WE",
-   "kind": "show",
-   "type": "Musical",
-   "start": null,
-   "end": "2028-01-02",
-   "url": "https://www.ianvisits.co.uk/calendar/paddington-the-musical-424729/",
-   "img": null,
-   "source": "ianvisits",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": []
-  },
-  {
-   "title": "Penguin",
-   "venue": "Jacksons Lane",
-   "area": "Highgate",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Dance",
-   "start": "2027-01-24",
-   "end": "2027-01-24",
-   "url": "https://www.jacksonslane.org.uk/events/penguin/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "11:00",
-    "14:00"
-   ]
-  },
-  {
    "title": "Pinocchio",
    "venue": "Shakespeare's Globe",
    "area": "Bankside",
@@ -6922,7 +6006,7 @@
    "kind": "show",
    "type": "Musical",
    "start": "2026-11-28",
-   "end": "2027-12-29",
+   "end": "2027-12-30",
    "url": "https://www.shakespearesglobe.com/whats-on/pinocchio/",
    "img": "img/8986cab6e99a.webp",
    "source": "venue",
@@ -6938,25 +6022,9 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-03-04",
-   "end": "2027-12-29",
+   "end": "2027-12-30",
    "url": "https://www.shakespearesglobe.com/whats-on/playing-shakespeare-a-midsummer-nights-dream/",
    "img": "img/26599589b21f.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": []
-  },
-  {
-   "title": "Podcasts/Talks",
-   "venue": "Hackney Empire",
-   "area": "Hackney",
-   "tier": "OWE",
-   "kind": "workshop",
-   "type": "Workshop",
-   "start": "2027-01-30",
-   "end": "2027-04-25",
-   "url": "https://www.hackneyempire.co.uk/whats-on/category/podcasts-talks",
-   "img": "img/e211f476cdaa.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -7011,7 +6079,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Musical",
-   "start": "2026-12-28",
+   "start": "2026-12-29",
    "end": "2027-05-08",
    "url": "https://bridgetheatre.co.uk/en-GB/event/musical/pride-tickets",
    "img": "img/d71e212af061.webp",
@@ -7019,7 +6087,7 @@
    "perf_dates": [],
    "schedule": {},
    "typical_times": [
-    "19:30"
+    "14:30"
    ]
   },
   {
@@ -7789,59 +6857,6 @@
    "typical_times": []
   },
   {
-   "title": "Punk Days",
-   "venue": "Hackney Empire",
-   "area": "Hackney",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-03-05",
-   "end": "2027-05-22",
-   "url": "https://www.hackneyempire.co.uk/events/punk-days",
-   "img": "img/544752458988.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": []
-  },
-  {
-   "title": "Purpose",
-   "venue": "Royal Court Theatre",
-   "area": "Sloane Square",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-01-16",
-   "end": "2027-02-27",
-   "url": "https://royalcourttheatre.com/events/purpose",
-   "img": "img/f107290098d6.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "09:00"
-   ]
-  },
-  {
-   "title": "Puss in Boots",
-   "venue": "Jacksons Lane",
-   "area": "Highgate",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-03-30",
-   "end": "2027-04-02",
-   "url": "https://www.jacksonslane.org.uk/events/puss-in-boots/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "11:00",
-    "14:00"
-   ]
-  },
-  {
    "title": "PwC Presents its Panto",
    "venue": "Sadler's Wells",
    "area": "Islington",
@@ -7851,7 +6866,7 @@
    "start": "2027-01-03",
    "end": "2027-12-29",
    "url": "https://www.sadlerswells.com/whats-on/pwc-panto-snow-white/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -8756,24 +7771,6 @@
    "typical_times": []
   },
   {
-   "title": "Robin Hood",
-   "venue": "Theatre Royal Stratford East",
-   "area": "Stratford",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-11-21",
-   "end": "2027-01-02",
-   "url": "https://www.stratfordeast.com/whats-on/robin-hood/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "19:00"
-   ]
-  },
-  {
    "title": "Romeo and Juliet: GCSE Revision Boost",
    "venue": "Shakespeare's Globe",
    "area": "Bankside",
@@ -8781,7 +7778,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-01-30",
-   "end": "2027-12-29",
+   "end": "2027-12-30",
    "url": "https://www.shakespearesglobe.com/whats-on/romeo-and-juliet-gcse-boost/",
    "img": "img/c155205ac465.webp",
    "source": "venue",
@@ -8797,7 +7794,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-02-14",
-   "end": "2027-12-29",
+   "end": "2027-12-30",
    "url": "https://www.shakespearesglobe.com/whats-on/rutgers-conservatory-macbeth/",
    "img": "img/54c2da37a209.webp",
    "source": "venue",
@@ -8815,7 +7812,7 @@
    "start": "2027-01-03",
    "end": "2027-12-29",
    "url": "https://www.sadlerswells.com/whats-on/s-e-d-sharon-eyal-delay-the-sadness/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -9485,32 +8482,13 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-01-09",
-   "end": "2027-12-29",
+   "end": "2027-12-30",
    "url": "https://www.shakespearesglobe.com/whats-on/shakespeares-true-crimes-walking-tour/",
    "img": "img/c47fb345bc26.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
    "typical_times": []
-  },
-  {
-   "title": "Silent Jon & the Magical Egg Quest",
-   "venue": "Jacksons Lane",
-   "area": "Highgate",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Comedy",
-   "start": "2027-02-28",
-   "end": "2027-02-28",
-   "url": "https://www.jacksonslane.org.uk/events/silent-jon-the-magical-egg-quest/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "11:00",
-    "14:00"
-   ]
   },
   {
    "title": "Sticky",
@@ -10244,7 +9222,7 @@
    "start": "2026-01-29",
    "end": "2027-12-29",
    "url": "https://www.sadlerswells.com/whats-on/stopgap-dance-company-lived-fiction/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -10260,31 +9238,13 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-01-31",
-   "end": "2027-12-29",
+   "end": "2027-12-30",
    "url": "https://www.shakespearesglobe.com/whats-on/sword-fighting-demonstration/",
    "img": "img/f03f726e9559.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
    "typical_times": []
-  },
-  {
-   "title": "Talking In Tongues",
-   "venue": "Theatre Royal Stratford East",
-   "area": "Stratford",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-04-01",
-   "end": "2027-05-01",
-   "url": "https://www.stratfordeast.com/whats-on/talking-in-tongues/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "19:30"
-   ]
   },
   {
    "title": "TAO Dance Theater / Tao Ye 13 & 14",
@@ -10296,7 +9256,7 @@
    "start": "2027-01-03",
    "end": "2027-12-29",
    "url": "https://www.sadlerswells.com/whats-on/tao-dance-theater-tao-ye-13-14/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -11164,31 +10124,13 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-01-24",
-   "end": "2027-12-29",
+   "end": "2027-12-30",
    "url": "https://www.shakespearesglobe.com/whats-on/the-animals-come-to-the-table/",
    "img": "img/51a54a030a25.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
    "typical_times": []
-  },
-  {
-   "title": "The Apology",
-   "venue": "Royal Court Theatre",
-   "area": "Sloane Square",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-03-19",
-   "end": "2027-04-24",
-   "url": "https://royalcourttheatre.com/events/the-apology",
-   "img": "img/1e04169e3e20.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "09:00"
-   ]
   },
   {
    "title": "The Archive Speaks",
@@ -11201,40 +10143,6 @@
    "end": "2028-03-02",
    "url": "https://www.jermynstreettheatre.co.uk/show/the-archive-speaks/",
    "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": []
-  },
-  {
-   "title": "The Briar Patch",
-   "venue": "Royal Court Theatre",
-   "area": "Sloane Square",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-05-14",
-   "end": "2027-06-26",
-   "url": "https://royalcourttheatre.com/events/the-briar-patch",
-   "img": "img/9d7a8147f0ee.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "09:00"
-   ]
-  },
-  {
-   "title": "The Brown Suite",
-   "venue": "Hackney Empire",
-   "area": "Hackney",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Dance",
-   "start": "2027-02-06",
-   "end": "2027-07-11",
-   "url": "https://www.hackneyempire.co.uk/events/the-brown-suite",
-   "img": "img/2103ef2e5167.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -12095,41 +11003,6 @@
    "typical_times": []
   },
   {
-   "title": "The Crown Prince of Reggae Musical",
-   "venue": "Hackney Empire",
-   "area": "Hackney",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Musical",
-   "start": "2027-02-01",
-   "end": "2027-12-31",
-   "url": "https://www.hackneyempire.co.uk/events/the-crown-prince-of-reggae-musical",
-   "img": "img/e1caa85a99cb.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": []
-  },
-  {
-   "title": "The Elves and the Shoemaker",
-   "venue": "Jacksons Lane",
-   "area": "Highgate",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-03-30",
-   "end": "2027-04-02",
-   "url": "https://www.jacksonslane.org.uk/events/the-elves-and-the-shoemaker/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "11:00",
-    "14:00"
-   ]
-  },
-  {
    "title": "The Entertainer",
    "venue": "Almeida Theatre",
    "area": "Islington",
@@ -12137,48 +11010,13 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-01-30",
-   "end": "2027-12-28",
+   "end": "2027-05-22",
    "url": "https://almeida.co.uk/whats-on/the-entertainer/",
    "img": "img/4ff17c892b11.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
    "typical_times": []
-  },
-  {
-   "title": "The Fingerprint Bureau",
-   "venue": "Theatre Royal Stratford East",
-   "area": "Stratford",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-10-04",
-   "end": "2027-10-04",
-   "url": "https://www.stratfordeast.com/whats-on/the-fingerprint-bureau/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": []
-  },
-  {
-   "title": "The Hideout",
-   "venue": "Jacksons Lane",
-   "area": "Highgate",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-03-07",
-   "end": "2027-03-07",
-   "url": "https://www.jacksonslane.org.uk/events/the-hideout/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "11:00",
-    "14:00"
-   ]
   },
   {
    "title": "The Inequalities",
@@ -12188,7 +11026,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2027-03-22",
-   "end": "2027-12-28",
+   "end": "2027-05-22",
    "url": "https://almeida.co.uk/whats-on/the-inequalities-trilogy/",
    "img": "img/d0b8a1e7da92.webp",
    "source": "venue",
@@ -12208,73 +11046,13 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-01-30",
-   "end": "2027-12-28",
+   "end": "2027-05-22",
    "url": "https://almeida.co.uk/whats-on/the-island/",
    "img": "img/af7dd9adc7bd.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
    "typical_times": []
-  },
-  {
-   "title": "The King's Ransom",
-   "venue": "Donmar Warehouse",
-   "area": "Covent Garden",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Comedy",
-   "start": "2026-01-25",
-   "end": "2027-02-06",
-   "url": "https://www.donmarwarehouse.com/events/the-kings-ransom",
-   "img": "img/6f4172c0c68e.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "14:30",
-    "19:30"
-   ]
-  },
-  {
-   "title": "The Monday Night Variety Show",
-   "venue": "Charing Cross Theatre",
-   "area": "Charing Cross",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Opera",
-   "start": "2027-03-01",
-   "end": "2027-03-01",
-   "url": "https://charingcrosstheatre.co.uk/theatre/tmnvs",
-   "img": "img/14d73531582b.webp",
-   "source": "venue",
-   "perf_dates": [
-    "2027-03-01"
-   ],
-   "schedule": {
-    "0": [
-     "19:30"
-    ]
-   },
-   "typical_times": []
-  },
-  {
-   "title": "The Princess and the Frog",
-   "venue": "Jacksons Lane",
-   "area": "Highgate",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Dance",
-   "start": "2027-03-30",
-   "end": "2027-04-02",
-   "url": "https://www.jacksonslane.org.uk/events/the-princess-and-the-frog/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "11:00",
-    "14:00"
-   ]
   },
   {
    "title": "The Rabbi, The Wife & The Prick",
@@ -12587,31 +11365,13 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-01-30",
-   "end": "2027-12-28",
+   "end": "2027-05-22",
    "url": "https://almeida.co.uk/whats-on/the-right-woman/",
    "img": "img/8d60b3701f9e.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
    "typical_times": []
-  },
-  {
-   "title": "The Rottys 2027",
-   "venue": "Hackney Empire",
-   "area": "Hackney",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-01-30",
-   "end": "2027-05-06",
-   "url": "https://www.hackneyempire.co.uk/events/the-rottys-2027",
-   "img": "img/7c10a3089f3d.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "20:00"
-   ]
   },
   {
    "title": "The Seagull",
@@ -12621,7 +11381,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-01-15",
-   "end": "2027-12-29",
+   "end": "2027-12-30",
    "url": "https://www.shakespearesglobe.com/whats-on/the-seagull/",
    "img": "img/8e593de09179.webp",
    "source": "venue",
@@ -14081,9 +12841,9 @@
    "kind": "show",
    "type": "Play",
    "start": "2027-01-03",
-   "end": "2027-12-29",
+   "end": "2027-12-30",
    "url": "https://www.sadlerswells.com/whats-on/the-snowman-2026/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -14099,7 +12859,7 @@
    "kind": "workshop",
    "type": "Workshop",
    "start": "2026-02-13",
-   "end": "2027-12-29",
+   "end": "2027-12-30",
    "url": "https://www.shakespearesglobe.com/whats-on/the-tempest-family-workshop-5-8-years/",
    "img": "img/0ac276a48f11.webp",
    "source": "venue",
@@ -14115,32 +12875,13 @@
    "kind": "workshop",
    "type": "Workshop",
    "start": "2026-02-19",
-   "end": "2027-12-29",
+   "end": "2027-12-30",
    "url": "https://www.shakespearesglobe.com/whats-on/the-tempest-family-workshop-9-11-years/",
    "img": "img/02be675774f9.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
    "typical_times": []
-  },
-  {
-   "title": "The Ultimate Bubble Show",
-   "venue": "Jacksons Lane",
-   "area": "Highgate",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2026-12-30",
-   "end": "2027-01-03",
-   "url": "https://www.jacksonslane.org.uk/events/the-ultimate-bubble-show/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "11:00",
-    "15:00"
-   ]
   },
   {
    "title": "The Winslow Boy",
@@ -14150,59 +12891,9 @@
    "kind": "show",
    "type": "Play",
    "start": "2026-01-30",
-   "end": "2027-12-28",
+   "end": "2027-05-22",
    "url": "https://almeida.co.uk/whats-on/the-winslow-boy/",
    "img": "img/3b26b6a66892.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": []
-  },
-  {
-   "title": "The Witch of Konotop",
-   "venue": "Hackney Empire",
-   "area": "Hackney",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-02-10",
-   "end": "2027-12-31",
-   "url": "https://www.hackneyempire.co.uk/events/the-witch-of-konotop",
-   "img": "img/3684dff298cf.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "20:00"
-   ]
-  },
-  {
-   "title": "Theatre",
-   "venue": "Hackney Empire",
-   "area": "Hackney",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-02-10",
-   "end": "2027-12-31",
-   "url": "https://www.hackneyempire.co.uk/whats-on/category/theatre",
-   "img": "img/e211f476cdaa.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": []
-  },
-  {
-   "title": "Theatre Re Week Long Intensive",
-   "venue": "Hackney Empire",
-   "area": "Hackney",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-01-15",
-   "end": "2027-12-31",
-   "url": "https://www.hackneyempire.co.uk/events/theatre-re-week-long-intensive",
-   "img": "img/93906dfef522.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
@@ -14237,7 +12928,7 @@
    "kind": "show",
    "type": "Play",
    "start": "2027-01-14",
-   "end": "2027-12-28",
+   "end": "2027-03-13",
    "url": "https://almeida.co.uk/whats-on/three-and-a-bit/",
    "img": "img/d6ab294e2c74.webp",
    "source": "venue",
@@ -14258,49 +12949,12 @@
    "start": "2026-01-27",
    "end": "2027-12-29",
    "url": "https://www.sadlerswells.com/whats-on/threshold/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
    "typical_times": [
     "19:15"
-   ]
-  },
-  {
-   "title": "Tiny Planet",
-   "venue": "Jacksons Lane",
-   "area": "Highgate",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-03-30",
-   "end": "2027-04-02",
-   "url": "https://www.jacksonslane.org.uk/events/tiny-planet/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "11:00",
-    "14:00"
-   ]
-  },
-  {
-   "title": "Touch of Class: Mother's Day Special",
-   "venue": "Hackney Empire",
-   "area": "Hackney",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Comedy",
-   "start": "2027-02-06",
-   "end": "2027-12-31",
-   "url": "https://www.hackneyempire.co.uk/events/touch-of-class-2027",
-   "img": "img/2fdc384117b8.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "19:30"
    ]
   },
   {
@@ -14311,7 +12965,7 @@
    "kind": "workshop",
    "type": "Workshop",
    "start": "2026-04-03",
-   "end": "2027-12-29",
+   "end": "2027-12-30",
    "url": "https://www.shakespearesglobe.com/whats-on/twelfth-night-family-workshop-5-8-years/",
    "img": "img/d351789074cc.webp",
    "source": "venue",
@@ -14327,7 +12981,7 @@
    "kind": "workshop",
    "type": "Workshop",
    "start": "2026-04-03",
-   "end": "2027-12-29",
+   "end": "2027-12-30",
    "url": "https://www.shakespearesglobe.com/whats-on/twelfth-night-family-workshop-9-11-years/",
    "img": "img/9d9bb88996d6.webp",
    "source": "venue",
@@ -14618,24 +13272,6 @@
    "typical_times": []
   },
   {
-   "title": "Uncle Vanya",
-   "venue": "Theatre Royal Stratford East",
-   "area": "Stratford",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-05-19",
-   "end": "2027-06-19",
-   "url": "https://www.stratfordeast.com/whats-on/uncle-vanya/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "19:30"
-   ]
-  },
-  {
    "title": "Vincent",
    "venue": "Camden People's Theatre",
    "area": "Euston",
@@ -14661,47 +13297,11 @@
    "start": "2027-01-03",
    "end": "2027-12-29",
    "url": "https://www.sadlerswells.com/whats-on/shimmering-production-islands/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
    "typical_times": []
-  },
-  {
-   "title": "War Face",
-   "venue": "Royal Court Theatre",
-   "area": "Sloane Square",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-04-22",
-   "end": "2027-05-01",
-   "url": "https://royalcourttheatre.com/events/war-face",
-   "img": "img/fc551c847d9e.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "09:00"
-   ]
-  },
-  {
-   "title": "We're Gonna Kill Billy",
-   "venue": "Royal Court Theatre",
-   "area": "Sloane Square",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-02-18",
-   "end": "2027-03-27",
-   "url": "https://royalcourttheatre.com/events/were-gonna-kill-billy",
-   "img": "img/5cda7718205d.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "09:00"
-   ]
   },
   {
    "title": "What's Eating Gilbert?",
@@ -14726,7 +13326,7 @@
    "tier": "OWE",
    "kind": "show",
    "type": "Play",
-   "start": "2026-12-29",
+   "start": "2026-12-30",
    "end": "2027-05-08",
    "url": "https://bridgetheatre.co.uk/en-GB/whats-on/musical",
    "img": null,
@@ -14734,149 +13334,6 @@
    "perf_dates": [],
    "schedule": {},
    "typical_times": []
-  },
-  {
-   "title": "What's On",
-   "venue": "Sadler's Wells",
-   "area": "Islington",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Dance",
-   "start": "2026-01-03",
-   "end": "2026-12-29",
-   "url": "https://www.sadlerswells.com/whats-on/page/2/",
-   "img": "img/2cc67d1056e6.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": []
-  },
-  {
-   "title": "Working Men",
-   "venue": "Royal Court Theatre",
-   "area": "Sloane Square",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-06-04",
-   "end": "2027-07-10",
-   "url": "https://royalcourttheatre.com/events/working-men",
-   "img": "img/984c33a91dee.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "09:00"
-   ]
-  },
-  {
-   "title": "Writers",
-   "venue": "Royal Court Theatre",
-   "area": "Sloane Square",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-01-08",
-   "end": "2027-01-28",
-   "url": "https://royalcourttheatre.com/whats-on/category/writers",
-   "img": "img/ef0e9bd6f004.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "10:00",
-    "13:00",
-    "15:00",
-    "17:30"
-   ]
-  },
-  {
-   "title": "Writers' Card: Career Surgeries (in-person)",
-   "venue": "Royal Court Theatre",
-   "area": "Sloane Square",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-01-20",
-   "end": "2027-01-20",
-   "url": "https://royalcourttheatre.com/events/writers-card-career-surgeries-in-person",
-   "img": "img/2a71ecaae45f.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": []
-  },
-  {
-   "title": "Writers' Card: Career Surgeries (on zoom)",
-   "venue": "Royal Court Theatre",
-   "area": "Sloane Square",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-01-20",
-   "end": "2027-01-20",
-   "url": "https://royalcourttheatre.com/events/writers-card-career-surgeries-on-zoom",
-   "img": "img/2a71ecaae45f.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": []
-  },
-  {
-   "title": "Writers' Card: Writers' Canteen",
-   "venue": "Royal Court Theatre",
-   "area": "Sloane Square",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-01-08",
-   "end": "2027-01-08",
-   "url": "https://royalcourttheatre.com/events/writers-card-writers-canteen",
-   "img": "img/8e7ef4b72efc.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "10:00",
-    "13:00",
-    "17:30"
-   ]
-  },
-  {
-   "title": "Writers' Card: Zoom Focus Sessions",
-   "venue": "Royal Court Theatre",
-   "area": "Sloane Square",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Play",
-   "start": "2027-01-28",
-   "end": "2027-01-28",
-   "url": "https://royalcourttheatre.com/events/writers-card-zoom-focus-sessions",
-   "img": "img/1cb1a80867a9.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "08:00"
-   ]
-  },
-  {
-   "title": "Yasuke",
-   "venue": "Hackney Empire",
-   "area": "Hackney",
-   "tier": "OWE",
-   "kind": "show",
-   "type": "Opera",
-   "start": "2027-03-19",
-   "end": "2027-06-24",
-   "url": "https://www.hackneyempire.co.uk/events/yasuke",
-   "img": "img/ee67e2efb0e3.webp",
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "19:30"
-   ]
   },
   {
    "title": "You Can See Everything",
@@ -14901,24 +13358,6 @@
    "typical_times": []
   },
   {
-   "title": "You Too Can Tutu / Knot",
-   "venue": "Jacksons Lane",
-   "area": "Highgate",
-   "tier": "FR",
-   "kind": "show",
-   "type": "Dance",
-   "start": "2027-03-05",
-   "end": "2027-03-05",
-   "url": "https://www.jacksonslane.org.uk/events/mixed-doubles-you-too-can-tutu-knot/",
-   "img": null,
-   "source": "venue",
-   "perf_dates": [],
-   "schedule": {},
-   "typical_times": [
-    "19:00"
-   ]
-  },
-  {
    "title": "Young Actors Short Course (11-13 years)",
    "venue": "Shakespeare's Globe",
    "area": "Bankside",
@@ -14926,7 +13365,7 @@
    "kind": "workshop",
    "type": "Workshop",
    "start": "2027-01-03",
-   "end": "2027-12-29",
+   "end": "2027-12-30",
    "url": "https://www.shakespearesglobe.com/whats-on/young-actors-short-course-11-13-years/",
    "img": "img/0cd08cb3f0a5.webp",
    "source": "venue",
@@ -14946,7 +13385,7 @@
    "kind": "workshop",
    "type": "Workshop",
    "start": "2027-01-03",
-   "end": "2027-12-29",
+   "end": "2027-12-30",
    "url": "https://www.shakespearesglobe.com/whats-on/young-actors-short-course-8-10-years/",
    "img": "img/2a83bc092fd5.webp",
    "source": "venue",
@@ -14966,9 +13405,9 @@
    "kind": "show",
    "type": "Play",
    "start": "2027-01-03",
-   "end": "2027-12-29",
+   "end": "2027-12-30",
    "url": "https://www.sadlerswells.com/whats-on/ebony-scrooge-zoonation-2026/",
-   "img": "img/2cc67d1056e6.webp",
+   "img": "img/934634d14a54.webp",
    "source": "venue",
    "perf_dates": [],
    "schedule": {},
