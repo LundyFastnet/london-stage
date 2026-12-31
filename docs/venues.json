@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30",
+ "generated": "2026-12-31",
  "venues": [
   {
    "name": "Adelphi Theatre",
@@ -300,7 +300,7 @@
    "tier": "WE",
    "area": "Trafalgar Square",
    "url": null,
-   "count": 0
+   "count": 1
   },
   {
    "name": "Hippodrome Casino",
@@ -363,14 +363,14 @@
    "tier": "OWE",
    "area": "Covent Garden",
    "url": "https://www.donmarwarehouse.com",
-   "count": 0
+   "count": 2
   },
   {
    "name": "Royal Court Theatre",
    "tier": "OWE",
    "area": "Sloane Square",
    "url": "https://royalcourttheatre.com",
-   "count": 0
+   "count": 23
   },
   {
    "name": "Young Vic",
@@ -454,14 +454,14 @@
    "tier": "OWE",
    "area": "Stratford",
    "url": "https://www.stratfordeast.com",
-   "count": 0
+   "count": 11
   },
   {
    "name": "Hackney Empire",
    "tier": "OWE",
    "area": "Hackney",
    "url": "https://www.hackneyempire.co.uk",
-   "count": 0
+   "count": 25
   },
   {
    "name": "Riverside Studios",
@@ -475,7 +475,7 @@
    "tier": "OWE",
    "area": "Charing Cross",
    "url": "https://www.charingcrosstheatre.co.uk",
-   "count": 0
+   "count": 1
   },
   {
    "name": "Other Palace",
@@ -608,7 +608,7 @@
    "tier": "FR",
    "area": "Highgate",
    "url": "https://www.jacksonslane.org.uk",
-   "count": 0
+   "count": 24
   },
   {
    "name": "Southwark Playhouse Borough",
