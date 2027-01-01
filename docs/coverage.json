@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31",
+ "generated": "2027-01-01",
  "venues_total": 131,
  "venues_with_url": 55,
  "venues_without_url": [
@@ -111,7 +111,7 @@
   "Arcola Theatre": 551,
   "Bush Theatre": 5,
   "Hampstead Theatre": 7,
-  "Kiln Theatre": 98,
+  "Kiln Theatre": 97,
   "Donmar Warehouse": 2,
   "Royal Court Theatre": 24,
   "Young Vic": 0,
@@ -125,8 +125,8 @@
   "Orange Tree Theatre": 0,
   "Lyric Hammersmith": 0,
   "Menier Chocolate Factory": 4,
-  "Theatre Royal Stratford East": 11,
-  "Hackney Empire": 25,
+  "Theatre Royal Stratford East": 10,
+  "Hackney Empire": 23,
   "Riverside Studios": 0,
   "Charing Cross Theatre": 1,
   "Other Palace": 0,

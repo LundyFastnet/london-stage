@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31",
+ "generated": "2027-01-01",
  "venues": [
   {
    "name": "Adelphi Theatre",
@@ -328,21 +328,21 @@
    "tier": "OWE",
    "area": "Islington",
    "url": "https://almeida.co.uk",
-   "count": 10
+   "count": 18
   },
   {
    "name": "Arcola Theatre",
    "tier": "OWE",
    "area": "Dalston",
    "url": "https://www.arcolatheatre.com",
-   "count": 544
+   "count": 545
   },
   {
    "name": "Bush Theatre",
    "tier": "OWE",
    "area": "Shepherd's Bush",
    "url": "https://www.bushtheatre.co.uk",
-   "count": 0
+   "count": 4
   },
   {
    "name": "Hampstead Theatre",
@@ -356,7 +356,7 @@
    "tier": "OWE",
    "area": "Kilburn",
    "url": "https://kilntheatre.com",
-   "count": 4
+   "count": 5
   },
   {
    "name": "Donmar Warehouse",
@@ -370,7 +370,7 @@
    "tier": "OWE",
    "area": "Sloane Square",
    "url": "https://royalcourttheatre.com",
-   "count": 23
+   "count": 21
   },
   {
    "name": "Young Vic",
@@ -454,14 +454,14 @@
    "tier": "OWE",
    "area": "Stratford",
    "url": "https://www.stratfordeast.com",
-   "count": 11
+   "count": 10
   },
   {
    "name": "Hackney Empire",
    "tier": "OWE",
    "area": "Hackney",
    "url": "https://www.hackneyempire.co.uk",
-   "count": 25
+   "count": 23
   },
   {
    "name": "Riverside Studios",
@@ -489,7 +489,7 @@
    "tier": "OWE",
    "area": "Soho",
    "url": "https://sohotheatre.com",
-   "count": 0
+   "count": 25
   },
   {
    "name": "Soho Theatre Walthamstow",
@@ -503,7 +503,7 @@
    "tier": "OWE",
    "area": "Islington",
    "url": "https://www.sadlerswells.com",
-   "count": 18
+   "count": 19
   },
   {
    "name": "Rose Theatre Kingston",
@@ -559,7 +559,7 @@
    "tier": "OWE",
    "area": "Battersea",
    "url": "https://bac.org.uk",
-   "count": 0
+   "count": 2
   },
   {
    "name": "Greenwich Theatre",
@@ -699,7 +699,7 @@
    "tier": "FR",
    "area": "Caledonian Road",
    "url": "https://www.pleasance.co.uk",
-   "count": 0
+   "count": 24
   },
   {
    "name": "Tabard Theatre",
